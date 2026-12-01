@@ -1,0 +1,463 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{36}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Ghaffarivardavagh}\ \emph {et~al.}(2019)\citenamefont
+  {Ghaffarivardavagh}, \citenamefont {Nikolajczyk}, \citenamefont {Anderson},\
+  and\ \citenamefont {Zhang}}]{Ghaffarivardavagh2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Ghaffarivardavagh}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Nikolajczyk}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Anderson}},\ and\ \bibinfo {author} {\bibfnamefont {X.}~\bibnamefont
+  {Zhang}},\ }\bibfield  {title} {\bibinfo {title} {Ultra-open acoustic
+  metamaterial silencer based on {F}ano-like interference},\ }\href
+  {https://doi.org/10.1103/PhysRevB.99.024302} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {99}},\ \bibinfo
+  {pages} {024302} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Jim{\'e}nez}\ \emph
+  {et~al.}(2017{\natexlab{a}})\citenamefont {Jim{\'e}nez}, \citenamefont
+  {Romero-Garc{\'i}a}, \citenamefont {Pagneux},\ and\ \citenamefont
+  {Groby}}]{Jimenez2017PRB}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Jim{\'e}nez}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Romero-Garc{\'i}a}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Pagneux}},\ and\ \bibinfo {author} {\bibfnamefont {J.-P.}\ \bibnamefont
+  {Groby}},\ }\bibfield  {title} {\bibinfo {title} {Quasiperfect absorption by
+  subwavelength acoustic panels in transmission using accumulation of
+  resonances due to slow sound},\ }\href
+  {https://doi.org/10.1103/PhysRevB.95.014205} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {95}},\ \bibinfo
+  {pages} {014205} (\bibinfo {year} {2017}{\natexlab{a}})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Jim{\'e}nez}\ \emph
+  {et~al.}(2017{\natexlab{b}})\citenamefont {Jim{\'e}nez}, \citenamefont
+  {Romero-Garc{\'i}a}, \citenamefont {Pagneux},\ and\ \citenamefont
+  {Groby}}]{Jimenez2017SR}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Jim{\'e}nez}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Romero-Garc{\'i}a}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Pagneux}},\ and\ \bibinfo {author} {\bibfnamefont {J.-P.}\ \bibnamefont
+  {Groby}},\ }\bibfield  {title} {\bibinfo {title} {Rainbow-trapping absorbers:
+  Broadband, perfect and asymmetric sound absorption by subwavelength panels
+  for transmission problems},\ }\href
+  {https://doi.org/10.1038/s41598-017-13706-4} {\bibfield  {journal} {\bibinfo
+  {journal} {Sci. Rep.}\ }\textbf {\bibinfo {volume} {7}},\ \bibinfo {pages}
+  {13595} (\bibinfo {year} {2017}{\natexlab{b}})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Dong}\ \emph {et~al.}(2021)\citenamefont {Dong},
+  \citenamefont {Mao}, \citenamefont {Wang},\ and\ \citenamefont
+  {Li}}]{Dong2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Dong}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Mao}}, \bibinfo
+  {author} {\bibfnamefont {X.}~\bibnamefont {Wang}},\ and\ \bibinfo {author}
+  {\bibfnamefont {Y.}~\bibnamefont {Li}},\ }\bibfield  {title} {\bibinfo
+  {title} {Ultrabroadband acoustic ventilation barriers via hybrid-functional
+  metasurfaces},\ }\href {https://doi.org/10.1103/PhysRevApplied.15.024044}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. Appl.}\ }\textbf
+  {\bibinfo {volume} {15}},\ \bibinfo {pages} {024044} (\bibinfo {year}
+  {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Wang}\ and\ \citenamefont {Mao}(2021)}]{Wang2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Wang}}\ and\ \bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont {Mao}},\
+  }\bibfield  {title} {\bibinfo {title} {Development and investigation of fully
+  ventilated deep subwavelength absorbers},\ }\href
+  {https://doi.org/10.3390/sym13101835} {\bibfield  {journal} {\bibinfo
+  {journal} {Symmetry}\ }\textbf {\bibinfo {volume} {13}},\ \bibinfo {pages}
+  {1835} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zhang}\ \emph {et~al.}(2025)\citenamefont {Zhang},
+  \citenamefont {He}, \citenamefont {Nie}, \citenamefont {Liu}, \citenamefont
+  {Yu}, \citenamefont {Chen},\ and\ \citenamefont {Yang}}]{Zhang2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {X.}~\bibnamefont
+  {Zhang}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {He}}, \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Nie}}, \bibinfo {author}
+  {\bibfnamefont {Y.}~\bibnamefont {Liu}}, \bibinfo {author} {\bibfnamefont
+  {H.}~\bibnamefont {Yu}}, \bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont
+  {Chen}},\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Yang}},\
+  }\bibfield  {title} {\bibinfo {title} {Deep-subwavelength composite
+  metamaterial unit for concurrent ventilation and broadband acoustic
+  insulation},\ }\href {https://doi.org/10.3390/ma18092029} {\bibfield
+  {journal} {\bibinfo  {journal} {Materials}\ }\textbf {\bibinfo {volume}
+  {18}},\ \bibinfo {pages} {2029} (\bibinfo {year} {2025})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Fu}\ and\ \citenamefont {Hang}(2025)}]{FuHang2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Fu}}\ and\ \bibinfo {author} {\bibfnamefont {Z.~H.}\ \bibnamefont {Hang}},\
+  }\bibfield  {title} {\bibinfo {title} {Ultrabroadband chamber silencer using
+  metamaterials},\ }\href {https://doi.org/10.1103/bp2g-nbpf} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. Appl.}\ }\textbf {\bibinfo
+  {volume} {24}},\ \bibinfo {pages} {044019} (\bibinfo {year}
+  {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Fu}\ \emph {et~al.}(2026)\citenamefont {Fu},
+  \citenamefont {Wang}, \citenamefont {Chen}, \citenamefont {Chen},
+  \citenamefont {Kosterlitz}, \citenamefont {Yang},\ and\ \citenamefont
+  {Hang}}]{Fu2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Fu}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Wang}}, \bibinfo
+  {author} {\bibfnamefont {S.}~\bibnamefont {Chen}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Chen}}, \bibinfo {author} {\bibfnamefont
+  {J.~M.}\ \bibnamefont {Kosterlitz}}, \bibinfo {author} {\bibfnamefont
+  {M.}~\bibnamefont {Yang}},\ and\ \bibinfo {author} {\bibfnamefont {Z.~H.}\
+  \bibnamefont {Hang}},\ }\bibfield  {title} {\bibinfo {title} {Broadband sound
+  manipulation via monopole-dipole degeneracy in ventilated metamaterials},\
+  }\href {https://doi.org/10.1103/w6p4-ylqz} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. Appl.}\ }\textbf {\bibinfo {volume} {26}},\ \bibinfo
+  {pages} {044062} (\bibinfo {year} {2026})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Lloyd}\ \emph {et~al.}(2026)\citenamefont {Lloyd},
+  \citenamefont {Ellouzi}, \citenamefont {Aghdasi},\ and\ \citenamefont
+  {Shen}}]{Lloyd2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Lloyd}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Ellouzi}},
+  \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont {Aghdasi}},\ and\ \bibinfo
+  {author} {\bibfnamefont {C.}~\bibnamefont {Shen}},\ }\bibfield  {title}
+  {\bibinfo {title} {Compact multi-resonator ventilated duct silencer with
+  broadband sound attenuation and steady airflow},\ }\href
+  {https://doi.org/10.1088/1361-6463/ae2c9f} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Phys. D: Appl. Phys.}\ }\textbf {\bibinfo {volume} {59}},\
+  \bibinfo {pages} {015114} (\bibinfo {year} {2026})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kim}\ and\ \citenamefont {Lee}(2014)}]{KimLee2014}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.-H.}\ \bibnamefont
+  {Kim}}\ and\ \bibinfo {author} {\bibfnamefont {S.-H.}\ \bibnamefont {Lee}},\
+  }\bibfield  {title} {\bibinfo {title} {Air transparent soundproof window},\
+  }\href {https://doi.org/10.1063/1.4902155} {\bibfield  {journal} {\bibinfo
+  {journal} {AIP Adv.}\ }\textbf {\bibinfo {volume} {4}},\ \bibinfo {pages}
+  {117123} (\bibinfo {year} {2014})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Yu}(2019)}]{Yu2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {X.}~\bibnamefont
+  {Yu}},\ }\bibfield  {title} {\bibinfo {title} {Design and in-situ measurement
+  of the acoustic performance of a metasurface ventilation window},\ }\href
+  {https://doi.org/10.1016/j.apacoust.2019.04.003} {\bibfield  {journal}
+  {\bibinfo  {journal} {Appl. Acoust.}\ }\textbf {\bibinfo {volume} {152}},\
+  \bibinfo {pages} {127} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Wilson}\ and\ \citenamefont
+  {Soroka}(1965)}]{WilsonSoroka1965}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.~P.}\ \bibnamefont
+  {Wilson}}\ and\ \bibinfo {author} {\bibfnamefont {W.~W.}\ \bibnamefont
+  {Soroka}},\ }\bibfield  {title} {\bibinfo {title} {Approximation to the
+  diffraction of sound by a circular aperture in a rigid wall of finite
+  thickness},\ }\href {https://doi.org/10.1121/1.1909325} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Acoust. Soc. Am.}\ }\textbf {\bibinfo {volume}
+  {37}},\ \bibinfo {pages} {286} (\bibinfo {year} {1965})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Mechel}(1986)}]{Mechel1986}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.~P.}\ \bibnamefont
+  {Mechel}},\ }\bibfield  {title} {\bibinfo {title} {The acoustic sealing of
+  holes and slits in walls},\ }\href
+  {https://doi.org/10.1016/S0022-460X(86)80163-8} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Sound Vib.}\ }\textbf {\bibinfo {volume} {111}},\
+  \bibinfo {pages} {297} (\bibinfo {year} {1986})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bode}(1945)}]{Bode1945}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.~W.}\ \bibnamefont
+  {Bode}},\ }\href@noop {} {\emph {\bibinfo {title} {Network Analysis and
+  Feedback Amplifier Design}}}\ (\bibinfo  {publisher} {Van Nostrand},\
+  \bibinfo {address} {New York},\ \bibinfo {year} {1945})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Fano}(1950)}]{Fano1950}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~M.}\ \bibnamefont
+  {Fano}},\ }\bibfield  {title} {\bibinfo {title} {Theoretical limitations on
+  the broadband matching of arbitrary impedances},\ }\href
+  {https://doi.org/10.1016/0016-0032(50)90006-8} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Franklin Inst.}\ }\textbf {\bibinfo {volume}
+  {249}},\ \bibinfo {pages} {57} (\bibinfo {year} {1950})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Rozanov}(2000)}]{Rozanov2000}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.~N.}\ \bibnamefont
+  {Rozanov}},\ }\bibfield  {title} {\bibinfo {title} {Ultimate thickness to
+  bandwidth ratio of radar absorbers},\ }\href
+  {https://doi.org/10.1109/8.884491} {\bibfield  {journal} {\bibinfo  {journal}
+  {IEEE Trans. Antennas Propag.}\ }\textbf {\bibinfo {volume} {48}},\ \bibinfo
+  {pages} {1230} (\bibinfo {year} {2000})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Yang}\ \emph {et~al.}(2017)\citenamefont {Yang},
+  \citenamefont {Chen}, \citenamefont {Fu},\ and\ \citenamefont
+  {Sheng}}]{Yang2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Yang}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Chen}}, \bibinfo
+  {author} {\bibfnamefont {C.}~\bibnamefont {Fu}},\ and\ \bibinfo {author}
+  {\bibfnamefont {P.}~\bibnamefont {Sheng}},\ }\bibfield  {title} {\bibinfo
+  {title} {Optimal sound-absorbing structures},\ }\href
+  {https://doi.org/10.1039/C7MH00129K} {\bibfield  {journal} {\bibinfo
+  {journal} {Mater. Horiz.}\ }\textbf {\bibinfo {volume} {4}},\ \bibinfo
+  {pages} {673} (\bibinfo {year} {2017})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bernland}\ \emph {et~al.}(2011)\citenamefont
+  {Bernland}, \citenamefont {Luger},\ and\ \citenamefont
+  {Gustafsson}}]{Bernland2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Bernland}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Luger}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Gustafsson}},\
+  }\bibfield  {title} {\bibinfo {title} {Sum rules and constraints on passive
+  systems},\ }\href {https://doi.org/10.1088/1751-8113/44/14/145205} {\bibfield
+   {journal} {\bibinfo  {journal} {J. Phys. A: Math. Theor.}\ }\textbf
+  {\bibinfo {volume} {44}},\ \bibinfo {pages} {145205} (\bibinfo {year}
+  {2011})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Norris}(2018)}]{Norris2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~N.}\ \bibnamefont
+  {Norris}},\ }\bibfield  {title} {\bibinfo {title} {Integral identities for
+  reflection, transmission, and scattering coefficients},\ }\href
+  {https://doi.org/10.1121/1.5058681} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Acoust. Soc. Am.}\ }\textbf {\bibinfo {volume} {144}},\
+  \bibinfo {pages} {2109} (\bibinfo {year} {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Meng}\ \emph {et~al.}(2022)\citenamefont {Meng},
+  \citenamefont {Romero-Garc{\'i}a}, \citenamefont {Gabard}, \citenamefont
+  {Groby}, \citenamefont {Bricault}, \citenamefont {Goud{\'e}},\ and\
+  \citenamefont {Sheng}}]{Meng2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Meng}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Romero-Garc{\'i}a}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Gabard}}, \bibinfo {author} {\bibfnamefont {J.-P.}\ \bibnamefont {Groby}},
+  \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Bricault}}, \bibinfo
+  {author} {\bibfnamefont {S.}~\bibnamefont {Goud{\'e}}},\ and\ \bibinfo
+  {author} {\bibfnamefont {P.}~\bibnamefont {Sheng}},\ }\bibfield  {title}
+  {\bibinfo {title} {Fundamental constraints on broadband passive acoustic
+  treatments in unidimensional scattering problems},\ }\href
+  {https://doi.org/10.1098/rspa.2022.0287} {\bibfield  {journal} {\bibinfo
+  {journal} {Proc. R. Soc. A}\ }\textbf {\bibinfo {volume} {478}},\ \bibinfo
+  {pages} {20220287} (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Qu}\ \emph {et~al.}(2025)\citenamefont {Qu},
+  \citenamefont {Yang}, \citenamefont {Huang}, \citenamefont {Liu},
+  \citenamefont {Dong}, \citenamefont {Li}, \citenamefont {Sheng},
+  \citenamefont {Abrahams},\ and\ \citenamefont {Fang}}]{Qu2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Qu}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Yang}}, \bibinfo
+  {author} {\bibfnamefont {S.}~\bibnamefont {Huang}}, \bibinfo {author}
+  {\bibfnamefont {S.}~\bibnamefont {Liu}}, \bibinfo {author} {\bibfnamefont
+  {E.}~\bibnamefont {Dong}}, \bibinfo {author} {\bibfnamefont {H.~Y.}\
+  \bibnamefont {Li}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Sheng}}, \bibinfo {author} {\bibfnamefont {I.~D.}\ \bibnamefont
+  {Abrahams}},\ and\ \bibinfo {author} {\bibfnamefont {N.~X.}\ \bibnamefont
+  {Fang}},\ }\bibfield  {title} {\bibinfo {title} {Generalized causality
+  constraint based on duality symmetry reveals untapped potential of sound
+  absorption},\ }\href {https://doi.org/10.1038/s41467-025-65786-w} {\bibfield
+  {journal} {\bibinfo  {journal} {Nat. Commun.}\ }\textbf {\bibinfo {volume}
+  {16}},\ \bibinfo {pages} {10749} (\bibinfo {year} {2025})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Qu}\ \emph {et~al.}(2026)\citenamefont {Qu},
+  \citenamefont {Yu}, \citenamefont {Dong}, \citenamefont {Yang},\ and\
+  \citenamefont {Fang}}]{Qu2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Qu}}, \bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont {Yu}}, \bibinfo
+  {author} {\bibfnamefont {E.}~\bibnamefont {Dong}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Yang}},\ and\ \bibinfo {author}
+  {\bibfnamefont {N.~X.}\ \bibnamefont {Fang}},\ }\bibfield  {title} {\bibinfo
+  {title} {Acoustic analogy of quantum {B}aldin sum rule for optimal causal
+  scattering},\ }\href {https://doi.org/10.1103/dbs8-g68w} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo
+  {volume} {136}},\ \bibinfo {pages} {226902} (\bibinfo {year}
+  {2026})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hwang}\ \emph {et~al.}(2026)\citenamefont {Hwang},
+  \citenamefont {Lee}, \citenamefont {Kim},\ and\ \citenamefont
+  {Na}}]{Hwang2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Hwang}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Lee}}, \bibinfo
+  {author} {\bibfnamefont {H.}~\bibnamefont {Kim}},\ and\ \bibinfo {author}
+  {\bibfnamefont {H.}~\bibnamefont {Na}},\ }\href@noop {} {\bibinfo {title}
+  {Causal limits and optimal allocation for passive frequency-selective hearing
+  protection}} (\bibinfo {year} {2026}),\ \Eprint
+  {https://arxiv.org/abs/2609.22395} {arXiv:2609.22395 [cs.SD]} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Han}\ \emph {et~al.}(2026)\citenamefont {Han},
+  \citenamefont {Zhao}, \citenamefont {Yang}, \citenamefont {Li}, \citenamefont
+  {Chen},\ and\ \citenamefont {Yang}}]{Han2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Han}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Zhao}}, \bibinfo
+  {author} {\bibfnamefont {S.}~\bibnamefont {Yang}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Li}}, \bibinfo {author} {\bibfnamefont
+  {H.}~\bibnamefont {Chen}},\ and\ \bibinfo {author} {\bibfnamefont
+  {Y.}~\bibnamefont {Yang}},\ }\href@noop {} {\bibinfo {title} {Causality sum
+  rules in conventional scattering matrices}} (\bibinfo {year} {2026}),\
+  \Eprint {https://arxiv.org/abs/2608.10427} {arXiv:2608.10427
+  [physics.optics]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Gustafsson}\ \emph {et~al.}(2009)\citenamefont
+  {Gustafsson}, \citenamefont {Sohl}, \citenamefont {Larsson},\ and\
+  \citenamefont {Sj{\"o}berg}}]{Gustafsson2009}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Gustafsson}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Sohl}},
+  \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Larsson}},\ and\ \bibinfo
+  {author} {\bibfnamefont {D.}~\bibnamefont {Sj{\"o}berg}},\ }\bibfield
+  {title} {\bibinfo {title} {Physical bounds on the all-spectrum transmission
+  through periodic arrays},\ }\href
+  {https://doi.org/10.1209/0295-5075/87/34002} {\bibfield  {journal} {\bibinfo
+  {journal} {EPL}\ }\textbf {\bibinfo {volume} {87}},\ \bibinfo {pages} {34002}
+  (\bibinfo {year} {2009})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Tonon}\ \emph {et~al.}(2011)\citenamefont {Tonon},
+  \citenamefont {Hirschberg}, \citenamefont {Golliard},\ and\ \citenamefont
+  {Ziada}}]{Tonon2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Tonon}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Hirschberg}},
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Golliard}},\ and\
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Ziada}},\ }\bibfield
+  {title} {\bibinfo {title} {Aeroacoustics of pipe systems with closed
+  branches},\ }\href {https://doi.org/10.1260/1475-472X.10.2-3.201} {\bibfield
+  {journal} {\bibinfo  {journal} {Int. J. Aeroacoust.}\ }\textbf {\bibinfo
+  {volume} {10}},\ \bibinfo {pages} {201} (\bibinfo {year} {2011})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Rayleigh}(1896)}]{Rayleigh1896}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~W.~S.}\
+  \bibnamefont {Rayleigh}},\ }\href@noop {} {\emph {\bibinfo {title} {The
+  Theory of Sound}}},\ \bibinfo {edition} {2nd}\ ed.,\ Vol.~\bibinfo {volume}
+  {2}\ (\bibinfo  {publisher} {Macmillan},\ \bibinfo {address} {London},\
+  \bibinfo {year} {1896})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Howe}(1998)}]{Howe1998}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~S.}\ \bibnamefont
+  {Howe}},\ }\href {https://doi.org/10.1017/CBO9780511662898} {\emph {\bibinfo
+  {title} {Acoustics of Fluid-Structure Interactions}}}\ (\bibinfo  {publisher}
+  {Cambridge University Press},\ \bibinfo {address} {Cambridge},\ \bibinfo
+  {year} {1998})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Pierce}(2019)}]{Pierce2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~D.}\ \bibnamefont
+  {Pierce}},\ }\href@noop {} {\emph {\bibinfo {title} {Acoustics: An
+  Introduction to Its Physical Principles and Applications}}},\ \bibinfo
+  {edition} {3rd}\ ed.\ (\bibinfo  {publisher} {Springer},\ \bibinfo {address}
+  {Cham},\ \bibinfo {year} {2019})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ringger}\ and\ \citenamefont
+  {Hartmann}(1989)}]{Ringger1989}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Ringger}}\ and\ \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Hartmann}},\ }\bibfield  {title} {\bibinfo {title} {Air leaks},\ }\href@noop
+  {} {\bibfield  {journal} {\bibinfo  {journal} {Air Infiltration Rev.}\
+  }\textbf {\bibinfo {volume} {11}},\ \bibinfo {pages} {6} (\bibinfo {year}
+  {1989})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Field}\ and\ \citenamefont
+  {Fricke}(1997)}]{FieldFricke1997}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.~D.}\ \bibnamefont
+  {Field}}\ and\ \bibinfo {author} {\bibfnamefont {F.~R.}\ \bibnamefont
+  {Fricke}},\ }\bibfield  {title} {\bibinfo {title} {The attenuation of noise
+  entering buildings using quarter-wave resonators: Results from a full scale
+  prototype},\ }in\ \href@noop {} {\emph {\bibinfo {booktitle} {Proceedings of
+  the Fifth International Congress on Sound and Vibration}}}\ (\bibinfo
+  {address} {Adelaide, Australia},\ \bibinfo {year} {1997})\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Lee}\ \emph {et~al.}(2018)\citenamefont {Lee},
+  \citenamefont {Haris}, \citenamefont {Lim}, \citenamefont {Xie},\ and\
+  \citenamefont {Lee}}]{Lee2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.~M.}\ \bibnamefont
+  {Lee}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Haris}}, \bibinfo
+  {author} {\bibfnamefont {K.~M.}\ \bibnamefont {Lim}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Xie}},\ and\ \bibinfo {author}
+  {\bibfnamefont {H.~P.}\ \bibnamefont {Lee}},\ }\bibfield  {title} {\bibinfo
+  {title} {Incorporation of resonators into plenum window},\ }\href
+  {https://doi.org/10.24425/aoa.2018.125167} {\bibfield  {journal} {\bibinfo
+  {journal} {Arch. Acoust.}\ }\textbf {\bibinfo {volume} {43}},\ \bibinfo
+  {pages} {739} (\bibinfo {year} {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Memoli}\ \emph {et~al.}(2025)\citenamefont {Memoli},
+  \citenamefont {Puttock-Brown}, \citenamefont {Eccles}, \citenamefont
+  {Pearce},\ and\ \citenamefont {Greenland}}]{Memoli2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Memoli}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Puttock-Brown}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Eccles}}, \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Pearce}},\
+  and\ \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Greenland}},\
+  }\bibfield  {title} {\bibinfo {title} {Characterisation of acoustic
+  metamaterials allowing airflow},\ }in\ \href
+  {https://doi.org/10.61782/fa.2025.0192} {\emph {\bibinfo {booktitle}
+  {Proceedings of the 11th Convention of the European Acoustics Association
+  Forum Acusticum/Euronoise 2025}}}\ (\bibinfo {year} {2025})\ pp.\ \bibinfo
+  {pages} {2505--2510}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Sampson}(1891)}]{Sampson1891}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~A.}\ \bibnamefont
+  {Sampson}},\ }\bibfield  {title} {\bibinfo {title} {On {S}tokes's current
+  function},\ }\href {https://doi.org/10.1098/rsta.1891.0012} {\bibfield
+  {journal} {\bibinfo  {journal} {Philos. Trans. R. Soc. London A}\ }\textbf
+  {\bibinfo {volume} {182}},\ \bibinfo {pages} {449} (\bibinfo {year}
+  {1891})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Gustafsson}\ and\ \citenamefont
+  {McBain}(2020)}]{GustafssonMcBain2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Gustafsson}}\ and\ \bibinfo {author} {\bibfnamefont {G.~D.}\ \bibnamefont
+  {McBain}},\ }\bibfield  {title} {\bibinfo {title} {scikit-fem: A {P}ython
+  package for finite element assembly},\ }\href
+  {https://doi.org/10.21105/joss.02369} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Open Source Softw.}\ }\textbf {\bibinfo {volume} {5}},\
+  \bibinfo {pages} {2369} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kampinga}\ \emph {et~al.}(2011)\citenamefont
+  {Kampinga}, \citenamefont {Wijnant},\ and\ \citenamefont
+  {de~Boer}}]{Kampinga2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.~R.}\ \bibnamefont
+  {Kampinga}}, \bibinfo {author} {\bibfnamefont {Y.~H.}\ \bibnamefont
+  {Wijnant}},\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {de~Boer}},\ }\bibfield  {title} {\bibinfo {title} {An efficient finite
+  element model for viscothermal acoustics},\ }\href
+  {https://doi.org/10.3813/AAA.918442} {\bibfield  {journal} {\bibinfo
+  {journal} {Acta Acust. united Acust.}\ }\textbf {\bibinfo {volume} {97}},\
+  \bibinfo {pages} {618} (\bibinfo {year} {2011})}\BibitemShut {NoStop}%
+\end{thebibliography}%

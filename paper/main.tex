@@ -1,0 +1,182 @@
+\documentclass[aps,prapplied,reprint,superscriptaddress,amsmath,amssymb,floatfix]{revtex4-2}
+
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+
+\input{numbers.tex}
+\input{numbers_extra.tex}
+
+\newcommand{\dBm}{\,\mathrm{dB\,m}}
+\newcommand{\dB}{\,\mathrm{dB}}
+\newcommand{\Hz}{\,\mathrm{Hz}}
+\newcommand{\ILQ}{\mathrm{IL}_Q}
+\newcommand{\head}[1]{\textit{#1.---}}
+\newcommand{\rnorm}{r_{\mathrm{norm}}}
+
+\begin{document}
+
+\title{Ventilated acoustic metamaterials lose their causal attenuation budget in a finite wall opening}
+
+\author{Dev D. Goyal}
+\email{dvgyl@outlook.com}
+\thanks{ORCID: \href{https://orcid.org/0009-0009-9132-744X}{0009-0009-9132-744X}}
+\affiliation{Independent Researcher}
+
+\date{\today}
+
+\begin{abstract}
+Ventilated acoustic metamaterials block sound while letting air pass, and they are almost always characterized inside an impedance duct. We prove a causality sum rule for the wavelength-integrated insertion loss of any passive, linear, flow-free treatment of an open passage. The budget is set by a static delay, which we give as an exact functional of the steady Stokes flow. In a duct, the rule recovers the known cavity-volume budget. In a finite wall opening in ideal air, however, the radiation resistance vanishes at low frequency and the budget collapses. Any treatment that preserves the Rayleigh conductivity and shortest path of the opening then has a wavelength integral that is zero or negative, so every decibel-meter of stop band must be repaid by amplification elsewhere. Three-dimensional finite-element solutions confirm this collapse from $\NOneDuctInt\dBm$ in a duct to $\NOneWallInt\dBm$ (after removing the static offset) in a wall. In real air, \TabN{} published devices retain at most $\TabRnormMax$ of their duct compliance budget, and modeled amplification minima for 0.3-m to 1-m windows fall between \TabFpayLargeMin{} and \TabFpaySmallMax{} Hz.
+\end{abstract}
+
+\maketitle
+
+\head{Introduction}An open window is the weakest element in a sound-insulating wall. Ventilated acoustic metamaterials address this conflict with side resonators, coiled channels, and Fano-type interference that attenuate sound across a broad band while keeping an open air path \cite{Ghaffarivardavagh2019,Jimenez2017PRB,Jimenez2017SR,Dong2021,Wang2021,Zhang2025,FuHang2025,Fu2026,Lloyd2026}. Almost all of these devices are measured in an impedance tube, yet their intended place is a finite wall opening \cite{KimLee2014,Yu2019} radiating into free space on both sides \cite{WilsonSoroka1965,Mechel1986}.
+
+Causality bounds every passive linear device. Bode and Fano bounded electrical matching networks \cite{Bode1945,Fano1950}, and Rozanov bounded broadband electromagnetic absorbers \cite{Rozanov2000}, an argument that also yields optimal sound absorbers \cite{Yang2017}. These results are integral identities for passive transfer functions \cite{Bernland2011}. In acoustics, related rules govern reflection and transmission of one-dimensional scatterers \cite{Norris2018,Meng2022}, absorption of two-port resonators \cite{Qu2025}, extinction in a duct \cite{Qu2026}, and vented hearing protectors \cite{Hwang2026}, alongside electromagnetic rules for scattering matrices \cite{Han2026} and periodic screens \cite{Gustafsson2009}. For a duct silencer, these rules give an attenuation budget proportional to cavity volume. Two gaps remain. First, Meng \textit{et al.}\ note that no sum rule is available for their scattering functions at moderate flow resistance \cite{Meng2022}. Second, no rule treats a finite opening radiating into two half-spaces.
+
+This Letter closes both gaps. We prove a sum rule valid at arbitrary flow resistance in both a duct and a wall, giving its budget as one functional of the steady flow. In a finite wall opening, the budget vanishes whenever the treatment keeps the static conductivity of the opening, forcing every stop band to be repaid by amplification in a lower band that we locate in closed form. We verify the theorem with full-wave simulations, test it against published devices and measurements, and specify a tabletop falsification experiment.
+
+\head{Sum rule}Consider an open passage, or a finite set of passages, through a rigid barrier, where a treated configuration ($t$) and a reference configuration ($r$) share the same exterior. Let $Y_{21}(s)=Q_{\mathrm{out}}/p_b$ be the total downstream volume velocity per unit blocked upstream pressure, with $s=i\omega$. We study $H=Y_{21}^{(t)}/Y_{21}^{(r)}$ and the insertion loss $\ILQ(\lambda)=-20\log_{10}|H|$ at wavelength $\lambda=2\pi c_0/\omega$. For one compact opening and for duct plane waves, $\ILQ$ is the radiated-power insertion loss, while for several openings it is the on-axis far-field insertion loss.
+
+The rule requires five hypotheses.
+(i) The system is linear, passive, and reciprocal, with no mean flow. Under grazing flow of speed $U_0$, this requires small Mach number and $f_1w/U_0\gg1$ for every cavity mouth of width $w$ and lowest resonance $f_1$, excluding whistling \cite{Tonon2011}.
+(ii) The walls are rigid and isothermal, so static compressibility is isothermal throughout the fluid, $\kappa_T=1/P_0=\gamma/(\rho_0c_0^2)$. Above the cavity thermal relaxation frequency, below 1 Hz for centimeter cavities, the response is adiabatic with $\kappa_S=\kappa_T/\gamma$.
+(iii) The terminations are regular at zero frequency, either anechoic plane-wave leads of impedance $Z_\infty=\rho_0c_0/S_0$ (duct case) or two half-spaces separated by a rigid baffle (wall case). An infinitely long viscous tube is excluded because its impedance diverges as $\omega^{-1/2}$.
+(iv) Cavity-volume allocation uses the mouth-averaged static pressure $\bar\phi$, because pointwise Stokes pressure lacks a maximum principle on no-slip walls.
+(v) The exterior is three-dimensional, so static exterior fields cancel between configurations (Appendix~\ref{app:proof}). An infinitely long slit is excluded because its radiation impedance has a logarithmic branch point at $\omega=0$.
+
+\textit{Theorem.} Let $R_t,R_r>0$ be the zero-frequency resistances, $\mathrm{IL}_0=20\log_{10}(R_t/R_r)$, and $\Delta d$ the difference of the shortest acoustic paths. Under (i)--(v), with a minimum-phase reference,
+\begin{equation}
+\int_0^\infty\!\big[\ILQ-\mathrm{IL}_0\big]\,d\lambda=\frac{20\pi^2c_0}{\ln10}\Big[\Delta\tau_0-\frac{\Delta d}{c_0}-\sum_m\mathrm{Re}\,\frac{2}{s_m}\Big],
+\label{eq:sumrule}
+\end{equation}
+where $s_m$ are the zeros of $Y_{21}^{(t)}$ in $\mathrm{Re}\,s>0$ and $\Delta\tau_0=\tau_0^{(t)}-\tau_0^{(r)}$. The static delay $\tau_0=-d\arg Y_{21}/d\omega$ as $\omega\to0$ is
+\begin{equation}
+\tau_0=\frac{L_{\mathrm{eff}}}{R_{\mathrm{tot}}}+R_{\mathrm{tot}}\int_\Omega\kappa_T\,\phi\,(1-\phi)\,dV .
+\label{eq:tau0}
+\end{equation}
+Here $\phi$ is the pressure of the steady Stokes flow $\mathbf{u}_0$ driven by a unit pressure drop, $Q_0=1/R_{\mathrm{tot}}$ is its flux, and $L_{\mathrm{eff}}=\rho_0Q_0^{-2}\int_\Omega|\mathbf{u}_0|^2dV$ is its inertance.
+
+Because $\tilde H(s)=[H(s)/H(0)]e^{s\Delta d/c_0}$ is analytic in $\mathrm{Re}\,s>0$ away from its zeros, has no singular inner factor, and satisfies $\ln\tilde H=o(|s|)$ at infinity, the Bode integral of $\ln\tilde H/s^2$ along the imaginary axis \cite{Bode1945,Bernland2011} gives Eq.~(\ref{eq:sumrule}), and expanding the linearized Navier--Stokes equations to order $s$ gives Eq.~(\ref{eq:tau0}) (Appendix~\ref{app:proof}). Every causal-half-plane zero has $\mathrm{Re}(1/s_m)>0$ and reduces the budget. A thermoviscous finite-element solution at $10^{-4}$ Hz reproduces Eq.~(\ref{eq:tau0}) to relative error $\FieldTauRelErr$.
+
+Equation~(\ref{eq:tau0}) acts as a design rule. A side cavity of volume $V$ holds stagnant fluid at mouth pressure $\bar\phi$ and adds $R_{\mathrm{tot}}\kappa_TV\bar\phi(1-\bar\phi)$ to $\tau_0$, peaking at the mid-potential position $\bar\phi=1/2$. In a duct, $R_{\mathrm{tot}}=2Z_\infty+r$ for passage flow resistance $r$. When $r\ll2Z_\infty$, the device sits near $\phi=1/2$, and for $\Delta d=0$ with no causal-half-plane zeros Eq.~(\ref{eq:sumrule}) becomes
+\begin{equation}
+B_{\mathrm{duct}}=\frac{10\pi^2}{\ln10}\Big[\gamma\frac{\Delta V}{S_0}+\Delta\ell_{\mathrm{eff}}\Big],\qquad \ell_{\mathrm{eff}}=\frac{S_0L_{\mathrm{eff}}}{\rho_0}.
+\label{eq:duct}
+\end{equation}
+The prefactor is $\PreAdiab\dB$, so the volume term gives $\PreIsoth\dBm$ per meter of $\Delta V/S_0$ on the full axis and $\PreAdiab\dBm$ in the adiabatic audio band. Equation~(\ref{eq:duct}) unifies the volume law \cite{Meng2022,Hwang2026} and static mass-stiffness bounds \cite{Qu2025,Qu2026}, while Eq.~(\ref{eq:sumrule}) extends them to any $r$, closing the case left open in Ref.~\cite{Meng2022}.
+
+\head{Collapse in a finite opening}In a wall, the radiation resistance of a finite opening vanishes as $\omega^2$. For a compact opening of Rayleigh conductivity $K$ \cite{Rayleigh1896,Howe1998} in ideal air,
+\begin{equation}
+Y_{21}(s)=\frac{K}{\rho_0s}\Big[1+\frac{sK}{\pi c_0}+O(s^2)\Big].
+\label{eq:y21}
+\end{equation}
+The leading factor is the inertance $\rho_0/K$, and the next term is the two-sided radiation resistance $\rho_0\omega^2/(\pi c_0)$ \cite{Pierce2019}. A side treatment enters Eq.~(\ref{eq:y21}) only through $K$, because cavity pressure scales as $O(\omega)$ and cavity flux as $O(\omega^2)$, adding no delay. The Bode integral of $H$ then gives
+\begin{equation}
+\int_0^\infty\!\Big[\ILQ-20\log_{10}\frac{K_r}{K_t}\Big]d\lambda\le\frac{20\pi}{\ln10}\big[K_r-K_t-\pi\Delta d\big],
+\label{eq:rayleigh}
+\end{equation}
+with equality if $Y_{21}^{(t)}$ has no zero in $\mathrm{Re}\,s>0$. Neither cavity volume nor cavity loss appears. For two straight holes of different depth, numerical integration gives $\SSixInt\dBm$ against $\SSixPred\dBm$ from Eq.~(\ref{eq:rayleigh}). If the treatment preserves conductivity and path ($K_t=K_r$ and $\Delta d=0$), then
+\begin{equation}
+\int_0^\infty\ILQ\,d\lambda\le0 .
+\label{eq:nogain}
+\end{equation}
+This is the ventilation--attenuation theorem. A passive, flow-free treatment of a finite opening with negligible flow resistance cannot keep $\ILQ\ge0$ at all wavelengths unless $\ILQ\equiv0$. Every decibel-meter of stop band must be repaid by at least the same area of amplification relative to the bare opening. The duct budget of Eq.~(\ref{eq:duct}) is the limit of an infinite periodic array whose zero-frequency radiation resistance stays finite, and because that limit is not uniform, every finite array obeys Eq.~(\ref{eq:nogain}).
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{figures/fig1_collapse.pdf}
+\caption{Duct budget and wall collapse for one resonator. (a) Insertion loss $\ILQ$ of the same Helmholtz-loaded bore in a duct (blue) and in a baffled wall (orange), comparing ideal-air modal curves with field points without (squares) and with (circles) thermoviscous loss. Shading marks the wall amplification band. (b) Cumulative integral of $\ILQ$ plotted from 6 kHz down to $f$ (with annotated wideband values integrated from \FemFmaxKhz{} kHz), converging to Eq.~(\ref{eq:duct}) (dotted) in the duct while $\ILQ-\mathrm{IL}_0$ returns to zero in the wall.}
+\label{fig:collapse}
+\end{figure*}
+
+\head{Full-wave verification}Figure~\ref{fig:collapse} tests Eqs.~(\ref{eq:duct})--(\ref{eq:nogain}) on a circular bore of radius \FemBoreRadiusMm{} mm and depth \FemDepthMm{} mm carrying a mid-depth annular Helmholtz cavity of \FemVolumeCc{} cm$^3$, with the bare bore as reference (changing $K$ by \FemDeltaKPct\%). We place this insert in an anechoic duct and in an infinite rigid baffle (Appendix~\ref{app:numerics}). In the duct, $\ILQ\ge0$ and the integral to \FemFmaxKhz{} kHz reaches $\NOneDuctInt\dBm$, against $\NOneDuctPred\dBm$ from Eq.~(\ref{eq:duct}). In the wall, the stop band remains, yet $\ILQ$ drops to $\NOneWallMinIL\dB$ at \NOneWallFpay{} Hz below it. Removing the tiny static offset $\mathrm{IL}_0$ gives an integral of $\NOneWallInt\dBm$, consistent with zero within the $\NOneWallCutoffSpread\dBm$ maximum absolute truncation deviation across upper cutoffs from 5 to \FemFmaxKhz{} kHz (total span $0.018\dBm$). Thermoviscous real-air solutions keep this amplification band, giving $\ILQ=\FemWallRealMin\dB$ at 1.0 kHz and $\FemWallRealPeak\dB$ at 1.5 kHz in the wall, against $\FemDuctRealPeak\dB$ at 1.5 kHz in the duct.
+
+Windows with two and three coaxial passages demonstrate the strict inequality. Their duct integrals of $\NTwoDuctInt$ and $\NThreeDuctInt\dBm$ match Eq.~(\ref{eq:duct}) ($\NTwoDuctPred$ and $\NThreeDuctPred\dBm$), whereas their wall integrals are negative, $\NTwoWallInt$ and $\NThreeWallInt\dBm$. Evaluating the argument principle over the positive-frequency contour in Appendix~\ref{app:numerics} locates one zero of $Y_{21}^{(t)}$ (and hence one conjugate pair in $\mathrm{Re}\,s>0$) for each multi-passage wall window and none for the single bore or any duct case, showing that inter-passage interference makes the budget negative.
+
+Figure~\ref{fig:arrays}(a) tracks the approach to the periodic limit. Hexagonal arrays of $N=1$ to 37 coupled baffled openings keep a full-axis $\ILQ$ integral below $\DiscFullAxisMax\dBm$, and their audio-band integral stays \DiscThirtySevenRedPct{}\% to \DiscOneRedPct{}\% below the infinite-lattice value of $\DiscPeriodicAud\dBm$. For $N>1$, radiated-power insertion loss is not exactly conserved, reaching $\DiscThirtySevenPInt\dBm$ at $N=37$, or \DiscThirtySevenPSharePct{}\% of the periodic budget.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{figures/fig2_arrays_resistance.pdf}
+\caption{Finite arrays and the cost of a wall budget. (a) Hexagonal arrays of $N$ baffled resonator openings, showing audio-band (20 Hz to 20 kHz) integrals of $\ILQ$ and radiated-power insertion loss $\mathrm{IL}_P$ (bars), percent reduction of $\ILQ$ below the infinite lattice (gray), full-axis $\ILQ$ integrals (orange), and the zero-frequency lattice budget (dotted). (b) Retained fraction $\Pi/(1+\Pi)$ of the duct compliance budget at equal flow resistance for $\Pi=\rnorm$ (left) and static duct loss (right), with dots marking Table~\ref{tab:devices}.}
+\label{fig:arrays}
+\end{figure*}
+
+\head{Payback frequency}The amplification band arises from a resonance between cavity compliance and opening radiation mass. For a window of radius $a$ and depth $d$ moving as one piston, with cavity depth $h=V/S_0$ and tuning $f_{\mathrm{HR}}$, the $\ILQ$ minimum lies near
+\begin{equation}
+f_{\mathrm{pay}}\simeq\frac{1}{2\pi}\bigg[\frac{1}{\omega_{\mathrm{HR}}^{2}}+\frac{h}{2c_0^2}\Big(\frac{8a}{3\pi}+\frac{d}{2}\Big)+\Big(\frac{a}{x_1c_0}\Big)^{2}\bigg]^{-1/2},
+\label{eq:payback}
+\end{equation}
+with $\omega_{\mathrm{HR}}=2\pi f_{\mathrm{HR}}$. Here $x_1=\PaybackLobeX$ is the first maximum of the Struve function $\mathbf{H}_1(2x)$, which enters the baffled-piston radiation reactance \cite{Pierce2019}. Equation~(\ref{eq:payback}) has no fitted parameters. Across \PaybackN{} designs spanning $a$ from \PaybackAminMm{} mm to \PaybackAmaxM{} m and $f_{\mathrm{HR}}$ from \PaybackFhrMin{} to \PaybackFhrMax{} Hz, it matches the numerical minimum to \PaybackMedErrPct\% median and \PaybackMaxErrPct\% maximum error [Fig.~\ref{fig:payback}(a)]. For architectural window radii of \PaybackArchAmin{} to \PaybackArchAmax{} m, $f_{\mathrm{pay}}$ falls between \PaybackArchFmin{} and \PaybackArchFmax{} Hz. Resonator loss sets the trough depth, shifting the \FemBoreRadiusMm-mm bore from $\PaybackQOneMinIL\dB$ at quality factor 1 to $\PaybackQHundredMinIL\dB$ at 100. Damping makes the payback shallower and broader without removing its area.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{figures/fig3_payback_scales.pdf}
+\caption{Payback band of a resonator-loaded window. (a) Minimum-$\ILQ$ frequency versus window radius for three tunings, comparing numerical minima (symbols) and Eq.~(\ref{eq:payback}) (curves) at $h=\PaybackHcavM$ m, $d=\FemDepthMm$ mm, and quality factor \DiscQ. Shaded bands mark 100 to 400 Hz road-traffic noise and architectural window radii. (b) Depth of the $\ILQ$ minimum.}
+\label{fig:payback}
+\end{figure*}
+
+\head{Real air}Real air adds one parameter, the steady flow resistance $r$. In a wall, $R_{\mathrm{tot}}=r$, so Eq.~(\ref{eq:tau0}) gives $(20\pi^2c_0/\ln10)[\Delta(L_{\mathrm{eff}}/r)+\Delta\bigl(r\!\int\!\kappa_T\phi(1-\phi)dV\bigr)]$. The two terms separate roughly across the viscous--inertial crossover estimate
+\begin{equation}
+f_\nu=\frac{r}{2\pi L_{\mathrm{eff}}} .
+\label{eq:fnu}
+\end{equation}
+Below $f_\nu$ the passage is resistive, whereas above $f_\nu$ it is inertial and Eqs.~(\ref{eq:y21})--(\ref{eq:nogain}) hold. A Stokes solution for the \FemBoreRadiusMm-mm bore between two reservoirs gives $r=\ResR$ Pa\,s/m$^3$, $\rnorm=rS_0/(2\rho_0c_0)=\ResRnorm$, and $f_\nu=\ResFnuHz$ Hz. The inertial term is large, $\ResBwallFull\dBm$ (\ResBwallFullMin{} to \ResBwallFullMax{} on three meshes), because the cavity mouth lowers $r$ by \ResDeltaRPct\% and shifts $\mathrm{IL}_0$ by $\ResStaticIL\dB$ at wavelengths beyond $c_0/f_\nu=\ResLambdaNuKm$ km, entirely below the audio band. Only the compliance term involves cavity volume, equaling $\rnorm$ times the isothermal duct budget, or $\ResBwallComp\dBm$ in the wall against $\ViscDuctPred\dBm$ in the duct (thermoviscous integration gives $\ViscDuctInt\dBm$).
+
+Steady flow resistance is therefore the sole passive currency for an audio-band wall budget. At equal $r$, a wall opening keeps only the fraction $\rnorm/(1+\rnorm)$ of the duct compliance budget [Fig.~\ref{fig:arrays}(b)]. Keeping half requires $\rnorm=1$, raising the \FemBoreRadiusMm-mm bore resistance by $\ResRnormInverse$ and imposing $20\log_{10}(1+\rnorm)=6\dB$ of static duct loss. Viscosity does not rescue the budget, because it trades ventilation directly for attenuation.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{figures/fig4_experiments.pdf}
+\caption{Published duct data and predicted tube-to-wall collapse. (a) Measured band integral against Eq.~(\ref{eq:duct}), with the dotted line showing a 10\% tolerance. Squares mark the three samples of Ref.~\cite{Qu2026} (full law, post hoc), circles mark the three pre-registered devices that pass, and crosses mark the three acrylic-duct samples that fail. (b) Isothermal duct budget and wall compliance budget for six devices of Table~\ref{tab:devices}, labeled with $\min\ILQ$ and $f_{\mathrm{pay}}$ in a 0.3-m window.}
+\label{fig:data}
+\end{figure*}
+
+\begin{table}
+\caption{Published ventilated devices in a wall. Here $\rnorm$ is a Poiseuille estimate without entrance loss, $B_{\mathrm{duct}}$ is the isothermal volume budget of Eq.~(\ref{eq:duct}), and $B_{\mathrm{wall}}=\rnorm B_{\mathrm{duct}}$ is in units of $10^{-4}\dBm$. Values of $f_{\mathrm{pay}}$ and $\min\ILQ$ use the piston model (quality factor \DiscQ, representative tuning) for circular windows of diameter 0.3 m and 1.0 m.}
+\label{tab:devices}
+\begin{ruledtabular}
+\begin{tabular}{lccccc}
+Device & $\rnorm$ & $B_{\mathrm{duct}}$ & $B_{\mathrm{wall}}$ & $f_{\mathrm{pay}}$ & $\min\ILQ$ \\
+ & ($10^{-5}$) & (dB\,m) & ($10^{-4}$) & (Hz) & (dB) \\
+\hline
+\input{device_table.tex}
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\head{Published devices and data}Table~\ref{tab:devices} evaluates \TabN{} published devices. Their $\rnorm$ spans $\TabRnormMin$ to $\TabRnormMax$ and $f_\nu$ spans \TabFnuMin{} to \TabFnuMax{} Hz, so in a wall they retain only this tiny share of their tube budget [Fig.~\ref{fig:data}(b)]. The piston model places their amplification band at \TabFpaySmallMin{} to \TabFpaySmallMax{} Hz in a 0.3-m window and \TabFpayLargeMin{} to \TabFpayLargeMax{} Hz in a 1-m window. Because these values depend on assumed loss and tuning, they are guides rather than predictions for the built devices.
+
+Published duct measurements provide a screening comparison against Eq.~(\ref{eq:duct}) [Fig.~\ref{fig:data}(a)]. Comparing a finite-band integral against the full-axis bound assumes nonnegative insertion loss outside the measured band. We digitized measured transmission-loss spectra and integrated them over each reported band. The first set comprises the three samples of Qu \textit{et al.}\ \cite{Qu2026} from \EOneSixBandLo{} to \EOneSixBandHi{} Hz. Of \EOneSixFixedN{} criteria fixed before digitization using cavity volume alone, \EOneSixFixedPass{} passed, because the foam sample reached \EOneSixFoamCavShare\% and the Fano sample up to \EOneSixFanoCavShare\% of the adiabatic volume bound. Evaluating the full law of Eq.~(\ref{eq:duct}) post hoc, with inertance and the stated thermal process, places the band integrals at \EOneSixFoamShare\%, \EOneSixHRShare\%, and \EOneSixFanoShare\% of the bound. A second pre-registered set tests \ENineteenN{} devices from \ENineteenGroups{} groups \cite{Dong2021,Lloyd2026,Wang2021} against the full bound plus \ENineteenTolPct\%. Three pass, at \ENineteenDongOneShare\% and \ENineteenDongFourShare\% \cite{Dong2021} and \ENineteenLloydShare\% \cite{Lloyd2026}. The three samples of Ref.~\cite{Wang2021} fail at \ENineteenWangMin{} to \ENineteenWangMax{} times the bound because their measured transmission loss sits at 1.1 to 3.4 dB between 100 and 280 Hz for one, two, and four units alike, where the authors' model gives 0.2 dB. Because that baseline does not scale with unit count, we hypothesize an acrylic-duct or microphone-calibration artifact without independent proof. The sum rule thus also serves as a measurement screening tool.
+
+No published measurement directly tests Eq.~(\ref{eq:nogain}). Ringger and Hartmann measured a slit coupled to a damped cavity from 200 Hz upward \cite{Ringger1989}. Our digitized band area is $\EEighteenBandArea\dBm$, above a compliance estimate of the viscous wall budget ($\EEighteenWallBound\dBm$), but our digitization does not match the authors' tabulated band averages, leaving that check inconclusive. Three finite-window studies report low-frequency spectra with a reference \cite{FieldFricke1997,Lee2018,Memoli2025}, showing higher indoor levels in some low bands, incremental insertion loss of both signs, and a dip near 0 dB around 125 Hz. None provides static conductivity, cavity geometry, and uncertainty together, so they are consistent with Eq.~(\ref{eq:nogain}) without testing it.
+
+\head{Falsification experiment}A tabletop test can check the modeled duct-versus-wall spectrum directly. Mount the 3-cm Helmholtz-loaded bore of Fig.~\ref{fig:collapse}, using the neck-sealed insert as reference (changing $K$ by \FemDeltaKPct\%), and measure both complex transfer functions from 50 Hz to 4 kHz inside an anechoic impedance tube and flush in a rigid baffle several wavelengths wide at 1 kHz, with linear amplitude and no mean flow. The full-wave model predicts $\ILQ\ge0$ across 50 Hz to 4 kHz in the tube and the same 1.5-kHz stop band paired with a 1-kHz amplification band near $\FemWallRealMin\dB$ in the baffle. Finding the baffled stop band without the lower-frequency amplification band, or finding that amplification band inside the tube, would falsify the modeled collapse.
+
+\head{Conclusion}A passive, flow-free ventilated treatment has a causal attenuation budget only if the passage sees finite zero-frequency resistance. A duct supplies that resistance through its plane-wave leads and gives a cavity-volume budget, whereas a finite wall opening in ideal air supplies none. Its budget reduces to the Rayleigh-conductivity shift, so a conductivity-preserving treatment must repay every stop band with amplification elsewhere, located near Eq.~(\ref{eq:payback}) for resonator-loaded windows. The only passive remedy is steady flow resistance, which restricts airflow. Tube data therefore do not transfer to windows, so passive wall designs must state their amplification band or leave hypotheses (i)--(v) through mean flow or active elements.
+
+\paragraph*{Data availability.}The code, result files, and digitized spectra supporting this article are openly available at Zenodo, DOI \href{https://doi.org/10.5281/zenodo.24732685}{10.5281/zenodo.24732685}, and at \url{https://github.com/dvgyl/gap-acoustics}.
+
+\paragraph*{AI use disclosure.}The author used large language model assistants (Google Gemini 4 Neon, Anthropic Claude Fable 5.2, Anthropic Claude Opus 5.5, and OpenAI GPT-6.2 Sol) to check derivations, write and test finite-element code, digitize published spectra, draft this text, and run final pre-submission checks. The author has checked everything and remains responsible for everything published.
+
+\appendix
+
+\section{Static delay and exterior matching}
+\label{app:proof}
+Set a unit blocked pressure drop across the ports with no-slip rigid walls and expand $p=\phi+sp_1$ and $\mathbf{u}=\mathbf{u}_0+s\mathbf{u}_1$. At leading order, $-\nabla\phi+\mu\nabla^2\mathbf{u}_0=0$ and $\nabla\cdot\mathbf{u}_0=0$. Isothermal walls keep the temperature perturbation $O(s)$, so density follows pressure with compressibility $\kappa_T$. At order $s$,
+\begin{equation}
+-\nabla p_1+\mu\nabla^2\mathbf{u}_1=\rho_0\mathbf{u}_0,\qquad\nabla\cdot\mathbf{u}_1=-\kappa_T\phi .
+\end{equation}
+Testing with the reversed Stokes field $(-\mathbf{u}_0,1-\phi)$ and integrating by parts under no-slip wall and constant-pressure port conditions gives
+\begin{equation}
+Q_1=-\rho_0\!\int_\Omega|\mathbf{u}_0|^2dV-\!\int_\Omega\kappa_T\phi(1-\phi)\,dV ,
+\end{equation}
+and $\tau_0=-Q_1/Q_0$ yields Eq.~(\ref{eq:tau0}).
+
+In an unbounded three-dimensional exterior, the Stokes pressure decays as $\mu Q_0/|\mathbf{x}|^3$ \cite{Sampson1891}, so the volume integral in Eq.~(\ref{eq:tau0}) diverges logarithmically with outer radius. Matching the inner Stokes field ($|\mathbf{x}|\ll\lambda$) to the outer acoustic field shows that this divergence depends only on flux and exterior medium, canceling in $\Delta\tau_0$ when both configurations share the same exterior and yielding a finite delay difference. In two dimensions, a slit of width $w$ has radiation impedance $Z_{\mathrm{rad}}\simeq(\rho_0\omega/2)[1+(2i/\pi)\ln(1/kw)]$ per unit length. Its exterior inertance diverges as $\ln(1/\omega)$ and multiplies $(1/R_t-1/R_r)$ in $\Delta\tau_0$, so the integral diverges when $R_t\neq R_r$, giving the infinite-slit exception in hypothesis (v).
+
+\section{Numerical methods}
+\label{app:numerics}
+All finite-element calculations are axisymmetric and assembled with scikit-fem \cite{GustafssonMcBain2020}, with code generation and verification assisted by the AI tools noted above. Ideal-air spectra combine a cell modal expansion with a Galerkin radiation impedance across 6107 frequencies from 1 Hz to \FemFmaxKhz{} kHz on two meshes. Thermoviscous check points solve the sequential linearized Navier--Stokes model \cite{Kampinga2011} with perfectly matched layers. Baffled-piston impedance and bare-hole transmission agree with closed forms within \ValMaxErrPct\%. Zeros are counted on two positive-frequency contours in the causal half-plane spanning 10 Hz to 5 kHz and 2 to 1200 Hz. The array model uses one piston per opening coupled by the Rayleigh mutual impedance at pitch \DiscPitchMm{} mm, cavity volume \DiscVolumeCc{} cm$^3$, tuning \DiscTuningHz{} Hz, and quality factor \DiscQ.
+
+\bibliography{refs}
+
+\end{document}

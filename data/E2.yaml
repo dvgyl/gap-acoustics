@@ -1,0 +1,101 @@
+# E2 validation data. Values were extracted by script; see method.
+id: E2
+source:
+  citation: "Gomperts M. C., The influence of viscosity on sound transmission through small circular apertures in walls of finite thickness, Acustica 15, 191-198 (1965)"
+  url: "https://publications.tno.nl/publication/34620660/2Ohc1A/gomperts-1965-influence.pdf"
+  pdf_sha256: 7c99ae35d8def23e51f309f8c081a5cdfc1b25ad250b24e2d32c4b29679af67f
+  scan: page images at 300 dpi
+figures:
+  fig5:
+    file: E2_fig5.csv
+    x: K = k a (a = tube radius)
+    y: "R_a = -10 log q_a, dB"
+    conditions:
+      d_mm: 29.4
+      l_mm: 528
+      incidence: "plane wave, normal"
+      air_T_celsius: 20
+  fig6:
+    file: E2_fig6.csv
+    x: K = k a
+    y: "R_min = -10 log q_max at the resonances, dB"
+    conditions:
+      d_mm: [4.4, 9.3, 29.4]
+      l_mm: 528
+      incidence: "plane wave, normal"
+      tube: "brass, wall 1.2 mm, in a plaster block"
+      air_T_celsius: 20
+    stated_accuracy:
+      largest_deviation_dB: 3
+      repeatability_dB: 2
+  fig7:
+    file: E2_fig7.csv
+    x: l_cm (tube length)
+    y: d_cm (tube diameter)
+    z: "R at the first resonance, plane wave, viscous loss only (Gomperts eq. 9 to 11)"
+    dangerous_diameter:
+      l_cm: 22
+      wall: single-brick wall
+      rule: "Delta R > 1 dB at the resonance frequency"
+      upper_tip: aperture in the middle of the wall
+      lower_tip: aperture in a corner
+      diffuse_correction_dB:
+        middle: -3
+        edge: -6
+        corner: -9
+  fig8:
+    file: E2_fig8.csv
+    x: f_kHz
+    y: "R of the wall without aperture, dB"
+    conditions:
+      wall_thickness_cm: 22
+      wall_area_m2: 11
+assumptions:
+  arrow_wall: "The arrow uses the wall of Fig. 8 (22 cm, 11 m2), the single-brick wall of the worked example on p. 197."
+method:
+  pass_A: "all grid lines found in the scan, least-squares calibration; circles = ring-template peaks; Fig. 7 = binary dark runs along columns; Fig. 8 = top thick run in each column"
+  pass_B: "outer frame lines only, each located by its own profile; circles = closed holes; Fig. 7 = darkness-weighted centres in a 5 px band; Fig. 8 = darkness-weighted centre"
+  labels: Fig. 7 contour labels and the two real pass-B-only circles of Fig. 6 were assigned by eye from check images; the tables are in the digitizing script
+  error: difference A - B per point
+digitizing:
+  fig6:
+    n: 26
+    n_A: 24
+    n_B: 26
+    n_dropped_outside_data: 35
+    rms_diff_dB: 0.0663019
+    max_abs_diff_dB: 0.0858087
+    calib_A_max_resid:
+      x: 0.00300578
+      y: 0.107801
+    per_series:
+      d4.4mm: 8
+      d9.3mm: 8
+      d29.4mm: 10
+  fig5:
+    n: 31
+    n_B: 31
+    rms_diff_dB: 0.101525
+    max_abs_diff_dB: 0.116107
+    calib_A_max_resid:
+      x: 0.00441349
+      y: 0.0946551
+  fig7:
+    n: 73
+    rms_diff_log10_d: 0.00247197
+    max_abs_diff_log10_d: 0.00806539
+    calib_A_max_resid:
+      x: 0.00413332
+      y: 0.00253211
+    arrow_tips_d_cm_A: [0.487977, 0.379991]
+    arrow_tips_d_cm_B: [0.488009, 0.380087]
+    arrow_l_cm: 22
+  fig8:
+    n: 29
+    rms_diff_dB: 0.0863539
+    max_abs_diff_dB: 0.130478
+    calib_A_max_resid:
+      x: 0.00247248
+      y: 0.134289
+digitized_on: 2026-11-30
+digitized_by: "automated script, two independent passes"

@@ -1,0 +1,94 @@
+# E3 validation data. Values were extracted by script; see method.
+id: E3
+source:
+  citation: "Griffin D., Accuracy of prediction methods for sound reduction of circular and slit-shaped apertures, Proc. ICSV25, Hiroshima, 8-12 July 2018"
+  pdf_sha256: a69e467c73b6f5eb4523eb25454e0f76e26fef2d82d2cffd6cba62e7c3dd19db
+  note: "The caption of Fig. 3 cites [2, 4, 5]; reference [2] is Mechel (a model). The legend names Gomperts and Kihlman 1967, which is reference [3]."
+figures:
+  fig2:
+    pdf_page: 6
+    file: E3_fig2.csv
+    x: f_band_Hz (third-octave band centre)
+    y: R_dB (aperture sound reduction)
+    conditions:
+      width_mm: 1.5
+      depth_mm: 75
+      lengths_m: [3.8, 6.8, 9.8]
+      mount: corner
+      method: sound reduction difference between reverberant rooms
+      lab: "Uris et al. 2004, Applied Acoustics 65, 421-430"
+    note: Griffin Table 3 lists depths 75 and 100 mm for this source; the caption gives 75 mm.
+  fig3:
+    pdf_page: 6
+    file: E3_fig3.csv
+    x: f_band_Hz (third-octave band centre)
+    y: R_dB (aperture sound reduction)
+    conditions:
+      width_mm: 2
+      depth_mm: 50
+      mount: mid
+      Trompette2009:
+        length_m: 0.5
+        method: sound intensity
+      GompertsKihlman1967:
+        length_m: 0.485 to 1.97 (not stated per test)
+        method: sound reduction difference
+      KimAn2009:
+        length_m: 1.2
+        method: sound reduction difference
+    predictions:
+      pred_Gomperts: "Gomperts 1964 diffuse slit formula, lossless"
+      pred_Mechel: "Mechel 1986, lossless, angle integral"
+criteria_source:
+  tolerance_dB: 3.3
+  basis: "smallest ISO 12999-1 reproducibility value (95%) quoted by Griffin"
+  band_range_Hz: [250, 3150]
+method:
+  pass_A: vector paths; band = nearest band centre between the 22 tick paths; y calibrated on the 8 tick paths of the left axis; marker = centre of the circle path
+  pass_B: raster at 600 dpi; axis and ticks found in the raster; marker = centroid of the colour blob after an opening with a disc of 26 px; line value = centre of the line pixels in the band column
+  error: difference A - B per point
+digitizing:
+  fig2:
+    Uris2004_L3.8m:
+      n: 18
+      n_B: 15
+      max_abs_diff_dB: 0.00373295
+      rms_diff_dB: 0.00231209
+    Uris2004_L6.8m:
+      n: 18
+      n_B: 11
+      max_abs_diff_dB: 0.184146
+      rms_diff_dB: 0.0946474
+    Uris2004_L9.8m:
+      n: 18
+      n_B: 18
+      max_abs_diff_dB: 0.00699859
+      rms_diff_dB: 0.00416485
+  fig3:
+    Trompette2009:
+      n: 14
+      n_B: 14
+      max_abs_diff_dB: 0.148581
+      rms_diff_dB: 0.0397571
+    GompertsKihlman1967:
+      n: 18
+      n_B: 17
+      max_abs_diff_dB: 0.032485
+      rms_diff_dB: 0.00869133
+    KimAn2009:
+      n: 16
+      n_B: 16
+      max_abs_diff_dB: 0.00350397
+      rms_diff_dB: 0.00202103
+    pred_Mechel:
+      n: 21
+      n_B: 20
+      max_abs_diff_dB: 0.252855
+      rms_diff_dB: 0.0676489
+    pred_Gomperts:
+      n: 21
+      n_B: 10
+      max_abs_diff_dB: 0.516373
+      rms_diff_dB: 0.234423
+digitized_on: 2026-11-30
+digitized_by: "automated script, two independent passes"

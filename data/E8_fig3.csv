@@ -1,0 +1,21 @@
+# E8 Fig. 3: calculated (2-D FDTD) normal-incidence transmission loss TLn of the empty slit
+# (Type A: 6 mm wide, 100 mm deep). Pass A = vector, top-left panel. Pass B = raster 1200 dpi.
+# See E8.yaml.
+series,f_band_Hz,TLn_dB_A,TLn_dB_B
+TypeA_FDTD,100,3.68975,3.62572
+TypeA_FDTD,125,3.82797,nan
+TypeA_FDTD,160,4.67535,4.71045
+TypeA_FDTD,200,4.26011,4.27306
+TypeA_FDTD,250,4.03558,4.01062
+TypeA_FDTD,315,5.34981,5.3578
+TypeA_FDTD,400,6.54273,6.54751
+TypeA_FDTD,500,6.94047,6.94991
+TypeA_FDTD,630,7.04428,7.03739
+TypeA_FDTD,800,6.05868,6.07512
+TypeA_FDTD,1000,3.46493,3.46826
+TypeA_FDTD,1250,-4.40264,-4.40483
+TypeA_FDTD,1600,-8.36224,-8.35887
+TypeA_FDTD,2000,1.40713,nan
+TypeA_FDTD,2500,-0.0969256,nan
+TypeA_FDTD,3150,-5.26694,-5.26212
+TypeA_FDTD,4000,-0.442759,-0.503279

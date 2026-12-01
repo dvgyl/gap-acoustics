@@ -1,0 +1,3 @@
+# Extra package for the finite element levels (gap_acoustics.fem).
+# Install with --no-deps: it needs only numpy and scipy (see requirements.txt).
+scikit-fem==12.0.2

@@ -1,0 +1,32 @@
+{
+ "about": "Reference values for tests/test_core.py. Each entry names its source.",
+ "V4_peak_table": {
+  "source": "planning check: lossy slit, d = 40 mm, normal incidence; peak sigma over lambda/pi, and the peak law",
+  "width_m": [0.004, 0.002, 0.001, 0.0005],
+  "peak_ratio": [0.87, 0.62, 0.23, 0.033],
+  "peak_law": [0.88, 0.63, 0.24, 0.038]
+ },
+ "V13_band_R": {
+  "source": "planning check: bare slit 2 mm x 40 mm, mid-wall, diffuse field, third-octave R_slit",
+  "width_m": 0.002,
+  "depth_m": 0.04,
+  "bands_hz": [500, 630, 800, 1000, 1250, 1600, 2000, 2500, 3150, 4000, 5000, 6300, 8000],
+  "R_dB": [4.3, 5.1, 5.9, 6.5, 6.9, 7.1, 6.8, 5.3, 0.6, -7.0, -3.7, -0.9, -4.6],
+  "tolerance_dB": 0.5
+ },
+ "ISO717_example": {
+  "source": "ISO 717-1:1996/Amd.1:2006, Annex C, Table C.1",
+  "bands_hz": [100, 125, 160, 200, 250, 315, 400, 500, 630, 800, 1000, 1250, 1600, 2000, 2500, 3150],
+  "R_dB": [20.4, 16.3, 17.7, 22.6, 22.4, 22.7, 24.8, 26.6, 28.0, 30.5, 31.8, 32.5, 33.4, 33.0, 31.0, 25.5],
+  "Rw": 30,
+  "C": -2,
+  "Ctr": -3
+ },
+ "STC_example": {
+  "source": "US Gypsum test USG-241-ST, figure in 'Determination of Sound Transmission Class' (usg.com), Montana State University course EELE 417. TL read from the plot; the printed deficiencies (sum 29, 8 dB at 2500 and 3150 Hz) fix every band that lies below the contour.",
+  "bands_hz": [125, 160, 200, 250, 315, 400, 500, 630, 800, 1000, 1250, 1600, 2000, 2500, 3150, 4000],
+  "TL_dB": [34, 37, 41, 41, 44, 47, 50, 54, 55, 56, 57, 58, 49, 46, 46, 52],
+  "deficiencies_dB": [0, 0, 0, 2, 2, 2, 0, 0, 0, 0, 0, 0, 5, 8, 8, 2],
+  "STC": 50
+ }
+}

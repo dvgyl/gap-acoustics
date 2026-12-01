@@ -1,0 +1,40 @@
+# E17: the wall case. A measured treated opening in a wall, with its measured untreated reference.
+# Result of the search: no usable open data set. No CSV file exists for E17.
+id: E17
+status: no published test
+needed: "a measured spectrum of a treated opening in a wall (resonators or cavities on the opening) and of the same opening without the treatment, wide enough to show the tuned band and the bands on both sides"
+candidates:
+  nieradka2018:
+    citation: "Nieradka P., Dobrucki A., Insertion loss of enclosures with lined slits, Euronoise 2018, Crete, paper 154, pp. 893-898"
+    url: "https://www.euronoise2018.eu/docs/papers/154_Euronoise2018.pdf"
+    pdf_sha256: 1a1eae0be94e5067961e45ea98dba1dcb897e638a3e9e5d9e4584ed5e43282cd
+    access: open, read in full
+    usable: false
+    reasons:
+      reference: "The insertion loss is the enclosure against no enclosure (ISO 11546-1). No spectrum of the same slit without its lining exists."
+      confounded: "Fig. 4(a) (wool cut 4 cm above the slit, 40 kg/m3) and Fig. 4(b) (wool to the edge, 80 kg/m3) differ in the wool density too, which changes the panel transmission and the interior absorption. Their difference is not the effect of the slit treatment."
+      treatment: "A porous lining on one slit wall, not a tuned resonator; there is no tuned band for criterion (a)."
+      band: "1/3-octave bands from 100 Hz to 5 kHz only."
+  field_fricke:
+    citation: "Field C. D., Fricke F. R., Theory and applications of quarter-wave resonators: a prelude to their use for attenuating noise entering buildings through ventilation openings, Applied Acoustics 53, 117-132 (1998); conference version: A multiple quarter-wave resonator system for the attenuation of noise entering buildings, Proc. Institute of Acoustics"
+    url: "https://www.ioa.org.uk/system/files/proceedings/c_field_f_fricke_a_multiple_quarter-wave_resonator_system_for_the_attenuation_of_noise_entering_buildings.pdf"
+    access: "journal paywalled; the conference PDF returns 'Not found' and a login page (checked 2026-11-30)"
+    usable: unknown
+    note: "Before and after measurement of resonator arrays in a ventilation opening of a building, in 1/3-octave bands. A search snippet reports more than 10 dB at 1.25 kHz. This is the closest candidate. A person must supply the PDF."
+  wang_hui_ng:
+    citation: "Wang Z., Hui C. K., Ng C. F., The acoustic performance of ventilated window with quarter-wave resonators and membrane absorber, Applied Acoustics 78, 1-6 (2014)"
+    access: paywalled
+    usable: unknown
+    note: "A person must supply the PDF."
+  lim_sonic_crystal_window:
+    citation: "Lim K.-M., Lee H. M., Tan L. B., Lee H. P., Incorporating sonic crystals in windows for noise attenuation, Proc. Institute of Acoustics"
+    url: "https://www.ioa.org.uk/system/files/publications/K-M%20LIM%20HM%20LEE%20LB%20TAN%20HP%20LEE%20INCORPORATING%20SONIC%20CRYSTALS%20IN%20WINDOWS%20FOR%20NOISE%20ATTENUATION.pdf"
+    access: "the PDF returns a login page (checked 2026-11-30)"
+    usable: unknown
+    note: "A window with sonic crystals, measured with and without Helmholtz resonators in a reverberation chamber (from the search summary). A person must supply the PDF."
+search:
+  queries:
+    q1: "Nieradka Euronoise 2018 enclosure lined slits insertion loss paper 154"
+    q2: "open access measured insertion loss ventilation slot quarter-wave resonators wall opening untreated reference negative insertion loss"
+    q3: "open access measured sound transmission ventilated window or opening with and without Helmholtz or quarter-wave resonators, transmission suite, third-octave insertion loss, negative below resonance (extended mode)"
+  date: 2026-11-30

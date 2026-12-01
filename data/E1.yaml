@@ -1,0 +1,65 @@
+# E1 validation data. Values were extracted by script; see method.
+id: E1
+source:
+  citation: "Brandao R., Holley J. R., Schnitzer O., Boundary-layer effects on electromagnetic and acoustic extraordinary transmission through narrow slits, Proc. R. Soc. A 476, 20200444 (2020)"
+  version: "arXiv:2006.04276 (27 pages)"
+  data_origin: "Ward G. P. et al., Phys. Rev. Lett. 115, 044302 (2015), replotted by the authors"
+  pdf_sha256: 0878d0c0cf6cc973a32db272b17e5ee6d3a5e28e4738f184bc8c9aa0d69181cd
+figures:
+  fig4:
+    pdf_page: 17
+    caption: Fundamental resonance of acoustic transmission through a single slit
+    file: E1_fig4.csv
+    x: "w_mm (slit width, mm)"
+    y: "f_kHz (resonance frequency, kHz)"
+    conditions:
+      geometry: single slit
+      plate_thickness_mm: 35
+      plate: aluminium
+      air_T_celsius: 20
+      mode: 1
+  fig7:
+    pdf_page: 24
+    caption: Fundamental resonance of a periodic slit array
+    file: E1_fig7.csv
+    x: "w_mm (slit width, mm)"
+    y: "f_kHz (resonance frequency, kHz)"
+    conditions:
+      geometry: periodic slit array
+      plate_thickness_mm: 19.8
+      plate: aluminium
+      period_minus_width_mm: 2.91
+      air_T_celsius: 20
+      mode: 1
+method:
+  pass_A: vector paths from the PDF content stream; axes calibrated on the tick-mark paths; marker = centroid of the three triangle vertices
+  pass_B: raster at 1200 dpi; axes calibrated on tick marks found in the raster; marker = centre of the bounding box of the filled marker
+  error: difference A - B per point; it includes the unknown anchor point of a triangle marker
+  tool: "research digitizing script (pymupdf 2.2, numpy, scipy)"
+digitizing:
+  fig4:
+    calib_A_max_resid:
+      x: 1.11022e-15
+      y: 3.55271e-15
+    calib_B_max_resid:
+      x: 8.44404e-05
+      y: 0.000113202
+    n_points: 18
+    diff_A_minus_B:
+      w_mm_max_abs: 0.000237174
+      f_kHz_max_abs: 0.00388653
+      f_kHz_rms: 0.00358087
+  fig7:
+    calib_A_max_resid:
+      x: 1.77636e-15
+      y: 1.77636e-15
+    calib_B_max_resid:
+      x: 3.46945e-17
+      y: 5.32907e-15
+    n_points: 11
+    diff_A_minus_B:
+      w_mm_max_abs: 0.00371795
+      f_kHz_max_abs: 0.00587841
+      f_kHz_rms: 0.00556012
+digitized_on: 2026-11-30
+digitized_by: "automated script, two independent passes"

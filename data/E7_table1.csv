@@ -1,0 +1,11 @@
+# E7 Table 1: measured slit widths of doors (survey). Text of the PDF; both passes identical.
+apt,n_doors,w_min_mm,w_max_mm,w_avg_mm,w_sd_mm,position
+D,6,8.1,11.4,9.5,1.13,lower part
+T,21,3.7,12.8,6.3,2.16,lower part
+K,9,3.2,4.9,3.9,0.55,lower part
+S,11,4.2,13.6,7.8,3.23,lower part
+P,6,5.7,11.5,8.9,2.56,lower part
+H1,2,7.4,11.9,9.7,3.18,lower part
+W,12,4.5,10.5,7.9,2.07,lower part
+W,12,1.5,4.5,3,0.9,upper part
+W,12,1.5,4.7,2.8,0.93,vertical part

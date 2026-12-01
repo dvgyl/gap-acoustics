@@ -1,0 +1,182 @@
+{
+ "study": "diagnose_E3",
+ "question": "Is the model error for each laboratory inside the disagreement between the laboratories?",
+ "code_version": {
+  "gap_acoustics": "0.1.0",
+  "library_sha256": "7f15c6ab356111d441cafa2313079c8ce69405dfe1c47a22583ec5eef2446240",
+  "study_sha256": "222640e77929554ef47725dab7fb1bec7216ee70625b5133d5a96b77cca58c87",
+  "numpy": "2.5.3"
+ },
+ "air": {
+  "T_celsius": 20.0,
+  "p_atm": 101325.0,
+  "c0": 343.23197767690584,
+  "rho0": 1.2041183163746156,
+  "mu": 1.8134058821488238e-05,
+  "nu": 1.5060030708682049e-05,
+  "Pr": 0.707,
+  "gamma": 1.4
+ },
+ "inputs": {
+  "validate_E3_json_study_sha256": "3f0a799d4d2e0a4a14fef84e46fdef0abd92f9afd58440717cc762ab0554d9dd",
+  "data": {
+   "E3.yaml": "d382eb7f0c39376e1dac7ec5964a0d77875cb35fbaa0bbfacbf4bd2b90a1dd06",
+   "E3_fig2.csv": "95cd4c48cfbd4742cd5d9d2c58a0111cb0e4f2c9735abff99c88973477f2b7e8",
+   "E3_fig3.csv": "6fb8cbee24865e6a057295167d9461643e9ea85e1fbcc1d0ca1215cfb968f21e"
+  }
+ },
+ "findings": {
+  "per_lab": {
+   "Trompette2009": {
+    "model_mae_dB": 3.279027933874105,
+    "mean_mae_to_other_labs_dB": 7.163763574999999,
+    "model_closer": true
+   },
+   "GompertsKihlman1967": {
+    "model_mae_dB": 4.0667131341478155,
+    "mean_mae_to_other_labs_dB": 4.958327891666666,
+    "model_closer": true
+   },
+   "KimAn2009": {
+    "model_mae_dB": 4.448319498612485,
+    "mean_mae_to_other_labs_dB": 5.496163066666666,
+    "model_closer": true
+   }
+  },
+  "bands_inside_lab_range": "10 of 12",
+  "model_mae_to_lab_mean_dB": 2.0923043695079664,
+  "mean_lab_range_dB": 8.809127266666666
+ },
+ "results": {
+  "per_lab": {
+   "Trompette2009": {
+    "model_mae_dB": 3.279027933874105,
+    "model_mean_dB": -3.2532792513875157,
+    "mae_to_other_labs_dB": {
+     "GompertsKihlman1967": 6.625928399999999,
+     "KimAn2009": 7.70159875
+    },
+    "mean_mae_to_other_labs_dB": 7.163763574999999,
+    "model_closer_than_other_labs": true
+   },
+   "GompertsKihlman1967": {
+    "model_mae_dB": 4.0667131341478155,
+    "model_mean_dB": 2.6559608152791516,
+    "mae_to_other_labs_dB": {
+     "Trompette2009": 6.625928399999999,
+     "KimAn2009": 3.2907273833333335
+    },
+    "mean_mae_to_other_labs_dB": 4.958327891666666,
+    "model_closer_than_other_labs": true
+   },
+   "KimAn2009": {
+    "model_mae_dB": 4.448319498612485,
+    "model_mean_dB": 4.448319498612485,
+    "mae_to_other_labs_dB": {
+     "Trompette2009": 7.70159875,
+     "GompertsKihlman1967": 3.2907273833333335
+    },
+    "mean_mae_to_other_labs_dB": 5.496163066666666,
+    "model_closer_than_other_labs": true
+   }
+  },
+  "bands": [
+   {
+    "f_Hz": 250.0,
+    "model_dB": 3.3661510466963627,
+    "lab_min_dB": -2.16523,
+    "lab_max_dB": 5.94722,
+    "n_labs": 3,
+    "inside": true
+   },
+   {
+    "f_Hz": 315.0,
+    "model_dB": 4.2249703433385815,
+    "lab_min_dB": -0.915866,
+    "lab_max_dB": 16.7495,
+    "n_labs": 3,
+    "inside": true
+   },
+   {
+    "f_Hz": 400.0,
+    "model_dB": 5.065082146367194,
+    "lab_min_dB": -0.0533936,
+    "lab_max_dB": 6.94732,
+    "n_labs": 3,
+    "inside": true
+   },
+   {
+    "f_Hz": 500.0,
+    "model_dB": 5.871907657720861,
+    "lab_min_dB": -1.55355,
+    "lab_max_dB": 5.84782,
+    "n_labs": 3,
+    "inside": false
+   },
+   {
+    "f_Hz": 630.0,
+    "model_dB": 6.622229996479488,
+    "lab_min_dB": -0.0533936,
+    "lab_max_dB": 10.3483,
+    "n_labs": 3,
+    "inside": true
+   },
+   {
+    "f_Hz": 800.0,
+    "model_dB": 7.278044437198674,
+    "lab_min_dB": 1.94681,
+    "lab_max_dB": 7.14764,
+    "n_labs": 3,
+    "inside": false
+   },
+   {
+    "f_Hz": 1000.0,
+    "model_dB": 7.774786456886944,
+    "lab_min_dB": 3.0356,
+    "lab_max_dB": 10.4477,
+    "n_labs": 3,
+    "inside": true
+   },
+   {
+    "f_Hz": 1250.0,
+    "model_dB": 7.996432850213204,
+    "lab_min_dB": 3.01878,
+    "lab_max_dB": 10.1479,
+    "n_labs": 3,
+    "inside": true
+   },
+   {
+    "f_Hz": 1600.0,
+    "model_dB": 7.714163433093265,
+    "lab_min_dB": 2.65789,
+    "lab_max_dB": 10.4477,
+    "n_labs": 3,
+    "inside": true
+   },
+   {
+    "f_Hz": 2000.0,
+    "model_dB": 6.390614528567225,
+    "lab_min_dB": 0.546056,
+    "lab_max_dB": 9.24724,
+    "n_labs": 3,
+    "inside": true
+   },
+   {
+    "f_Hz": 2500.0,
+    "model_dB": 2.067587055499486,
+    "lab_min_dB": -4.04157,
+    "lab_max_dB": 6.34787,
+    "n_labs": 3,
+    "inside": true
+   },
+   {
+    "f_Hz": 3150.0,
+    "model_dB": -6.638480968711469,
+    "lab_min_dB": -7.05869,
+    "lab_max_dB": 1.44676,
+    "n_labs": 3,
+    "inside": true
+   }
+  ]
+ }
+}

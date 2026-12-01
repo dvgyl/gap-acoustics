@@ -1,0 +1,57 @@
+# E8 validation data. Values were extracted by script; see method.
+id: E8
+source:
+  citation: "Asakura T., Sakamoto S., Sakimoto Y., Satoh F., Tachibana H., Leak transmission characteristic of slit-shaped apertures and effect of porous type absorption on reducing propagating sound, Acoust. Sci. Technol. 30(2), 147-150 (2009)"
+  doi: 10.1250/ast.30.147
+  pdf_sha256: 4701062d28e6c1223ee00d2d91d75d5d9b508a531f1867c70c56725f877f82eb
+figures:
+  fig3:
+    pdf_page: 148
+    file: E8_fig3.csv
+    x: f_band_Hz (third-octave band centre)
+    y: "TLn_dB (normal-incidence transmission loss, 2-D FDTD calculation)"
+    conditions:
+      width_mm: 6
+      depth_mm: 100
+      geometry: "2-D, point source in front of the aperture, energy through a closed receiving line"
+      mount: mid
+  fig5:
+    pdf_page: 149
+    file: E8_fig5.csv
+    x: f_band_Hz (third-octave band centre)
+    y: TL_dB (measured transmission loss of the aperture)
+    conditions:
+      width_mm: 6
+      depth_mm: 100
+      length_m: 1.8
+      mount: mid
+      method: "scanning sound intensity; reverberation room to anechoic room; corrected for the wall path; data with F_pI > 10 dB removed"
+note: The measured data are in Fig. 5. Fig. 3 is the FDTD calculation that the text compares with.
+method:
+  pass_A: vector paths; band index from the 20 tick paths; y from the 9 tick paths; marker = centre of the marker path
+  pass_B: raster at 1200 dpi; frame and ticks found in the raster; Type A circles by ring-template matching
+  check: Fig. 3 Type A read from all four panels; the spread is given as max_spread_over_4_panels_dB
+  error: difference A - B per point
+digitizing:
+  fig3:
+    n: 17
+    n_B: 14
+    max_abs_diff_dB: 0.0640324
+    rms_diff_dB: 0.027163
+    max_spread_over_4_panels_dB: 0.0154747
+    n_points_per_panel:
+      top_left_B: 17
+      top_right_D: 17
+      bottom_left_C: 18
+      bottom_right_E: 17
+  fig5:
+    n: 18
+    n_B: 16
+    max_abs_diff_dB: 0.0516345
+    rms_diff_dB: 0.0217172
+    n_points:
+      TypeA: 18
+      TypeD3: 16
+      TypeE3: 14
+digitized_on: 2026-11-30
+digitized_by: "automated script, two independent passes"

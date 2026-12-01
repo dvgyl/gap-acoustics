@@ -1,0 +1,732 @@
+{
+ "study": "validate_devices",
+ "created_utc": "2026-12-01T20:32:15+00:00",
+ "code_version": {
+  "gap_acoustics": "0.1.0",
+  "source_sha256": "56be00cf20847a7ecc229177b0bff5989aea0edbc1dd27b22ac860d13e1102da",
+  "python": "3.14.6",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "air": {
+  "T_celsius": 20.0,
+  "p_atm": 101325.0,
+  "c0": 343.23197767690584,
+  "rho0": 1.2041183163746156,
+  "mu": 1.8134058821488238e-05,
+  "nu": 1.5060030708682049e-05,
+  "Pr": 0.707,
+  "gamma": 1.4,
+  "thermal": true
+ },
+ "inputs": {
+  "prefactors_db_m": {
+   "adiabatic": 42.86314729961156,
+   "isothermal": 60.008406219456184
+  },
+  "T45_tolerance": 1.1,
+  "ceilings_db": [
+   30.0,
+   40.0,
+   50.0
+  ]
+ },
+ "data": {
+  "E19": {
+   "devices": [
+    {
+     "name": "Dong 2021 Fig. 1d (16-resonator hybrid)",
+     "citation": "R. Dong et al., Phys. Rev. Applied 15, 024044 (2021)",
+     "band_hz": [
+      400.0,
+      1600.0
+     ],
+     "octaves": 2.0,
+     "c0_m_s": 343.0,
+     "area_tube_m2": 0.007853981633974483,
+     "v_cav_m3": 0.00025647870369088413,
+     "delta_v_m3": -7.919418815987807e-05,
+     "delta_l_eff_m": 0.30134527894214885,
+     "kappa": 1.0,
+     "volume_note": "Annular air envelope minus 2 radial 1-mm partitions/layer; full Delta V includes displaced solid shells",
+     "I_A_db_m": 5.562080543884592,
+     "I_B_db_m": 5.5285484343772655,
+     "pass_rel_diff": 0.0060286990169883155,
+     "ceiling_sensitivity": {
+      "30dB": {
+       "I_A": 5.562080543884592,
+       "I_B": 5.5285484343772655,
+       "rel_diff": 0.0060286990169883155
+      },
+      "40dB": {
+       "I_A": 5.562080543884592,
+       "I_B": 5.5285484343772655,
+       "rel_diff": 0.0060286990169883155
+      },
+      "50dB": {
+       "I_A": 5.562080543884592,
+       "I_B": 5.5285484343772655,
+       "rel_diff": 0.0060286990169883155
+      }
+     },
+     "bounds_db_m": {
+      "cav_42p9": 1.3997339143194019,
+      "cav_60p0": 1.9596274800471625,
+      "full_42p9": 12.484404368591704,
+      "full_60p0": 12.311523284292441,
+      "full_42p9_upper_envelope": 14.328827766049622
+     },
+     "shares_of_bound": {
+      "I_over_cav_42p9": 3.9736699146773655,
+      "I_over_cav_60p0": 2.8383356533409754,
+      "I_over_full_42p9": 0.44552229963631174,
+      "I_over_full_60p0": 0.45177842054532186,
+      "I_over_full_42p9_upper_envelope": 0.388174150370015
+     },
+     "T45_status": "pass"
+    },
+    {
+     "name": "Dong 2021 Fig. 4d (64-resonator hybrid)",
+     "citation": "R. Dong et al., Phys. Rev. Applied 15, 024044 (2021)",
+     "band_hz": [
+      250.0,
+      2000.0
+     ],
+     "octaves": 3.0,
+     "c0_m_s": 343.0,
+     "area_tube_m2": 0.007853981633974483,
+     "v_cav_m3": 0.0002496147036908841,
+     "delta_v_m3": -8.605818815987816e-05,
+     "delta_l_eff_m": 0.30134527894214885,
+     "kappa": 1.0,
+     "volume_note": "Annular air envelope minus 8 radial 1-mm partitions/layer; full Delta V includes displaced solid shells",
+     "I_A_db_m": 7.256192813026958,
+     "I_B_db_m": 7.269412843957583,
+     "pass_rel_diff": 0.0018218963127455724,
+     "ceiling_sensitivity": {
+      "30dB": {
+       "I_A": 7.256192813026958,
+       "I_B": 7.269412843957583,
+       "rel_diff": 0.0018218963127455724
+      },
+      "40dB": {
+       "I_A": 7.256192813026958,
+       "I_B": 7.269412843957583,
+       "rel_diff": 0.0018218963127455724
+      },
+      "50dB": {
+       "I_A": 7.256192813026958,
+       "I_B": 7.269412843957583,
+       "rel_diff": 0.0018218963127455724
+      }
+     },
+     "bounds_db_m": {
+      "cav_42p9": 1.36227359714832,
+      "cav_60p0": 1.9071830360076478,
+      "full_42p9": 12.44694405142062,
+      "full_60p0": 12.259078840252926,
+      "full_42p9_upper_envelope": 14.328827766049622
+     },
+     "shares_of_bound": {
+      "I_over_cav_42p9": 5.326531196241724,
+      "I_over_cav_60p0": 3.804665140172661,
+      "I_over_full_42p9": 0.5829698264128358,
+      "I_over_full_60p0": 0.5919035930498389,
+      "I_over_full_42p9_upper_envelope": 0.5064051945839984
+     },
+     "T45_status": "pass"
+    },
+    {
+     "name": "Lloyd 2026 Fig. 8a (5x5 annular slit silencer)",
+     "citation": "J. Lloyd et al., J. Phys. D: Appl. Phys. 59, 015114 (2026)",
+     "band_hz": [
+      100.0,
+      2000.0
+     ],
+     "octaves": 4.321928094887363,
+     "c0_m_s": 343.0,
+     "area_tube_m2": 0.007853981633974483,
+     "v_cav_m3": 0.0047453757032473835,
+     "delta_v_m3": 0.0047453757032473835,
+     "delta_l_eff_m": 0.0,
+     "kappa": 1.0,
+     "volume_note": "Folded slit air volume estimated from Table 2 wall deductions (4.74 L); 7.66 L outer envelope reported alongside",
+     "I_A_db_m": 9.484779292784426,
+     "I_B_db_m": 9.245632800140413,
+     "pass_rel_diff": 0.025213711912721468,
+     "ceiling_sensitivity": {
+      "30dB": {
+       "I_A": 9.484130738878203,
+       "I_B": 9.245632800140413,
+       "rel_diff": 0.025147053040941128
+      },
+      "40dB": {
+       "I_A": 9.484779292784426,
+       "I_B": 9.245632800140413,
+       "rel_diff": 0.025213711912721468
+      },
+      "50dB": {
+       "I_A": 9.484779292784426,
+       "I_B": 9.245632800140413,
+       "rel_diff": 0.025213711912721468
+      }
+     },
+     "bounds_db_m": {
+      "cav_42p9": 25.89791359842531,
+      "cav_60p0": 36.25707903779543,
+      "full_42p9": 25.89791359842531,
+      "full_60p0": 36.25707903779543,
+      "full_42p9_upper_envelope": 41.79156861712128
+     },
+     "shares_of_bound": {
+      "I_over_cav_42p9": 0.3662371973223795,
+      "I_over_cav_60p0": 0.26159799808741396,
+      "I_over_full_42p9": 0.3662371973223795,
+      "I_over_full_60p0": 0.26159799808741396,
+      "I_over_full_42p9_upper_envelope": 0.22695437397146842
+     },
+     "T45_status": "pass"
+    },
+    {
+     "name": "Wang & Mao 2021 Fig. 13a (1 absorber + 3 mm sponge)",
+     "citation": "H. Wang & Q. Mao, Symmetry 13, 1835 (2021)",
+     "band_hz": [
+      100.0,
+      600.0
+     ],
+     "octaves": 2.584962500721156,
+     "c0_m_s": 343.0,
+     "area_tube_m2": 0.028900000000000006,
+     "v_cav_m3": 0.000598512,
+     "delta_v_m3": 0.000598512,
+     "delta_l_eff_m": 0.0,
+     "kappa": 1.4,
+     "volume_note": "Exact coiled channel air volume from Fig. 1d (598.5 cm^3/unit); kappa=1.4 for 3 mm sponge",
+     "I_A_db_m": 7.56802417289951,
+     "I_B_db_m": 7.556492131434129,
+     "pass_rel_diff": 0.0015237849671089247,
+     "ceiling_sensitivity": {
+      "30dB": {
+       "I_A": 7.56802417289951,
+       "I_B": 7.556492131434129,
+       "rel_diff": 0.0015237849671089247
+      },
+      "40dB": {
+       "I_A": 7.56802417289951,
+       "I_B": 7.556492131434129,
+       "rel_diff": 0.0015237849671089247
+      },
+      "50dB": {
+       "I_A": 7.56802417289951,
+       "I_B": 7.556492131434129,
+       "rel_diff": 0.0015237849671089247
+      }
+     },
+     "bounds_db_m": {
+      "cav_42p9": 1.2427595578968564,
+      "cav_60p0": 1.2427595578968564,
+      "full_42p9": 1.2427595578968564,
+      "full_60p0": 1.2427595578968564
+     },
+     "shares_of_bound": {
+      "I_over_cav_42p9": 6.089692993958549,
+      "I_over_cav_60p0": 6.089692993958549,
+      "I_over_full_42p9": 6.089692993958549,
+      "I_over_full_60p0": 6.089692993958549
+     },
+     "T45_status": "fail"
+    },
+    {
+     "name": "Wang & Mao 2021 Fig. 13b (2 absorbers + 3 mm sponge)",
+     "citation": "H. Wang & Q. Mao, Symmetry 13, 1835 (2021)",
+     "band_hz": [
+      100.0,
+      600.0
+     ],
+     "octaves": 2.584962500721156,
+     "c0_m_s": 343.0,
+     "area_tube_m2": 0.028900000000000006,
+     "v_cav_m3": 0.001197024,
+     "delta_v_m3": 0.001197024,
+     "delta_l_eff_m": 0.0,
+     "kappa": 1.4,
+     "volume_note": "Exact coiled channel air volume (2 units = 1197.0 cm^3); kappa=1.4 for 3 mm sponge",
+     "I_A_db_m": 12.138596703543229,
+     "I_B_db_m": 12.073380288346073,
+     "pass_rel_diff": 0.005372648650409452,
+     "ceiling_sensitivity": {
+      "30dB": {
+       "I_A": 12.138596703543229,
+       "I_B": 12.073380288346073,
+       "rel_diff": 0.005372648650409452
+      },
+      "40dB": {
+       "I_A": 12.138596703543229,
+       "I_B": 12.073380288346073,
+       "rel_diff": 0.005372648650409452
+      },
+      "50dB": {
+       "I_A": 12.138596703543229,
+       "I_B": 12.073380288346073,
+       "rel_diff": 0.005372648650409452
+      }
+     },
+     "bounds_db_m": {
+      "cav_42p9": 2.485519115793713,
+      "cav_60p0": 2.485519115793713,
+      "full_42p9": 2.485519115793713,
+      "full_60p0": 2.485519115793713
+     },
+     "shares_of_bound": {
+      "I_over_cav_42p9": 4.88372695523082,
+      "I_over_cav_60p0": 4.88372695523082,
+      "I_over_full_42p9": 4.88372695523082,
+      "I_over_full_60p0": 4.88372695523082
+     },
+     "T45_status": "fail"
+    },
+    {
+     "name": "Wang & Mao 2021 Fig. 13c (4 absorbers + 3 mm sponge)",
+     "citation": "H. Wang & Q. Mao, Symmetry 13, 1835 (2021)",
+     "band_hz": [
+      100.0,
+      600.0
+     ],
+     "octaves": 2.584962500721156,
+     "c0_m_s": 343.0,
+     "area_tube_m2": 0.028900000000000006,
+     "v_cav_m3": 0.002394048,
+     "delta_v_m3": 0.002394048,
+     "delta_l_eff_m": 0.0,
+     "kappa": 1.4,
+     "volume_note": "Exact coiled channel air volume (4 units = 2394.0 cm^3); kappa=1.4 for 3 mm sponge",
+     "I_A_db_m": 12.46541681868283,
+     "I_B_db_m": 12.414381981630694,
+     "pass_rel_diff": 0.004094113963012131,
+     "ceiling_sensitivity": {
+      "30dB": {
+       "I_A": 12.46541681868283,
+       "I_B": 12.414381981630694,
+       "rel_diff": 0.004094113963012131
+      },
+      "40dB": {
+       "I_A": 12.46541681868283,
+       "I_B": 12.414381981630694,
+       "rel_diff": 0.004094113963012131
+      },
+      "50dB": {
+       "I_A": 12.46541681868283,
+       "I_B": 12.414381981630694,
+       "rel_diff": 0.004094113963012131
+      }
+     },
+     "bounds_db_m": {
+      "cav_42p9": 4.971038231587426,
+      "cav_60p0": 4.971038231587426,
+      "full_42p9": 4.971038231587426,
+      "full_60p0": 4.971038231587426
+     },
+     "shares_of_bound": {
+      "I_over_cav_42p9": 2.5076083180117057,
+      "I_over_cav_60p0": 2.5076083180117057,
+      "I_over_full_42p9": 2.5076083180117057,
+      "I_over_full_60p0": 2.5076083180117057
+     },
+     "T45_status": "fail"
+    }
+   ],
+   "excluded_candidates": [
+    {
+     "paper": "Jimenez et al., Sci. Rep. 7, 13595 (2017)",
+     "rule": "I4/I5",
+     "reason": "SAP spans 150-450 Hz (1.58 octaves < 2); RTA plots linear |T|^2 flat on y=0 across 250-1200 Hz (unresolvable TL > 20 dB)"
+    },
+    {
+     "paper": "Zhang et al., Materials 18, 2029 (2025)",
+     "rule": "I4",
+     "reason": "Measured STL spans 600-1800 Hz (1.58 octaves < 2 octaves)"
+    },
+    {
+     "paper": "Yang et al., Sci. Rep. 15, 04885 (2025)",
+     "rule": "I4",
+     "reason": "Measured cylindrical PGUOM TL spans 600-1600 Hz (1.42 octaves < 2 octaves)"
+    },
+    {
+     "paper": "Xiang et al., Extreme Mech. Lett. 39, 100786 (2020)",
+     "rule": "I2/I4",
+     "reason": "Plots absorption spectra rather than >= 2-octave TL/|T|^2"
+    },
+    {
+     "paper": "Wu et al., Appl. Phys. Lett. 112, 103505 (2018)",
+     "rule": "I2/I4",
+     "reason": "Plots narrowband absorption (~250-500 Hz) rather than >= 2-octave TL"
+    },
+    {
+     "paper": "Zhang et al., arXiv:1710.10554 (2017)",
+     "rule": "I2/I4",
+     "reason": "Anechoic chamber 4200-8500 Hz (1.02 octaves, not a duct test)"
+    },
+    {
+     "paper": "Cho et al., Mater. Today Commun. (2025)",
+     "rule": "I3/I4",
+     "reason": "VAE inverse-design study lacking complete fabricated specimen volume & 2-octave TL"
+    },
+    {
+     "paper": "Lyu et al., arXiv:2604.02517 (2026)",
+     "rule": "I2",
+     "reason": "Numerical waveguide study without measured duct TL"
+    },
+    {
+     "paper": "Ghaffarivardavagh et al., PRB 99, 024302 (2019)",
+     "rule": "I4/I6",
+     "reason": "Paywalled APS full text and 300-600 Hz (1 octave < 2 octaves)"
+    },
+    {
+     "paper": "Zhang et al., JASA Express Lett. 3, 073602 (2023)",
+     "rule": "I1",
+     "reason": "Contains moving elastic membrane"
+    },
+    {
+     "paper": "Zhou et al., Sci. Rep. 12, 21673 (2022)",
+     "rule": "I1",
+     "reason": "Contains moving elastic membrane"
+    }
+   ],
+   "n_devices": 6,
+   "n_groups": 3,
+   "n_pass": 3,
+   "T45_overall": "fail (3 of 6 pass)",
+   "wang_diagnostic_note": "In Wang & Mao (2021) Figs. 12-13, the measured 100-280 Hz baseline sits at 1.1-3.4 dB (independent of absorber count N=1,2,4; their own analytical curve is ~0.2 dB there), indicating unmodeled PMMA duct wall vibration or low-frequency four-microphone bias. All three non-PMMA rigid-duct devices (Dong 16-res, Dong 64-res, Lloyd 25-res) pass cleanly at 31-76% of the zero-free-parameter bound.",
+   "E16_reference": {
+    "citation": "S. Qu et al., Phys. Rev. Lett. 136, 226902 (2026)",
+    "preregistered_criteria_passed": 3,
+    "preregistered_criteria_total": 6,
+    "post_hoc_full_law_shares": {
+     "T32c-foam": 0.832341856110669,
+     "T32c-helmholtz": 0.9736763358242404,
+     "T32c-fano": 0.897521982438102
+    }
+   }
+  },
+  "E18": {
+   "scope": "Low-frequency consistency check only (data stop at 200 Hz); never a test of the zero sum.",
+   "T46a_axis_check": {
+    "fig3_energetic_mean_dB": {
+     "w_2mm": 21.383150163091862,
+     "w_0p5mm": 9.103005243987244,
+     "authors_table": 11.3
+    },
+    "fig7_energetic_mean_dB": {
+     "w_2mm": 3.299555842482414,
+     "w_0p5mm": 0.4430684507667215,
+     "authors_table": 1.4
+    },
+    "passed": false
+   },
+   "T46b_sign_above_400Hz": {
+    "min_unflagged_IL_dB": 4.7775,
+    "threshold_dB": -3.0,
+    "passed": true
+   },
+   "T46c_budget_exceedance": {
+    "measured_unflagged_band_area_db_m": 7.737234008807642,
+    "wall_bound_V100cm2_db_m": 1.9747470352866914,
+    "exceeds_bound": true,
+    "implication": "Predicts mandatory low-frequency amplification (IL < 0) below the 200 Hz measurement cutoff."
+   },
+   "T46_status": "not decidable",
+   "bands": [
+    {
+     "f_Hz": 200.0,
+     "Ts_fig3_2mm": 2.0549999999999997,
+     "Ts_fig7_2mm": 3.9355,
+     "IL_2mm_dB": -1.8805000000000005,
+     "flagged": true,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 250.0,
+     "Ts_fig3_2mm": 6.98,
+     "Ts_fig7_2mm": 4.709,
+     "IL_2mm_dB": 2.271000000000001,
+     "flagged": true,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 315.0,
+     "Ts_fig3_2mm": 5.87,
+     "Ts_fig7_2mm": 4.1545000000000005,
+     "IL_2mm_dB": 1.7154999999999996,
+     "flagged": false,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 400.0,
+     "Ts_fig3_2mm": 6.84,
+     "Ts_fig7_2mm": 3.9699999999999998,
+     "IL_2mm_dB": 2.87,
+     "flagged": true,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 500.0,
+     "Ts_fig3_2mm": 8.6,
+     "Ts_fig7_2mm": 3.8225,
+     "IL_2mm_dB": 4.7775,
+     "flagged": false,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 630.0,
+     "Ts_fig3_2mm": 11.49,
+     "Ts_fig7_2mm": 3.3810000000000002,
+     "IL_2mm_dB": 8.109,
+     "flagged": false,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 800.0,
+     "Ts_fig3_2mm": 12.285,
+     "Ts_fig7_2mm": 3.7329999999999997,
+     "IL_2mm_dB": 8.552,
+     "flagged": true,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 1000.0,
+     "Ts_fig3_2mm": 13.815000000000001,
+     "Ts_fig7_2mm": 5.015499999999999,
+     "IL_2mm_dB": 8.799500000000002,
+     "flagged": true,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 1250.0,
+     "Ts_fig3_2mm": 17.189999999999998,
+     "Ts_fig7_2mm": 3.9835000000000003,
+     "IL_2mm_dB": 13.206499999999998,
+     "flagged": false,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 1600.0,
+     "Ts_fig3_2mm": 26.095,
+     "Ts_fig7_2mm": 2.7925,
+     "IL_2mm_dB": 23.3025,
+     "flagged": false,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 2000.0,
+     "Ts_fig3_2mm": 26.939999999999998,
+     "Ts_fig7_2mm": 1.019,
+     "IL_2mm_dB": 25.921,
+     "flagged": false,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 2500.0,
+     "Ts_fig3_2mm": 22.11,
+     "Ts_fig7_2mm": 0.1915,
+     "IL_2mm_dB": 21.918499999999998,
+     "flagged": false,
+     "floor_limited": true
+    },
+    {
+     "f_Hz": 3150.0,
+     "Ts_fig3_2mm": 24.305,
+     "Ts_fig7_2mm": 1.0875,
+     "IL_2mm_dB": 23.2175,
+     "flagged": false,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 4000.0,
+     "Ts_fig3_2mm": 26.205,
+     "Ts_fig7_2mm": 4.148,
+     "IL_2mm_dB": 22.057,
+     "flagged": false,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 5000.0,
+     "Ts_fig3_2mm": 25.375,
+     "Ts_fig7_2mm": 5.6125,
+     "IL_2mm_dB": 19.7625,
+     "flagged": false,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 6300.0,
+     "Ts_fig3_2mm": 23.314999999999998,
+     "Ts_fig7_2mm": 1.8,
+     "IL_2mm_dB": 21.514999999999997,
+     "flagged": false,
+     "floor_limited": false
+    },
+    {
+     "f_Hz": 8000.0,
+     "Ts_fig3_2mm": 15.035,
+     "Ts_fig7_2mm": 0.244,
+     "IL_2mm_dB": 14.791,
+     "flagged": false,
+     "floor_limited": true
+    },
+    {
+     "f_Hz": 10000.0,
+     "Ts_fig3_2mm": 5.234999999999999,
+     "Ts_fig7_2mm": 0.062,
+     "IL_2mm_dB": 5.172999999999999,
+     "flagged": false,
+     "floor_limited": true
+    }
+   ]
+  },
+  "published_device_table": [
+   {
+    "name": "Qu 2026 Helmholtz",
+    "citation": "Qu et al., PRL 136, 226902 (2026)",
+    "volume_type": "exact",
+    "open_area_frac": 1.0,
+    "h_cav_m": 0.18391237868396795,
+    "r_bore_pa_s_m3": 22.803951405503554,
+    "r_norm": 1.9500942269245983e-05,
+    "f_nu_hz": 0.04218927754283807,
+    "B_duct_adiab_db_m": 7.88306337775286,
+    "B_duct_isoth_db_m": 11.036288728854004,
+    "B_wall_comp_db_m": 0.00021521802936811207,
+    "wall_compliance_survival_pct": 0.0019500942269245983,
+    "window_0p3m_f_pay_hz": 380.3936639311586,
+    "window_0p3m_min_il_db": -4.333254521570421,
+    "window_1p0m_f_pay_hz": 160.14140331013257,
+    "window_1p0m_min_il_db": -1.5596828704945953
+   },
+   {
+    "name": "Qu 2026 Fano",
+    "citation": "Qu et al., PRL 136, 226902 (2026)",
+    "volume_type": "exact",
+    "open_area_frac": 0.4993777777777778,
+    "h_cav_m": 0.09153177616040559,
+    "r_bore_pa_s_m3": 91.44325611325353,
+    "r_norm": 3.9050480692242305e-05,
+    "f_nu_hz": 0.09917309071155227,
+    "B_duct_adiab_db_m": 3.9233400041585385,
+    "B_duct_isoth_db_m": 5.492676005821954,
+    "B_wall_comp_db_m": 0.0002144916383140928,
+    "wall_compliance_survival_pct": 0.0039050480692242305,
+    "window_0p3m_f_pay_hz": 458.7075318017083,
+    "window_0p3m_min_il_db": -2.6102325920447353,
+    "window_1p0m_f_pay_hz": 174.47276620635475,
+    "window_1p0m_min_il_db": -0.8317660185911345
+   },
+   {
+    "name": "Lloyd 2026 Annular",
+    "citation": "Lloyd et al., J. Phys. D 59, 015114 (2026)",
+    "volume_type": "air_est (env 7.66 L)",
+    "open_area_frac": 1.0,
+    "h_cav_m": 0.6035155442044671,
+    "r_bore_pa_s_m3": 2.4012560829995233,
+    "r_norm": 2.281610245501779e-05,
+    "f_nu_hz": 0.006079886496630699,
+    "B_duct_adiab_db_m": 25.868575668841306,
+    "B_duct_isoth_db_m": 36.216005936377826,
+    "B_wall_comp_db_m": 0.0008263081019559289,
+    "wall_compliance_survival_pct": 0.002281610245501779,
+    "window_0p3m_f_pay_hz": 160.0829997027466,
+    "window_0p3m_min_il_db": -14.85302077870333,
+    "window_1p0m_f_pay_hz": 100.47469407486014,
+    "window_1p0m_min_il_db": -5.4701949688491105
+   },
+   {
+    "name": "Dong 2021 16-Res",
+    "citation": "Dong et al., PRApplied 15, 024044 (2021)",
+    "volume_type": "air_est (env 258.8 cm3)",
+    "open_area_frac": 0.19359999999999997,
+    "h_cav_m": 0.03265859432245692,
+    "r_bore_pa_s_m3": 10.447690068112104,
+    "r_norm": 1.9218903847996554e-05,
+    "f_nu_hz": 0.023227263861502936,
+    "B_duct_adiab_db_m": 1.3998501390417288,
+    "B_duct_isoth_db_m": 1.9597901946584204,
+    "B_wall_comp_db_m": 3.766501931338663e-05,
+    "wall_compliance_survival_pct": 0.0019218903847996553,
+    "window_0p3m_f_pay_hz": 487.4912182496718,
+    "window_0p3m_min_il_db": -1.3939400245757299,
+    "window_1p0m_f_pay_hz": 180.20470392813252,
+    "window_1p0m_min_il_db": -0.3257209102997176
+   },
+   {
+    "name": "Dong 2021 64-Res",
+    "citation": "Dong et al., PRApplied 15, 024044 (2021)",
+    "volume_type": "air_est (env 258.8 cm3)",
+    "open_area_frac": 0.19359999999999997,
+    "h_cav_m": 0.03178005903658966,
+    "r_bore_pa_s_m3": 10.447690068112104,
+    "r_norm": 1.9218903847996554e-05,
+    "f_nu_hz": 0.023227263861502936,
+    "B_duct_adiab_db_m": 1.362193351675694,
+    "B_duct_isoth_db_m": 1.9070706923459717,
+    "B_wall_comp_db_m": 3.665180826752945e-05,
+    "wall_compliance_survival_pct": 0.0019218903847996553,
+    "window_0p3m_f_pay_hz": 471.5355455860226,
+    "window_0p3m_min_il_db": -1.558250165524348,
+    "window_1p0m_f_pay_hz": 180.76049042326324,
+    "window_1p0m_min_il_db": -0.32230638848072557
+   },
+   {
+    "name": "Wang 2021 4-Unit",
+    "citation": "Wang & Mao, Symmetry 13, 1835 (2021)",
+    "volume_type": "exact",
+    "open_area_frac": 1.0,
+    "h_cav_m": 0.0828373702422145,
+    "r_bore_pa_s_m3": 0.10500996813990233,
+    "r_norm": 3.6714825500297295e-06,
+    "f_nu_hz": 0.0012754360516216358,
+    "B_duct_adiab_db_m": 3.5506704026044997,
+    "B_duct_isoth_db_m": 4.9709385636463,
+    "B_wall_comp_db_m": 1.8250714193697237e-05,
+    "wall_compliance_survival_pct": 0.000367148255002973,
+    "window_0p3m_f_pay_hz": 286.8941431596923,
+    "window_0p3m_min_il_db": -4.6595225711891555,
+    "window_1p0m_f_pay_hz": 152.86623330924527,
+    "window_1p0m_min_il_db": -0.9629545674761292
+   },
+   {
+    "name": "Jimenez 2017 RTA",
+    "citation": "Jimenez et al., Sci. Rep. 7, 13595 (2017)",
+    "volume_type": "exact_tableIII",
+    "open_area_frac": 0.3600461309105229,
+    "h_cav_m": 0.05980141205591966,
+    "r_bore_pa_s_m3": 889.5611420022803,
+    "r_norm": 0.0002755046085393402,
+    "f_nu_hz": 0.23775684675202516,
+    "B_duct_adiab_db_m": 2.563276733677651,
+    "B_duct_isoth_db_m": 3.5885874271487115,
+    "B_wall_comp_db_m": 0.0009886723743258038,
+    "wall_compliance_survival_pct": 0.02755046085393402,
+    "window_0p3m_f_pay_hz": 363.1142797298845,
+    "window_0p3m_min_il_db": -3.084417279278707,
+    "window_1p0m_f_pay_hz": 165.27883514357882,
+    "window_1p0m_min_il_db": -0.6429633292467454
+   },
+   {
+    "name": "Zhang 2025 VCMU",
+    "citation": "Zhang et al., Materials 18, 2029 (2025)",
+    "volume_type": "est_hr_cav",
+    "open_area_frac": 0.05585053606381855,
+    "h_cav_m": 0.005555555555555557,
+    "r_bore_pa_s_m3": 28.950328932768176,
+    "r_norm": 1.5844515593762356e-05,
+    "f_nu_hz": 0.0518287064125621,
+    "B_duct_adiab_db_m": 0.23812859610895318,
+    "B_duct_isoth_db_m": 0.3333800345525344,
+    "B_wall_comp_db_m": 5.282245156116664e-06,
+    "wall_compliance_survival_pct": 0.0015844515593762356,
+    "window_0p3m_f_pay_hz": 637.6057601286334,
+    "window_0p3m_min_il_db": -0.2254805517492423,
+    "window_1p0m_f_pay_hz": 193.33806033556385,
+    "window_1p0m_min_il_db": -0.05355906227922612
+   }
+  ]
+ }
+}

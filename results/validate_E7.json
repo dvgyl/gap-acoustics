@@ -1,0 +1,667 @@
+{
+ "study": "validate_E7",
+ "question": "Does the door model (measured leaf + slit at the floor) predict the field ratings of 30 doors?",
+ "code_version": {
+  "gap_acoustics": "0.1.0",
+  "library_sha256": "523955cbb68f67c590eafb887ca8fd91b218aefd91e463319e3b57f5fab6c7f3",
+  "study_sha256": "0b05579dee699039a7c289c0419244ec4d3eb01e1be7750e1fe38cc261478436",
+  "numpy": "2.5.3"
+ },
+ "air": {
+  "T_celsius": 20.0,
+  "p_atm": 101325.0,
+  "c0": 343.23197767690584,
+  "rho0": 1.2041183163746156,
+  "mu": 1.8134058821488238e-05,
+  "nu": 1.5060030708682049e-05,
+  "Pr": 0.707,
+  "gamma": 1.4,
+  "thermal": true
+ },
+ "inputs": {
+  "E7.yaml": "12de464a830690549f4b6c2dd5e52c4e7dd8f9394b9c904cab52d0e81a092bd0",
+  "E7_fig4.csv": "a7313154e6ad14bf206486dc1b5ed1d7153ce9b861a055d56a513c79536d1157",
+  "E7_fig5.csv": "6a4f5d328b04f08538b9481ddb37ded79f38cb167c14b3ce056b1649f231c750",
+  "E7_fig6.csv": "84dbcd623cb647fb3aa997b3a6f29d3646d7848d4abbec3597aeb85c02a7b054",
+  "E7_table1.csv": "487117d465dfc7d07034b10c914deb06da6f3c918fdefcf2d1eaf3979da60b25",
+  "E7_table2.csv": "325725f79aa70729477aa93e38b4f80a94c9362787b56cdafe72208c6e9629ce",
+  "E7_table3.csv": "8f91b5af2998f3e7b72dd89cd857defa61d84092222afddedcdfddd15aeeee98"
+ },
+ "model": "level 1 (tl): MeasuredLeaf (sealed Dp of Fig. 4) + SlitGap(w, thickness, mount edge) of the leaf width; tau_diffuse; band mean; rating_Rw. Field data: Dp is not R.",
+ "criteria": [
+  {
+   "id": "E7-rating-mean",
+   "criterion": "door-count-weighted mean absolute deviation of the predicted rating from the measured Dp,w (Table 3 groups) <= 2 dB",
+   "value": 3.3933333333333335,
+   "threshold": 2.0,
+   "passed": false,
+   "mean_signed": -3.3933333333333335,
+   "lossless_mean_abs": 3.3933333333333335,
+   "mid_mount_mean_abs": 0.76,
+   "gomperts_text": {
+    "m4_n1": 1.4,
+    "m8_n1": -1.8,
+    "m8_n05": -4.9
+   }
+  },
+  {
+   "id": "E7-slope",
+   "criterion": "rating change per mm of slit width within 30 % of the published -0.7288 dB/mm",
+   "value": -0.9488917058509277,
+   "threshold": [
+    -0.51016,
+    -0.9474400000000001
+   ],
+   "passed": false,
+   "ratio": 1.3019919125287154,
+   "lossless_slope": -0.9488917058509277,
+   "slope_per_building_leaf": {
+    "D": -0.9616852562262889,
+    "H": -0.9251819507720146,
+    "S": -0.8628401901442577,
+    "P": -0.9434132202714798
+   },
+   "digitized_measured_slope": -0.7313208142524634
+  }
+ ],
+ "summary": {
+  "n": 2,
+  "passed": 0,
+  "failed": [
+   "E7-rating-mean",
+   "E7-slope"
+  ]
+ },
+ "criteria_post_hoc": [
+  {
+   "id": "E7-rating-mean-room-term",
+   "criterion": "post hoc: E7-rating-mean with the receiving-room term, floor mount, for every plausible A",
+   "value": [
+    0.39333333333333337,
+    2.7399999999999998
+   ],
+   "threshold": 2.0,
+   "passed": false,
+   "passes_for_A_m2": [
+    4.058823529411765,
+    5.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0
+   ],
+   "mid_mount_mean_abs_range": [
+    2.473333333333333,
+    5.6066666666666665
+   ],
+   "mid_mount_passes_for_A_m2": []
+  },
+  {
+   "id": "E7-slope-room-term",
+   "criterion": "post hoc: E7-slope with the receiving-room term, floor mount, for every plausible A",
+   "value": [
+    0.7438961644214407,
+    1.0865600057195333
+   ],
+   "threshold": [
+    0.7,
+    1.3
+   ],
+   "passed": true,
+   "passes_for_A_m2": [
+    4.058823529411765,
+    5.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    15.0,
+    20.0,
+    23.000000000000004
+   ]
+  }
+ ],
+ "summary_post_hoc": {
+  "n": 2,
+  "passed": 1,
+  "failed": [
+   "E7-rating-mean-room-term"
+  ]
+ },
+ "post_hoc_note": "post hoc, after the comparison: the stored criteria treat the field level difference Dp as R. With the room term, A = 4.06 to 23.00 m2 (0.161 V / T, T = (0.7, 1.19) s from Kim, V = (30.0, 100.0) m3 assumed). The original criteria and their pass or fail are unchanged.",
+ "results": {
+  "room_term_post_hoc": [
+   {
+    "A_m2": 4.058823529411765,
+    "edge_mean_abs_dB": 1.3933333333333333,
+    "edge_mean_dB": -1.1266666666666671,
+    "mid_mean_abs_dB": 2.473333333333333,
+    "mid_mean_dB": 2.473333333333333,
+    "edge_slope_dB_per_mm": -0.7918849321683958,
+    "edge_slope_ratio": 1.0865600057195333
+   },
+   {
+    "A_m2": 5.0,
+    "edge_mean_abs_dB": 0.8266666666666667,
+    "edge_mean_dB": -0.5600000000000003,
+    "mid_mean_abs_dB": 2.7399999999999998,
+    "mid_mean_dB": 2.7399999999999998,
+    "edge_slope_dB_per_mm": -0.766561644562026,
+    "edge_slope_ratio": 1.0518134530214407
+   },
+   {
+    "A_m2": 6.0,
+    "edge_mean_abs_dB": 0.39333333333333337,
+    "edge_mean_dB": 0.2733333333333331,
+    "mid_mean_abs_dB": 3.5399999999999996,
+    "mid_mean_dB": 3.5399999999999996,
+    "edge_slope_dB_per_mm": -0.7591675566453396,
+    "edge_slope_ratio": 1.041667887822914
+   },
+   {
+    "A_m2": 8.0,
+    "edge_mean_abs_dB": 0.8266666666666667,
+    "edge_mean_dB": 0.7066666666666664,
+    "mid_mean_abs_dB": 3.9399999999999995,
+    "mid_mean_dB": 3.9399999999999995,
+    "edge_slope_dB_per_mm": -0.6942403234926227,
+    "edge_slope_ratio": 0.9525800267461891
+   },
+   {
+    "A_m2": 10.0,
+    "edge_mean_abs_dB": 1.4733333333333332,
+    "edge_mean_dB": 1.4733333333333332,
+    "mid_mean_abs_dB": 4.373333333333333,
+    "mid_mean_dB": 4.373333333333333,
+    "edge_slope_dB_per_mm": -0.6763533857611975,
+    "edge_slope_ratio": 0.9280370276635531
+   },
+   {
+    "A_m2": 12.0,
+    "edge_mean_abs_dB": 1.5399999999999998,
+    "edge_mean_dB": 1.5399999999999998,
+    "mid_mean_abs_dB": 4.7733333333333325,
+    "mid_mean_dB": 4.7733333333333325,
+    "edge_slope_dB_per_mm": -0.6126940383209513,
+    "edge_slope_ratio": 0.8406888560935116
+   },
+   {
+    "A_m2": 15.0,
+    "edge_mean_abs_dB": 2.473333333333333,
+    "edge_mean_dB": 2.473333333333333,
+    "mid_mean_abs_dB": 4.84,
+    "mid_mean_dB": 4.84,
+    "edge_slope_dB_per_mm": -0.6124558343676522,
+    "edge_slope_ratio": 0.8403620120302582
+   },
+   {
+    "A_m2": 20.0,
+    "edge_mean_abs_dB": 2.5399999999999996,
+    "edge_mean_dB": 2.5399999999999996,
+    "mid_mean_abs_dB": 5.6066666666666665,
+    "mid_mean_dB": 5.6066666666666665,
+    "edge_slope_dB_per_mm": -0.5790534998413978,
+    "edge_slope_ratio": 0.7945300491786468
+   },
+   {
+    "A_m2": 23.000000000000004,
+    "edge_mean_abs_dB": 2.7399999999999998,
+    "edge_mean_dB": 2.7399999999999998,
+    "mid_mean_abs_dB": 5.6066666666666665,
+    "mid_mean_dB": 5.6066666666666665,
+    "edge_slope_dB_per_mm": -0.542151524630346,
+    "edge_slope_ratio": 0.7438961644214407
+   }
+  ],
+  "groups": {
+   "D": {
+    "n_doors": 6,
+    "slit_width_mm": 9.5,
+    "depth_mm": 36.0,
+    "leaf_m": [
+     0.875,
+     2.09
+    ],
+    "Dpw_meas_dB": 21.5,
+    "Dpw_sealed_meas_dB": 32.5,
+    "Rw_leaf_only_dB": 33,
+    "Rw_model_dB": 19,
+    "dev_model_dB": -2.5,
+    "R_model_bands_dB": [
+     13.133957538867847,
+     14.328179212980132,
+     14.804728386599294,
+     16.050604818962057,
+     16.868812947882628,
+     17.58456718864197,
+     18.270403197308188,
+     18.905495215116186,
+     19.46361976886408,
+     19.90042400208919,
+     20.18711906655524,
+     20.197334677067516,
+     19.781598206851452,
+     18.693754222196702,
+     17.055483823517253,
+     16.281090748095984
+    ],
+    "Rw_lossless_dB": 19,
+    "dev_lossless_dB": -2.5,
+    "Rw_model_mid_dB": 23,
+    "dev_model_mid_dB": 1.5
+   },
+   "H1": {
+    "n_doors": 2,
+    "slit_width_mm": 9.7,
+    "depth_mm": 40.0,
+    "leaf_m": [
+     0.89,
+     2.12
+    ],
+    "Dpw_meas_dB": 23.0,
+    "Dpw_sealed_meas_dB": 32.4,
+    "Rw_leaf_only_dB": 32,
+    "Rw_model_dB": 19,
+    "dev_model_dB": -4.0,
+    "R_model_bands_dB": [
+     13.263213309659047,
+     13.99092373032045,
+     14.97456126921783,
+     15.811529461240497,
+     16.40516268989701,
+     17.376287791322554,
+     18.450638322103746,
+     19.169267116310756,
+     19.669375419122105,
+     20.088698757316443,
+     20.14468126641995,
+     19.999865314985357,
+     19.565837322830177,
+     18.295173539879233,
+     16.560579757198106,
+     16.318126456956566
+    ],
+    "Rw_lossless_dB": 19,
+    "dev_lossless_dB": -4.0,
+    "Rw_model_mid_dB": 23,
+    "dev_model_mid_dB": 0.0
+   },
+   "H2": {
+    "n_doors": 5,
+    "slit_width_mm": 2.2683860000000005,
+    "depth_mm": 40.0,
+    "leaf_m": [
+     0.89,
+     2.12
+    ],
+    "Dpw_meas_dB": 28.8,
+    "Dpw_sealed_meas_dB": 32.4,
+    "Rw_leaf_only_dB": 32,
+    "Rw_model_dB": 27,
+    "dev_model_dB": -1.8000000000000007,
+    "R_model_bands_dB": [
+     17.379083387384206,
+     18.09796683175651,
+     19.531640610933557,
+     20.62705283492743,
+     21.04616446979452,
+     22.699288643263422,
+     25.14322463806537,
+     26.532083555154276,
+     27.190240694697756,
+     28.030979903031287,
+     27.71593503047949,
+     27.79194333233519,
+     29.03552382825317,
+     29.456339495047267,
+     27.789173761231613,
+     22.51724032748971
+    ],
+    "Rw_lossless_dB": 27,
+    "dev_lossless_dB": -1.8000000000000007,
+    "Rw_model_mid_dB": 30,
+    "dev_model_mid_dB": 1.1999999999999993
+   },
+   "S": {
+    "n_doors": 11,
+    "slit_width_mm": 7.8,
+    "depth_mm": 36.0,
+    "leaf_m": [
+     0.875,
+     2.21
+    ],
+    "Dpw_meas_dB": 24.0,
+    "Dpw_sealed_meas_dB": 30.7,
+    "Rw_leaf_only_dB": 31,
+    "Rw_model_dB": 20,
+    "dev_model_dB": -4.0,
+    "R_model_bands_dB": [
+     14.130410614400901,
+     14.842747976705335,
+     16.04748059029425,
+     16.988674979100065,
+     17.68690473579397,
+     18.304770060820367,
+     18.87104624391312,
+     19.373824156908213,
+     20.215042455957896,
+     20.90742730345477,
+     21.409011352066848,
+     21.436637676837236,
+     21.166697735770583,
+     20.239730450021092,
+     18.555678085377323,
+     17.04250472994535
+    ],
+    "Rw_lossless_dB": 20,
+    "dev_lossless_dB": -4.0,
+    "Rw_model_mid_dB": 24,
+    "dev_model_mid_dB": 0.0
+   },
+   "P": {
+    "n_doors": 6,
+    "slit_width_mm": 8.9,
+    "depth_mm": 40.0,
+    "leaf_m": [
+     0.83,
+     2.15
+    ],
+    "Dpw_meas_dB": 24.3,
+    "Dpw_sealed_meas_dB": 32.7,
+    "Rw_leaf_only_dB": 33,
+    "Rw_model_dB": 20,
+    "dev_model_dB": -4.300000000000001,
+    "R_model_bands_dB": [
+     13.466108974729424,
+     14.251996355531007,
+     15.97470019164567,
+     16.90735535963422,
+     17.486266364276467,
+     18.05892210677142,
+     18.814834963631817,
+     19.45005832399329,
+     20.05994348308507,
+     20.60946606985501,
+     20.885362055647295,
+     20.84537798361528,
+     20.27268996387985,
+     18.919225826841025,
+     16.991876864068928,
+     16.466284514306384
+    ],
+    "Rw_lossless_dB": 20,
+    "dev_lossless_dB": -4.300000000000001,
+    "Rw_model_mid_dB": 23,
+    "dev_model_mid_dB": -1.3000000000000007
+   }
+  },
+  "deviations": {
+   "model": {
+    "mean_abs": 3.3933333333333335,
+    "mean": -3.3933333333333335
+   },
+   "lossless": {
+    "mean_abs": 3.3933333333333335,
+    "mean": -3.3933333333333335
+   },
+   "model_mid": {
+    "mean_abs": 0.76,
+    "mean": 0.23999999999999974
+   }
+  },
+  "slope": {
+   "model": -0.9488917058509277,
+   "lossless": -0.9488917058509277,
+   "published": -0.7288,
+   "widths_mm": [
+    1.43914,
+    1.94632,
+    2.37743,
+    2.7705,
+    2.80854,
+    4.24134,
+    4.45689,
+    4.46957,
+    5.05283,
+    5.71217,
+    6.02916,
+    6.42223,
+    7.04353,
+    7.4366,
+    8.10862,
+    8.81868,
+    9.02156,
+    9.12299,
+    9.4273,
+    9.4907,
+    9.64286,
+    10.0486,
+    10.8094,
+    10.8221,
+    11.418,
+    11.5194,
+    11.5321,
+    11.9252,
+    13.6116
+   ],
+   "rating_model": [
+    29,
+    28,
+    27,
+    26,
+    26,
+    24,
+    23,
+    23,
+    23,
+    22,
+    22,
+    21,
+    21,
+    20,
+    20,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    17
+   ],
+   "rating_lossless": [
+    29,
+    28,
+    27,
+    26,
+    26,
+    24,
+    23,
+    23,
+    23,
+    22,
+    22,
+    21,
+    21,
+    20,
+    20,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    17
+   ],
+   "Dpw_meas_digitized": [
+    30.9012,
+    27.8841,
+    27.757,
+    27.8523,
+    28.8368,
+    28.8368,
+    26.8678,
+    25.8833,
+    25.8833,
+    25.9468,
+    24.9305,
+    23.9143,
+    21.8499,
+    24.9623,
+    21.8499,
+    19.9444,
+    23.8825,
+    21.8182,
+    24.8988,
+    22.6757,
+    20.9289,
+    22.898,
+    22.898,
+    25.9468,
+    20.9925,
+    23.8825,
+    22.8662,
+    20.8972,
+    18.8964
+   ],
+   "reference_door": {
+    "leaf_w": 0.8695,
+    "leaf_h": 2.153,
+    "depth": 0.037733333333333334
+   }
+  },
+  "leaf_source_per_band": {
+   "D": [
+    "A",
+    "L",
+    "A",
+    "L",
+    "A",
+    "interp",
+    "A",
+    "interp",
+    "interp",
+    "A",
+    "L",
+    "A",
+    "L",
+    "L",
+    "A",
+    "A",
+    "A",
+    "L",
+    "A"
+   ],
+   "H": [
+    "A",
+    "L",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "L",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "S": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "interp",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "P": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  "digitizing": {
+   "fig6_w_mm": {
+    "n": 29,
+    "rms": 0.020081628763452063,
+    "max_abs": 0.07052999999999976,
+    "mean": -0.00435655172413792
+   },
+   "fig6_Dpw_dB": {
+    "n": 29,
+    "rms": 0.03599863982104796,
+    "max_abs": 0.13170000000000215,
+    "mean": 0.006599999999999564
+   },
+   "fig4_A_minus_B_dB": {
+    "n": 54,
+    "rms": 0.045607382443342295,
+    "max_abs": 0.12900000000000134,
+    "mean": 0.007018518518519069
+   },
+   "fig4_A_minus_L_dB": {
+    "n": 22,
+    "rms": 0.384907269824352,
+    "max_abs": 0.9049999999999976,
+    "mean": -0.1764363636363644
+   },
+   "fig4_bands_interpolated": {
+    "D": 3,
+    "H": 0,
+    "S": 1,
+    "P": 0
+   },
+   "fig6_points": 29,
+   "fig6_note": "29 of 30 doors resolved; one point is hidden in a cluster near w = 9.5 to 10 mm, 23 dB"
+  }
+ }
+}

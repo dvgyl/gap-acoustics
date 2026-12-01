@@ -1,0 +1,266 @@
+# E15 validation data. Values were extracted by script; see method.
+id: E15
+source:
+  citation: "Oldham D. J., Zhao X., Sharples S., Kula H. G., The use of acoustic intensimetry to size air leakage cracks, Proc. 12th AIVC Conference, Air Movement and Ventilation Control within Buildings, Ottawa, 24-27 September 1991, Vol. 3, pp. 307-317 (poster 55)"
+  url: "https://www.aivc.org (AIVC conference paper archive)"
+  pdf_sha256: 7363a9a0952a2edccba8d3fa6dcb3b8a070118545f14b8934a2d5775de2f0c74
+  scan: "1-bit scan at 300 dpi, pages rotated 270 degrees in the PDF"
+experiment:
+  slit_length_mm: 500
+  slit_walls: "two parallel steel bars with spacers, mounted in the wall of a reverberant enclosure"
+  depths_mm: [50.8, 76.2, 152.4]
+  widths_mm: [1, 1.5, 3, 6, 10]
+  width_note: "Text (p. 312): widths 1, 1.5, 3, 6, 10 mm. The Fig. 2 panel for d = 152.4 mm says 3.2 mm."
+  source_room: "reverberant enclosure, internal volume 3.3 m3, walls of dense chipboard with mineral wool; two loudspeakers, 20 kHz broadband white noise; SPL averaged over 500 times, at least 9 microphone positions"
+  receiving_side: "B&K 3520 intensity probe in a room with absorptive material; 350 averages; 8 positions along the slit"
+  quantity: "TL_s = -10 log10(tau_s) = SPL_i - IL_r - 6 + 10 log10(w / (pi r)) (Eq. 6): transmission coefficient per open area w l, diffuse incidence, hemi-cylindrical radiation assumed"
+  spectrum: "narrow-band FFT (two-channel analyser), 0 to 12.5 kHz; resolution not stated"
+  temperature: not stated
+  predicted_formula: "Gomperts-Kihlman, Eq. (2) of the paper; the constants m and n are not stated"
+figures:
+  fig2:
+    pdf_page: 7
+    proceedings_page: 313
+    file: E15_fig2.csv
+    content: "TL of 3 mm slits, d = 50.8, 76.2, 152.4 mm (last panel: w = 3.2 mm); measured (solid) and predicted (dash-dot)"
+  fig3:
+    pdf_page: 7
+    proceedings_page: 313
+    file: E15_fig3.csv
+    content: "TL of 1 mm slits, d = 50.8, 76.2, 152.4 mm; measured (solid) and predicted (dash-dot)"
+  fig4:
+    pdf_page: 8
+    proceedings_page: 314
+    file: E15_fig4.csv
+    content: "difference between predicted and measured minimum TL (fundamental resonance) against L = depth/width, 15 slits; positive = measured minimum TL is higher"
+figure_check: "Confirmed: Fig. 4 holds the 15 slits; Figs. 2 and 3 hold measured and predicted spectra of 6 slits, 0 to 12.5 kHz. Fig. 2 = the 3 mm slits, Fig. 3 = the 1 mm slits. Fig. 1 is predicted curves only (d = 100, 200, 300 mm)."
+fig4_assignment:
+  rule: "Rank by L: the k-th smallest plotted L belongs to the slit with the k-th smallest d/w (with w = 3.2 mm for d = 152.4 mm, 'Fig. 2 width'). For equal nominal L (25.4 and 50.8), the slit with a spectrum in Fig. 2 or 3 takes the point nearer to the deficit read from that spectrum (measured minimum minus drawn predicted minimum, near the first resonance)."
+  note: "The plotted L values differ from the nominal d/w: for example 66.9 for d/w = 76.2 (76.2/1), 97.8 for 101.6 (152.4/1.5), 6.0 for 5.08 (50.8/10). The point at 47.9 matches 152.4/3.2 = 47.6."
+  ties:
+    L=25.4: "spectrum deficit of d=76.2, w=3: 3.08 dB"
+    L=50.8: "spectrum deficit of d=50.8, w=1: 5.14 dB"
+method:
+  spectra_pass_A: "affine least-squares fit (value = a + b x + c y) on the tick marks of all four frame sides; measured line = least-cost path through the column runs (components < 150 px and < 45 px long removed; jump cost 0.5, skip cost 25, gaps up to 14 px); point = centre of the run in the column"
+  spectra_pass_B: "frame-relative coordinates between the fitted (tilted) frame lines; y from the frame (top +25 dB, bottom -25 dB); x from the bottom ticks only; least-cost path with other limits (components < 220 px and < 55 px long removed; jump cost 1, skip cost 40, gaps up to 10 px); point = centroid of the line pixels in a 5-column window"
+  predicted_curve: dark pixels left after the measured line is erased; one value per column with exactly one run; the lowest pixel gives the drawn tip of a dip
+  fig4_pass_A: "tilt from the zero line and the left frame; y from the 4 ticks on the left frame and the zero line; x from the 7 ticks on the zero line; markers = connected components after the zero line is erased, merged pairs split by k-means"
+  fig4_pass_B: "frame lines only (top 25, bottom -5, left 0, right 160); markers = peaks of a 17 x 17 box filter"
+  grid: spectra resampled to 20 Hz steps by linear interpolation; no value where the traced points are more than 50 Hz apart
+  error: difference A - B per point
+  checks: "checks/E15_*_traces.png (red = pass A measured, green = pass B measured, blue = pass A predicted), checks/E15_fig4_markers.png"
+digitizing:
+  spectra:
+    fig2_d50.8_w3:
+      depth_mm: 50.8
+      width_mm: 3
+      n_ticks_y: 18
+      n_ticks_x: 24
+      calA_tick_resid_dB: 0.0752549
+      calA_tick_resid_kHz: 0.00946051
+      calB_tick_resid_kHz: 0.00919111
+      check_left_frame_kHz_A: -0.00254671
+      check_top_frame_dB_A: 25.0891
+      check_bottom_frame_dB_A: -24.7671
+      measured_n_A: 606
+      measured_n_B: 606
+      measured_rms_diff_dB: 0.209049
+      measured_max_abs_diff_dB: 0.709533
+      predicted_n_A: 303
+      predicted_rms_diff_dB: 0.171481
+      first_resonance_A:
+        window_kHz: [2.02559, 4.72638]
+        measured_min_dB: -12.7271
+        measured_min_f_kHz: 3.06991
+        drawn_predicted_min_dB: -13.8678
+        drawn_predicted_min_f_kHz: 2.97661
+        deficit_dB: 1.14074
+      first_resonance_B:
+        window_kHz: [2.02559, 4.72638]
+        measured_min_dB: -12.8289
+        measured_min_f_kHz: 3.08589
+        drawn_predicted_min_dB: -14.0679
+        drawn_predicted_min_f_kHz: 2.97697
+        deficit_dB: 1.23901
+      caption_box_px: [498, 563, 1002, 1177]
+    fig2_d76.2_w3:
+      depth_mm: 76.2
+      width_mm: 3
+      n_ticks_y: 18
+      n_ticks_x: 24
+      calA_tick_resid_dB: 0.0684834
+      calA_tick_resid_kHz: 0.0103951
+      calB_tick_resid_kHz: 0.00937334
+      check_left_frame_kHz_A: -0.00954863
+      check_top_frame_dB_A: 25.0975
+      check_bottom_frame_dB_A: -24.7873
+      measured_n_A: 607
+      measured_n_B: 607
+      measured_rms_diff_dB: 0.216822
+      measured_max_abs_diff_dB: 0.919928
+      predicted_n_A: 305
+      predicted_rms_diff_dB: 0.165967
+      first_resonance_A:
+        window_kHz: [1.35039, 3.15092]
+        measured_min_dB: -12.0414
+        measured_min_f_kHz: 2.11751
+        drawn_predicted_min_dB: -15.1219
+        drawn_predicted_min_f_kHz: 2.056
+        deficit_dB: 3.08049
+      first_resonance_B:
+        window_kHz: [1.35039, 3.15092]
+        measured_min_dB: -11.5556
+        measured_min_f_kHz: 2.14756
+        drawn_predicted_min_dB: -15.307
+        drawn_predicted_min_f_kHz: 2.0555
+        deficit_dB: 3.7514
+      caption_box_px: [893, 959, 1001, 1177]
+    fig2_d152.4_w3.2:
+      depth_mm: 152.4
+      width_mm: 3.2
+      n_ticks_y: 18
+      n_ticks_x: 24
+      calA_tick_resid_dB: 0.0429102
+      calA_tick_resid_kHz: 0.0100388
+      calB_tick_resid_kHz: 0.00940132
+      check_left_frame_kHz_A: -0.00966527
+      check_top_frame_dB_A: 25.0396
+      check_bottom_frame_dB_A: -25.0066
+      measured_n_A: 621
+      measured_n_B: 621
+      measured_rms_diff_dB: 0.196546
+      measured_max_abs_diff_dB: 1.53754
+      predicted_n_A: 345
+      predicted_rms_diff_dB: 0.106507
+      first_resonance_A:
+        window_kHz: [0.675197, 1.57546]
+        measured_min_dB: -12.2835
+        measured_min_f_kHz: 1.0746
+        drawn_predicted_min_dB: -17.1647
+        drawn_predicted_min_f_kHz: 1.04452
+        deficit_dB: 4.88115
+      first_resonance_B:
+        window_kHz: [0.675197, 1.57546]
+        measured_min_dB: -11.6802
+        measured_min_f_kHz: 1.10366
+        drawn_predicted_min_dB: -17.1639
+        drawn_predicted_min_f_kHz: 1.04309
+        deficit_dB: 5.48373
+      caption_box_px: [1290, 1355, 949, 1189]
+    fig3_d50.8_w1:
+      depth_mm: 50.8
+      width_mm: 1
+      n_ticks_y: 13
+      n_ticks_x: 24
+      calA_tick_resid_dB: 0.105981
+      calA_tick_resid_kHz: 0.0111874
+      calB_tick_resid_kHz: 0.011855
+      check_left_frame_kHz_A: -0.00765643
+      check_top_frame_dB_A: 25.2137
+      check_bottom_frame_dB_A: -24.7283
+      measured_n_A: 606
+      measured_n_B: 606
+      measured_rms_diff_dB: 0.279679
+      measured_max_abs_diff_dB: 0.864697
+      predicted_n_A: 419
+      predicted_rms_diff_dB: 0.244311
+      first_resonance_A:
+        window_kHz: [2.02559, 4.72638]
+        measured_min_dB: -12.976
+        measured_min_f_kHz: 3.28847
+        drawn_predicted_min_dB: -18.117
+        drawn_predicted_min_f_kHz: 3.22729
+        deficit_dB: 5.14101
+      first_resonance_B:
+        window_kHz: [2.02559, 4.72638]
+        measured_min_dB: -12.9481
+        measured_min_f_kHz: 3.27174
+        drawn_predicted_min_dB: -18.3808
+        drawn_predicted_min_f_kHz: 3.22595
+        deficit_dB: 5.43272
+      caption_box_px: [500, 566, 1837, 2017]
+    fig3_d76.2_w1:
+      depth_mm: 76.2
+      width_mm: 1
+      n_ticks_y: 18
+      n_ticks_x: 24
+      calA_tick_resid_dB: 0.0615411
+      calA_tick_resid_kHz: 0.0103063
+      calB_tick_resid_kHz: 0.0101134
+      check_left_frame_kHz_A: -0.0109518
+      check_top_frame_dB_A: 25.1203
+      check_bottom_frame_dB_A: -24.9054
+      measured_n_A: 607
+      measured_n_B: 607
+      measured_rms_diff_dB: 0.176864
+      measured_max_abs_diff_dB: 0.853144
+      predicted_n_A: 334
+      predicted_rms_diff_dB: 0.119744
+      first_resonance_A:
+        window_kHz: [1.35039, 3.15092]
+        measured_min_dB: -6.78486
+        measured_min_f_kHz: 2.19209
+        drawn_predicted_min_dB: -20.0537
+        drawn_predicted_min_f_kHz: 2.1462
+        deficit_dB: 13.2688
+      first_resonance_B:
+        window_kHz: [1.35039, 3.15092]
+        measured_min_dB: -6.7453
+        measured_min_f_kHz: 2.19249
+        drawn_predicted_min_dB: -20.1415
+        drawn_predicted_min_f_kHz: 2.14496
+        deficit_dB: 13.3962
+      caption_box_px: [872, 962, 1838, 2016]
+    fig3_d152.4_w1:
+      depth_mm: 152.4
+      width_mm: 1
+      n_ticks_y: 18
+      n_ticks_x: 24
+      calA_tick_resid_dB: 0.0417262
+      calA_tick_resid_kHz: 0.00997
+      calB_tick_resid_kHz: 0.0107625
+      check_left_frame_kHz_A: -0.00802307
+      check_top_frame_dB_A: 25.1489
+      check_bottom_frame_dB_A: -24.996
+      measured_n_A: 621
+      measured_n_B: 621
+      measured_rms_diff_dB: 0.174055
+      measured_max_abs_diff_dB: 1.08537
+      predicted_n_A: 297
+      predicted_rms_diff_dB: 0.0826496
+      first_resonance_A:
+        window_kHz: [0.675197, 1.57546]
+        measured_min_dB: 4.21613
+        measured_min_f_kHz: 1.24343
+        drawn_predicted_min_dB: -23.0963
+        drawn_predicted_min_f_kHz: 1.0737
+        deficit_dB: 27.3124
+      first_resonance_B:
+        window_kHz: [0.675197, 1.57546]
+        measured_min_dB: 4.31835
+        measured_min_f_kHz: 1.22659
+        drawn_predicted_min_dB: -23.1002
+        drawn_predicted_min_f_kHz: 1.07397
+        deficit_dB: 27.4186
+      caption_box_px: [1289, 1353, 1839, 2029]
+  fig4:
+    n: 15
+    n_A: 15
+    n_B: 15
+    single_marker_area_px: 277
+    n_yticks: 4
+    n_xticks: 7
+    calA_y_resid_dB: 0.0153956
+    calA_x_resid: 0.0505996
+    left_frame_L_A: -0.174802
+    right_frame_L_A: 159.958
+    top_frame_dB_A: 24.9345
+    bottom_frame_dB_A: -4.98299
+    dTL_rms_diff_dB: 0.0194411
+    dTL_max_abs_diff_dB: 0.0437699
+    L_rms_diff: 0.148426
+    ties:
+      L=25.4: "spectrum deficit of d=76.2, w=3: 3.08 dB"
+      L=50.8: "spectrum deficit of d=50.8, w=1: 5.14 dB"
+digitized_on: 2026-11-30
+digitized_by: "automated script, two passes"

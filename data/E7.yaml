@@ -1,0 +1,93 @@
+# E7 validation data. Values were extracted by script; see method.
+id: E7
+source:
+  citation: "Kim M.-J., In-situ sound insulation performance of interior doors with slit-shaped apertures, J. Asian Archit. Build. Eng. 11(1), 205-212 (2012)"
+  pdf_sha256: 238d4096191ab70b3aa0d122c7cdf5e9d996a4f914f587e803f841bc3b18e51b
+field_data: "In-situ data: SPL difference Dp between two points 1 m from the door (KS F 2809 Annex 2), rated as Dp,w (KS F 2862, similar to ISO 717-1). Bedroom as source, receiving room reverberation time 0.70 to 1.19 s at 500 Hz."
+figures:
+  table1:
+    file: E7_table1.csv
+    note: "rows D, S, P, H1 are the measured doors of Table 2"
+  table2:
+    file: E7_table2.csv
+  table3:
+    file: E7_table3.csv
+  fig4:
+    file: E7_fig4.csv
+    x: "f_band_Hz (19 bands, 80 Hz to 5 kHz)"
+    y: Dp_dB of sealed doors
+    series: "D, H (H1 and H2 together, 7 doors), S, P"
+  fig5:
+    file: E7_fig5.csv
+    x: f_band_Hz
+    y: "Dp_dB with the bottom slit, mean per apartment"
+    series: "D, H1, S, P (H2 is not shown)"
+  fig6:
+    file: E7_fig6.csv
+    x: w_mm (slit width)
+    y: Dpw_dB (weighted SPL difference)
+    published_fit:
+      slope_dB_per_mm: -0.7288
+      intercept_dB: 29.969
+      R2: 0.7102
+      n: 30
+  fig9:
+    digitized: false
+    text_mean_deviation_dB:
+      m4_n1: 1.4
+      m8_n1: -1.8
+      m8_n05: -4.9
+    text_mean_deviation_80_5000Hz_dB:
+      m4_n1: 2.3
+      m8_n1: 2.1
+      m8_n05: 4.8
+    note: "Rw predicted by the lossless Gomperts model minus measured Dp,w, mean over 30 doors (text of section 4.2); the second set is the mean band deviation 80 Hz to 5 kHz"
+  eq1: "Gomperts slit formula as printed (lossless); m = 8 diffuse, 4 normal; n = 1 mid-wall, 0.5 edge"
+conditions:
+  slit: rectangular slit between the bottom of the leaf and the floor (no sill)
+  depth_mm:
+    D: 36
+    H1: 40
+    H2: 40
+    S: 36
+    P: 40
+  depth_note: S leaves are 24 mm in the middle area and 36 mm at the edges; the bottom edge is 36 mm
+  length_mm: leaf width of Table 2
+  air_T_celsius: 20
+method:
+  pass_A: "native image pixels up-sampled 4 times; axes calibrated on the plot frame; point = centroid of the marker colour in a narrow column (Figs. 4, 5) or peak of a disc correlation (Figs. 6, 9)"
+  pass_B: "axes calibrated on tick marks or grid lines found in the image; point = centre of the marker blob after an opening (Figs. 4, 5) or k-means centres of each blob with k from its area (Figs. 6, 9)"
+  tables: pdftotext rows (A) and pymupdf words (B)
+  error: difference A - B per point
+digitizing:
+  tables:
+    table1_passes_identical: true
+    table3_passes_identical: true
+    table2: pass A only (multi-line cells); checked against the page by eye
+  fig4:
+    n: 76
+    note: "differences between all pairs of A, B, L"
+    rms_diff_dB: 0.254779
+    max_abs_diff_dB: 0.924002
+    n_B_missing: 134
+  fig5:
+    n: 76
+    rms_diff_dB: 0.0457509
+    max_abs_diff_dB: 0.0879299
+    n_B_missing: 0
+  fig6:
+    n_A: 29
+    n_B: 29
+    n_expected: 30
+    calib_B_from_ticks: false
+    ticks_found:
+      x: 0
+      y: 0
+    rms_diff_w_mm: 0.0200824
+    rms_diff_Dpw_dB: 0.0359991
+    n_paired: 29
+  fig9:
+    digitized: false
+    reason: overlapping semi-transparent dots could not be resolved; the text gives the mean deviations predicted - measured
+digitized_on: 2026-11-30
+digitized_by: "automated script, two independent passes"

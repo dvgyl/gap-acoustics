@@ -1,0 +1,15 @@
+# E1 fig7: measured fundamental resonance frequency against slit width.
+# Source: Brandao, Holley, Schnitzer, arXiv:2006.04276, data of Ward et al. 2015.
+# Pass A = vector paths, pass B = raster 1200 dpi. See E1.yaml.
+series,point,w_mm_A,f_kHz_A,w_mm_B,f_kHz_B
+measured,0,0.13988,7.49893,0.14,7.50415
+measured,1,0.190479,7.7828,0.190513,7.78868
+measured,2,0.241071,7.91613,0.241026,7.92151
+measured,3,0.288692,7.99356,0.288974,7.99925
+measured,4,0.38988,8.09462,0.39,8.10038
+measured,5,0.538692,8.14839,0.538718,8.15396
+measured,6,0.788692,8.2172,0.788718,8.22264
+measured,7,1.03869,8.21935,1.03872,8.22491
+measured,8,1.29167,8.20215,1.29179,8.20755
+measured,9,1.53869,8.2172,1.53897,8.22264
+measured,10,2.04167,8.19571,2.03795,8.20151

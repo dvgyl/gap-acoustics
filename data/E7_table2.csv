@@ -1,0 +1,7 @@
+# E7 Table 2: dimensions of the measured doors. S: leaf 24 mm in the middle area, 36 mm at the edges.
+apt,n_doors,leaf_width_mm,leaf_height_mm,thickness_min_mm,thickness_max_mm
+D,6,875,2090,36,36
+P,6,830,2150,40,40
+H1,2,890,2120,40,40
+H2,5,890,2120,40,40
+S,11,875,2210,24,36

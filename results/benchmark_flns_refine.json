@@ -1,0 +1,150 @@
+{
+ "study": "benchmark_flns_refine",
+ "created_utc": "2026-11-30T18:24:13+00:00",
+ "code_version": {
+  "gap_acoustics": "0.1.0",
+  "source_sha256": "605424b82e78e68b18d3b3aef759a3c83e959e6bc00dfe3d95fa88ae30f15c15",
+  "python": "3.14.6",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "air": {
+  "T_celsius": 20.0,
+  "p_atm": 101325.0,
+  "c0": 343.23197767690584,
+  "rho0": 1.2041183163746156,
+  "mu": 1.8134058821488238e-05,
+  "nu": 1.5060030708682049e-05,
+  "Pr": 0.707,
+  "gamma": 1.4,
+  "thermal": true
+ },
+ "inputs": {
+  "refinements": {
+   "all_elements_halved": {
+    "refine": 2.0
+   },
+   "wall_elements_halved": {
+    "wall_cells": 8.0
+   }
+  },
+  "level4_options": {
+   "box": 0.015
+  },
+  "incidence": "normal",
+  "max_unknowns": 220000,
+  "selection": "stored level-4 points with |absorbed_check| > 0.01"
+ },
+ "data": {
+  "label": "mesh refinement of the level-4 points that fail the stored V9 energy check; the stored V9 result in benchmark_flns.json is not changed",
+  "v9_limit": 0.01,
+  "refinements": {
+   "all_elements_halved": {
+    "refine": 2.0
+   },
+   "wall_elements_halved": {
+    "wall_cells": 8.0
+   }
+  },
+  "points": [
+   {
+    "case": "slit_2mm",
+    "f": 1000.0,
+    "role": "band",
+    "stored": {
+     "sigma": 0.00024477579955022537,
+     "absorbed_check": -0.02000992977590623,
+     "ndofs": 131081
+    },
+    "all_elements_halved": {
+     "sigma": 0.0002452740643874124,
+     "absorbed_check": -0.006695791119016562,
+     "W_in": 7.034258361522099e-07,
+     "W_out": 3.084995374855456e-07,
+     "W_gap": 3.9758846799972027e-07,
+     "W_t": 2.967322342975021e-07,
+     "ndofs": 515631,
+     "seconds": 177.2618928339998,
+     "load_average": 152.41796875,
+     "peak_memory_mb": 5352.671875,
+     "sigma_change_db": 0.00883149898860802,
+     "passes_V9": true
+    },
+    "wall_elements_halved": {
+     "sigma": 0.00024477240372789913,
+     "absorbed_check": -0.007089114693831577,
+     "W_in": 7.025639527372411e-07,
+     "W_out": 3.0788021286262656e-07,
+     "W_gap": 3.975016748385351e-07,
+     "W_t": 2.9612532590411643e-07,
+     "ndofs": 165582,
+     "seconds": 24.263588583,
+     "load_average": 125.0283203125,
+     "peak_memory_mb": 1876.3125,
+     "sigma_change_db": -6.025093700508484e-05,
+     "passes_V9": true
+    }
+   },
+   {
+    "case": "slit_2mm",
+    "f": 2500.0,
+    "role": "band",
+    "stored": {
+     "sigma": 0.0004613391274535016,
+     "absorbed_check": 0.010804457428251457,
+     "ndofs": 155528
+    },
+    "all_elements_halved": {
+     "skipped": "605947 unknowns: above the memory budget (MAX_UNKNOWNS = 220000); set GAP_FEM_LARGE=1 to run it",
+     "ndofs": 605947
+    },
+    "wall_elements_halved": {
+     "sigma": 0.00046133750752645655,
+     "absorbed_check": 0.0031651619621962954,
+     "W_in": 9.231395903503703e-07,
+     "W_out": 5.720888826556041e-07,
+     "W_gap": 3.4994308116532794e-07,
+     "W_t": 5.58125498166579e-07,
+     "ndofs": 188687,
+     "seconds": 27.754882125000222,
+     "load_average": 120.533203125,
+     "peak_memory_mb": 3083.828125,
+     "sigma_change_db": -1.5249662776205479e-05,
+     "passes_V9": true
+    }
+   },
+   {
+    "case": "slit_1mm",
+    "f": 1000.0,
+    "role": "band",
+    "stored": {
+     "sigma": 6.358548608915365e-05,
+     "absorbed_check": -0.016049946085554594,
+     "ndofs": 120509
+    },
+    "all_elements_halved": {
+     "skipped": "473583 unknowns: above the memory budget (MAX_UNKNOWNS = 220000); set GAP_FEM_LARGE=1 to run it",
+     "ndofs": 473583
+    },
+    "wall_elements_halved": {
+     "sigma": 6.35843880847861e-05,
+     "absorbed_check": -0.005155954127530946,
+     "W_in": 5.192071650551904e-07,
+     "W_out": 8.359018121130381e-08,
+     "W_gap": 4.3787464542932914e-07,
+     "W_t": 7.692430746789688e-08,
+     "ndofs": 153840,
+     "seconds": 19.6517291250002,
+     "load_average": 119.07568359375,
+     "peak_memory_mb": 3083.828125,
+     "sigma_change_db": -7.499531489552565e-05,
+     "passes_V9": true
+    }
+   }
+  ],
+  "benchmark_source": {
+   "created_utc": "2026-11-30T18:20:25+00:00",
+   "source_sha256": "605424b82e78e68b18d3b3aef759a3c83e959e6bc00dfe3d95fa88ae30f15c15"
+  }
+ }
+}

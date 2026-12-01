@@ -1,0 +1,3401 @@
+{
+ "study": "door_rule",
+ "created_utc": "2026-12-01T01:10:10+00:00",
+ "code_version": {
+  "gap_acoustics": "0.1.0",
+  "source_sha256": "b80b6fe87f8696a5986d3b2f59c13bc9b0ac3b507e76813cd19397d5ac686401",
+  "python": "3.14.6",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "air": {
+  "T_celsius": 20.0,
+  "p_atm": 101325.0,
+  "c0": 343.23197767690584,
+  "rho0": 1.2041183163746156,
+  "mu": 1.8134058821488238e-05,
+  "nu": 1.5060030708682049e-05,
+  "Pr": 0.707,
+  "gamma": 1.4,
+  "thermal": true
+ },
+ "inputs": {
+  "depth_m": 0.04,
+  "leaf_m": [
+   0.9,
+   2.1
+  ],
+  "area_m2": 1.8900000000000001,
+  "perimeter_m": 6.0,
+  "floor_length_m": 0.9,
+  "door_Rw": [
+   30,
+   40,
+   50
+  ],
+  "cases": {
+   "mid_wall": {
+    "floor": false,
+    "wedge": false
+   },
+   "floor": {
+    "floor": true,
+    "wedge": false
+   },
+   "wedge": {
+    "floor": false,
+    "wedge": true
+   },
+   "floor_wedge": {
+    "floor": true,
+    "wedge": true
+   }
+  },
+  "delta_rating_dB": 1.0,
+  "rule_width_m": 0.0001,
+  "errors_dB": [
+   -4.0,
+   -3.0,
+   3.0,
+   4.0
+  ],
+  "round_error_dB": 3.0,
+  "thick_depth_m": 0.054,
+  "thick_flag_ratio": 2.0,
+  "rating_bands_hz": [
+   100.0,
+   125.0,
+   160.0,
+   200.0,
+   250.0,
+   315.0,
+   400.0,
+   500.0,
+   630.0,
+   800.0,
+   1000.0,
+   1250.0,
+   1600.0,
+   2000.0,
+   2500.0,
+   3150.0,
+   4000.0
+  ],
+  "points_per_band": 25,
+  "table_widths_m": {
+   "real_air": [
+    5e-07,
+    0.006,
+    241
+   ],
+   "ideal_air": [
+    2e-08,
+    0.006,
+    281
+   ]
+  },
+  "wedge_gauss_points": 96,
+  "level": "tl",
+  "max_angle_deg": 90.0,
+  "leaf_model": "MassLawLeaf (field-incidence mass law, no coincidence dip), the lightest leaf with this R_w",
+  "ratings": "rw_continuous and stc_continuous (studies.ajar_door), sealed door as reference",
+  "floor_mount": "mirror rule (mount 'edge')",
+  "wedge_model": "local theory, each edge from 0 to 2 w_mean"
+ },
+ "data": {
+  "rating_widths": {
+   "Rw30": {
+    "leaf_surface_mass_kg_m2": 8.306391011452476,
+    "Rw_cont_sealed": 29.98636363636363,
+    "STC_cont_sealed": 29.986363636363638,
+    "R_sealed_band_dB": [
+     11.349999999999998,
+     13.35,
+     15.35,
+     17.35,
+     19.35,
+     21.35,
+     23.35,
+     25.35,
+     27.35,
+     29.350000000000005,
+     31.349999999999998,
+     33.35,
+     35.35,
+     37.35,
+     39.35,
+     41.349999999999994,
+     43.35
+    ],
+    "cases": {
+     "mid_wall": {
+      "Rw": {
+       "width_mean_m": 0.0008748073229487786,
+       "width_widest_m": 0.0008748073229487786,
+       "loss_at_0p1mm_mean_dB": 0.001100898099736014,
+       "loss_at_0p1mm_widest_dB": 0.001100898099736014,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.0013701065320205934,
+         0.0012243053840359827,
+         0.0006272380964211388,
+         0.0005621165690859834
+        ],
+        "change": [
+         0.5661809133035978,
+         0.3995143295201562,
+         -0.28299857583855115,
+         -0.3574395705888527
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 0.0005871420129559024,
+       "width_widest_m": 0.0005871420129559024,
+       "loss_at_0p1mm_mean_dB": 0.001100898099736014,
+       "loss_at_0p1mm_widest_dB": 0.001100898099736014,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.000868060657174371,
+         0.000783592651502038,
+         0.00044670452846284274,
+         0.0004073684452726079
+        ],
+        "change": [
+         0.4784509335385734,
+         0.33458794331055675,
+         -0.23918827369556217,
+         -0.306184132145891
+        ]
+       }
+      }
+     },
+     "floor": {
+      "Rw": {
+       "width_mean_m": 0.0007296596230937014,
+       "width_widest_m": 0.0007296596230937014,
+       "loss_at_0p1mm_mean_dB": 0.0015965065691752045,
+       "loss_at_0p1mm_widest_dB": 0.0015965065691752045,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.001139492052916564,
+         0.0010187445347515415,
+         0.0005251154351080297,
+         0.0004714948639367318
+        ],
+        "change": [
+         0.5616761800320047,
+         0.39619146038551767,
+         -0.28032822635631105,
+         -0.35381532838883234
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 0.0005124777342653834,
+       "width_widest_m": 0.0005124777342653834,
+       "loss_at_0p1mm_mean_dB": 0.0015965065691752045,
+       "loss_at_0p1mm_widest_dB": 0.0015965065691752045,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.0007644765478121372,
+         0.0006901540245600623,
+         0.0003868158215611033,
+         0.0003537479118840374
+        ],
+        "change": [
+         0.49172636525952496,
+         0.34670050699738364,
+         -0.24520462900580742,
+         -0.30973018292956456
+        ]
+       }
+      }
+     },
+     "wedge": {
+      "Rw": {
+       "width_mean_m": 0.0007546454798402902,
+       "width_widest_m": 0.0015092909596805804,
+       "loss_at_0p1mm_mean_dB": 0.004732443116864715,
+       "loss_at_0p1mm_widest_dB": 0.00015723100959519343,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.0011818170570576621,
+         0.0010561229330983484,
+         0.0005408666078245031,
+         0.00048457561638179316
+        ],
+        "change": [
+         0.5660559675091099,
+         0.39949547345312597,
+         -0.28328384350891544,
+         -0.35787647401751277
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 0.0004938787714318061,
+       "width_widest_m": 0.0009877575428636123,
+       "loss_at_0p1mm_mean_dB": 0.004732443116864715,
+       "loss_at_0p1mm_widest_dB": 0.00015723100959874614,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.000755391136005167,
+         0.0006752480287703952,
+         0.00037142563509730243,
+         0.00033944435774677464
+        ],
+        "change": [
+         0.5295071983256321,
+         0.3672343656577517,
+         -0.24794168815861284,
+         -0.312697007075866
+        ]
+       }
+      }
+     },
+     "floor_wedge": {
+      "Rw": {
+       "width_mean_m": 0.0006290087517413152,
+       "width_widest_m": 0.0012580175034826303,
+       "loss_at_0p1mm_mean_dB": 0.006823809588595964,
+       "loss_at_0p1mm_widest_dB": 0.00022813213186623216,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.000985054953637349,
+         0.000879576944411782,
+         0.00045237013130626323,
+         0.00040593209486331573
+        ],
+        "change": [
+         0.5660433196046541,
+         0.3983540641951433,
+         -0.28082060853057245,
+         -0.35464793814147355
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 0.00043342685811279024,
+       "width_widest_m": 0.0008668537162255805,
+       "loss_at_0p1mm_mean_dB": 0.006823809588595964,
+       "loss_at_0p1mm_widest_dB": 0.00022813213186623216,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.0006612546972976004,
+         0.0005929615338053977,
+         0.0003229548605065515,
+         0.0002940253692038782
+        ],
+        "change": [
+         0.5256431042986329,
+         0.3680775030584098,
+         -0.2548803691752086,
+         -0.32162632817884984
+        ]
+       }
+      }
+     }
+    }
+   },
+   "Rw40": {
+    "leaf_surface_mass_kg_m2": 26.267114732139596,
+    "Rw_cont_sealed": 39.986363636363635,
+    "STC_cont_sealed": 39.986363636363635,
+    "R_sealed_band_dB": [
+     21.35,
+     23.35,
+     25.35,
+     27.35,
+     29.350000000000005,
+     31.35000000000001,
+     33.35,
+     35.35,
+     37.35,
+     39.35,
+     41.349999999999994,
+     43.35,
+     45.35,
+     47.35,
+     49.35000000000001,
+     51.349999999999994,
+     53.35
+    ],
+    "cases": {
+     "mid_wall": {
+      "Rw": {
+       "width_mean_m": 0.0003000828653463529,
+       "width_widest_m": 0.0003000828653463529,
+       "loss_at_0p1mm_mean_dB": 0.010963735185235635,
+       "loss_at_0p1mm_widest_dB": 0.010963735185235635,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00045293709761579185,
+         0.0004075192670977233,
+         0.00022692704949020816,
+         0.00020850037417059623
+        ],
+        "change": [
+         0.509373409551445,
+         0.3580224469909945,
+         -0.24378538165352748,
+         -0.30519067148353507
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 0.0002461179644397737,
+       "width_widest_m": 0.0002461179644397737,
+       "loss_at_0p1mm_mean_dB": 0.010963735185214318,
+       "loss_at_0p1mm_widest_dB": 0.010963735185214318,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00034090754921441006,
+         0.00031294920382873,
+         0.00019915098768528904,
+         0.00018664597932456826
+        ],
+        "change": [
+         0.3851388296274969,
+         0.27154149247528925,
+         -0.19083116042095227,
+         -0.24164016328746518
+        ]
+       }
+      }
+     },
+     "floor": {
+      "Rw": {
+       "width_mean_m": 0.0002568173495807987,
+       "width_widest_m": 0.0002568173495807987,
+       "loss_at_0p1mm_mean_dB": 0.015870214618104228,
+       "loss_at_0p1mm_widest_dB": 0.015870214618104228,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00038199941130933625,
+         0.0003447800140559209,
+         0.00019817797738263474,
+         0.00018320673503989163
+        ],
+        "change": [
+         0.4874361562132441,
+         0.3425105999213178,
+         -0.2283310387475015,
+         -0.28662633058499054
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 0.00021919567028832294,
+       "width_widest_m": 0.00021919567028832294,
+       "loss_at_0p1mm_mean_dB": 0.0158702146180687,
+       "loss_at_0p1mm_widest_dB": 0.0158702146180687,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.0002980732826498317,
+         0.0002747409513223733,
+         0.00017972026602291766,
+         0.0001689917443586792
+        ],
+        "change": [
+         0.3598502299692128,
+         0.2534050100578533,
+         -0.1800920803475753,
+         -0.229037032819157
+        ]
+       }
+      }
+     },
+     "wedge": {
+      "Rw": {
+       "width_mean_m": 0.0002566893159539093,
+       "width_widest_m": 0.0005133786319078186,
+       "loss_at_0p1mm_mean_dB": 0.046668849336718665,
+       "loss_at_0p1mm_widest_dB": 0.0015713823828349405,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00038994782798565267,
+         0.00035038837542998954,
+         0.00019091525957278183,
+         0.00017395693158631055
+        ],
+        "change": [
+         0.5191431966559568,
+         0.3650290590704004,
+         -0.2562399456973805,
+         -0.3223055235475949
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 0.00019944646325969294,
+       "width_widest_m": 0.0003988929265193859,
+       "loss_at_0p1mm_mean_dB": 0.046668849336718665,
+       "loss_at_0p1mm_widest_dB": 0.0015713823828349405,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.000282158204355836,
+         0.00025786832988965386,
+         0.0001576599316943012,
+         0.00014654060506501986
+        ],
+        "change": [
+         0.41470648185145653,
+         0.29292004317916454,
+         -0.2095125222199744,
+         -0.2652634563180297
+        ]
+       }
+      }
+     },
+     "floor_wedge": {
+      "Rw": {
+       "width_mean_m": 0.0002180530128207911,
+       "width_widest_m": 0.0004361060256415822,
+       "loss_at_0p1mm_mean_dB": 0.06689041404330709,
+       "loss_at_0p1mm_widest_dB": 0.002279368613116617,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.0003279925217982633,
+         0.00029548723452304393,
+         0.00016446020720362837,
+         0.00015070919241970214
+        ],
+        "change": [
+         0.5041870669671829,
+         0.35511649529875045,
+         -0.24577878986340118,
+         -0.3088415038614307
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 0.0001756996688701382,
+       "width_widest_m": 0.0003513993377402764,
+       "loss_at_0p1mm_mean_dB": 0.06689041404330709,
+       "loss_at_0p1mm_widest_dB": 0.0022793686131095114,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00024531816246136436,
+         0.00022485003866241733,
+         0.0001405640274683606,
+         0.00013119892834832618
+        ],
+        "change": [
+         0.3962357700439496,
+         0.27974082198530925,
+         -0.19997556983301312,
+         -0.25327731581954815
+        ]
+       }
+      }
+     }
+    }
+   },
+   "Rw50": {
+    "leaf_surface_mass_kg_m2": 83.06391011452477,
+    "Rw_cont_sealed": 49.986363636363635,
+    "STC_cont_sealed": 49.986363636363635,
+    "R_sealed_band_dB": [
+     31.35,
+     33.35,
+     35.35,
+     37.35,
+     39.35,
+     41.349999999999994,
+     43.35,
+     45.35,
+     47.35,
+     49.35000000000001,
+     51.349999999999994,
+     53.35,
+     55.35000000000001,
+     57.349999999999994,
+     59.35000000000001,
+     61.35000000000001,
+     63.35
+    ],
+    "cases": {
+     "mid_wall": {
+      "Rw": {
+       "width_mean_m": 0.00013691954644515472,
+       "width_widest_m": 0.00013691954644515472,
+       "loss_at_0p1mm_mean_dB": 0.10543481375293595,
+       "loss_at_0p1mm_widest_dB": 0.10543481375293595,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00017797043932531151,
+         0.00016560057915686942,
+         0.00011693310565885569,
+         0.00011157744357003451
+        ],
+        "change": [
+         0.29981762243567167,
+         0.20947361758317928,
+         -0.14597215156789112,
+         -0.18508754617640655
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 0.00013138219346515816,
+       "width_widest_m": 0.00013138219346515816,
+       "loss_at_0p1mm_mean_dB": 0.10543481374892139,
+       "loss_at_0p1mm_widest_dB": 0.10543481374892139,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00016481190604193937,
+         0.00015515226450763973,
+         0.00011372820574830089,
+         0.00010887159943625935
+        ],
+        "change": [
+         0.2544462966790595,
+         0.1809230795707888,
+         -0.1343712359433168,
+         -0.1713367194989669
+        ]
+       }
+      }
+     },
+     "floor": {
+      "Rw": {
+       "width_mean_m": 0.00012533366325892946,
+       "width_widest_m": 0.00012533366325892946,
+       "loss_at_0p1mm_mean_dB": 0.15015913949339676,
+       "loss_at_0p1mm_widest_dB": 0.15015913949339676,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00015879055508525187,
+         0.0001488136543226828,
+         0.00010852888562606536,
+         0.00010394109411692832
+        ],
+        "change": [
+         0.2669425831526453,
+         0.1873398610814201,
+         -0.13408031965160672,
+         -0.17068494278193858
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 0.00012127729428761123,
+       "width_widest_m": 0.00012127729428761123,
+       "loss_at_0p1mm_mean_dB": 0.15015913949339676,
+       "loss_at_0p1mm_widest_dB": 0.15015913949339676,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00014983442743482647,
+         0.00014162577921758473,
+         0.00010610529439775466,
+         0.00010187528809350197
+        ],
+        "change": [
+         0.23546974159475798,
+         0.16778478650518625,
+         -0.1251017346567438,
+         -0.15998053310867133
+        ]
+       }
+      }
+     },
+     "wedge": {
+      "Rw": {
+       "width_mean_m": 0.00010681767319741625,
+       "width_widest_m": 0.0002136353463948325,
+       "loss_at_0p1mm_mean_dB": 0.7365903041126458,
+       "loss_at_0p1mm_widest_dB": 0.015622071263990733,
+       "within_1dB_at_0p1mm_mean": true,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00014593226041964533,
+         0.0001342761215767863,
+         8.781033976939421e-05,
+         8.279890704249049e-05
+        ],
+        "change": [
+         0.3661808580115673,
+         0.25705903861641355,
+         -0.17794184107430822,
+         -0.2248576048884271
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 9.924098111439881e-05,
+       "width_widest_m": 0.00019848196222879762,
+       "loss_at_0p1mm_mean_dB": 1.0359419057182038,
+       "loss_at_0p1mm_widest_dB": 0.015622071263976522,
+       "within_1dB_at_0p1mm_mean": false,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00012762693750970497,
+         0.00011958610546596606,
+         8.362756878679435e-05,
+         7.928241515132013e-05
+        ],
+        "change": [
+         0.2860305901509035,
+         0.20500728754499775,
+         -0.1573282745925929,
+         -0.2011121387450986
+        ]
+       }
+      }
+     },
+     "floor_wedge": {
+      "Rw": {
+       "width_mean_m": 9.575672931156136e-05,
+       "width_widest_m": 0.00019151345862312272,
+       "loss_at_0p1mm_mean_dB": 1.1937209488568072,
+       "loss_at_0p1mm_widest_dB": 0.022601508713947283,
+       "within_1dB_at_0p1mm_mean": false,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00012775074202524698,
+         0.00011820420309082704,
+         7.997777849501017e-05,
+         7.576340272165512e-05
+        ],
+        "change": [
+         0.3341176431536992,
+         0.23442189327737872,
+         -0.16478163915991328,
+         -0.20879291443690018
+        ]
+       }
+      },
+      "STC": {
+       "width_mean_m": 9.035219899772935e-05,
+       "width_widest_m": 0.0001807043979954587,
+       "loss_at_0p1mm_mean_dB": 1.543250726211184,
+       "loss_at_0p1mm_widest_dB": 0.022601508713925966,
+       "within_1dB_at_0p1mm_mean": false,
+       "within_1dB_at_0p1mm_widest": true,
+       "sensitivity": {
+        "error_dB": [
+         -4.0,
+         -3.0,
+         3.0,
+         4.0
+        ],
+        "width_mean_m": [
+         0.00011510845511515567,
+         0.00010808453007303301,
+         7.684509360294785e-05,
+         7.311441297075287e-05
+        ],
+        "change": [
+         0.27399727280625985,
+         0.19625788051654713,
+         -0.14949393091274898,
+         -0.19078435520323844
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "rule_0p1mm": {
+   "holds": [
+    {
+     "door": "Rw30",
+     "case": "mid_wall",
+     "rating": "Rw",
+     "loss_dB": 0.001100898099736014,
+     "width_1dB_mean_m": 0.0008748073229487786
+    },
+    {
+     "door": "Rw30",
+     "case": "mid_wall",
+     "rating": "STC",
+     "loss_dB": 0.001100898099736014,
+     "width_1dB_mean_m": 0.0005871420129559024
+    },
+    {
+     "door": "Rw30",
+     "case": "floor",
+     "rating": "Rw",
+     "loss_dB": 0.0015965065691752045,
+     "width_1dB_mean_m": 0.0007296596230937014
+    },
+    {
+     "door": "Rw30",
+     "case": "floor",
+     "rating": "STC",
+     "loss_dB": 0.0015965065691752045,
+     "width_1dB_mean_m": 0.0005124777342653834
+    },
+    {
+     "door": "Rw30",
+     "case": "wedge",
+     "rating": "Rw",
+     "loss_dB": 0.004732443116864715,
+     "width_1dB_mean_m": 0.0007546454798402902
+    },
+    {
+     "door": "Rw30",
+     "case": "wedge",
+     "rating": "STC",
+     "loss_dB": 0.004732443116864715,
+     "width_1dB_mean_m": 0.0004938787714318061
+    },
+    {
+     "door": "Rw30",
+     "case": "floor_wedge",
+     "rating": "Rw",
+     "loss_dB": 0.006823809588595964,
+     "width_1dB_mean_m": 0.0006290087517413152
+    },
+    {
+     "door": "Rw30",
+     "case": "floor_wedge",
+     "rating": "STC",
+     "loss_dB": 0.006823809588595964,
+     "width_1dB_mean_m": 0.00043342685811279024
+    },
+    {
+     "door": "Rw40",
+     "case": "mid_wall",
+     "rating": "Rw",
+     "loss_dB": 0.010963735185235635,
+     "width_1dB_mean_m": 0.0003000828653463529
+    },
+    {
+     "door": "Rw40",
+     "case": "mid_wall",
+     "rating": "STC",
+     "loss_dB": 0.010963735185214318,
+     "width_1dB_mean_m": 0.0002461179644397737
+    },
+    {
+     "door": "Rw40",
+     "case": "floor",
+     "rating": "Rw",
+     "loss_dB": 0.015870214618104228,
+     "width_1dB_mean_m": 0.0002568173495807987
+    },
+    {
+     "door": "Rw40",
+     "case": "floor",
+     "rating": "STC",
+     "loss_dB": 0.0158702146180687,
+     "width_1dB_mean_m": 0.00021919567028832294
+    },
+    {
+     "door": "Rw40",
+     "case": "wedge",
+     "rating": "Rw",
+     "loss_dB": 0.046668849336718665,
+     "width_1dB_mean_m": 0.0002566893159539093
+    },
+    {
+     "door": "Rw40",
+     "case": "wedge",
+     "rating": "STC",
+     "loss_dB": 0.046668849336718665,
+     "width_1dB_mean_m": 0.00019944646325969294
+    },
+    {
+     "door": "Rw40",
+     "case": "floor_wedge",
+     "rating": "Rw",
+     "loss_dB": 0.06689041404330709,
+     "width_1dB_mean_m": 0.0002180530128207911
+    },
+    {
+     "door": "Rw40",
+     "case": "floor_wedge",
+     "rating": "STC",
+     "loss_dB": 0.06689041404330709,
+     "width_1dB_mean_m": 0.0001756996688701382
+    },
+    {
+     "door": "Rw50",
+     "case": "mid_wall",
+     "rating": "Rw",
+     "loss_dB": 0.10543481375293595,
+     "width_1dB_mean_m": 0.00013691954644515472
+    },
+    {
+     "door": "Rw50",
+     "case": "mid_wall",
+     "rating": "STC",
+     "loss_dB": 0.10543481374892139,
+     "width_1dB_mean_m": 0.00013138219346515816
+    },
+    {
+     "door": "Rw50",
+     "case": "floor",
+     "rating": "Rw",
+     "loss_dB": 0.15015913949339676,
+     "width_1dB_mean_m": 0.00012533366325892946
+    },
+    {
+     "door": "Rw50",
+     "case": "floor",
+     "rating": "STC",
+     "loss_dB": 0.15015913949339676,
+     "width_1dB_mean_m": 0.00012127729428761123
+    },
+    {
+     "door": "Rw50",
+     "case": "wedge",
+     "rating": "Rw",
+     "loss_dB": 0.7365903041126458,
+     "width_1dB_mean_m": 0.00010681767319741625
+    }
+   ],
+   "fails": [
+    {
+     "door": "Rw50",
+     "case": "wedge",
+     "rating": "STC",
+     "loss_dB": 1.0359419057182038,
+     "width_1dB_mean_m": 9.924098111439881e-05
+    },
+    {
+     "door": "Rw50",
+     "case": "floor_wedge",
+     "rating": "Rw",
+     "loss_dB": 1.1937209488568072,
+     "width_1dB_mean_m": 9.575672931156136e-05
+    },
+    {
+     "door": "Rw50",
+     "case": "floor_wedge",
+     "rating": "STC",
+     "loss_dB": 1.543250726211184,
+     "width_1dB_mean_m": 9.035219899772935e-05
+    }
+   ],
+   "all_hold_if_0p1mm_is_widest_point": true,
+   "statement": "With a mean gap of 0.1 mm both ratings stay within 1 dB in every case except R_w 50 wedge STC (1.04 dB, 1 dB at 0.099 mm); R_w 50 floor wedge Rw (1.19 dB, 1 dB at 0.096 mm); R_w 50 floor wedge STC (1.54 dB, 1 dB at 0.090 mm). If 0.1 mm is the widest point of the wedge, every case holds."
+  },
+  "ideal_air_mid_wall": {
+   "Rw30": {
+    "Rw": {
+     "width_ideal_m": 0.0008488374464021309,
+     "width_real_m": 0.0008748073229487786,
+     "real_over_ideal": 1.0305946405365636
+    },
+    "STC": {
+     "width_ideal_m": 0.00018230249959892686,
+     "width_real_m": 0.0005871420129559024,
+     "real_over_ideal": 3.2207019335864264
+    }
+   },
+   "Rw40": {
+    "Rw": {
+     "width_ideal_m": 0.0002663590861057789,
+     "width_real_m": 0.0003000828653463529,
+     "real_over_ideal": 1.1266102077973843
+    },
+    "STC": {
+     "width_ideal_m": 1.4208162726377214e-05,
+     "width_real_m": 0.0002461179644397737,
+     "real_over_ideal": 17.322293471685814
+    }
+   },
+   "Rw50": {
+    "Rw": {
+     "width_ideal_m": 8.386297922653054e-05,
+     "width_real_m": 0.00013691954644515472,
+     "real_over_ideal": 1.632657791411248
+    },
+    "STC": {
+     "width_ideal_m": 2.869650637123528e-06,
+     "width_real_m": 0.00013138219346515816,
+     "real_over_ideal": 45.783340928515486
+    }
+   }
+  },
+  "door_4kHz_band": {
+   "reference_door": "Rw40",
+   "doors": {
+    "Rw30": {
+     "band_hz": 4000.0,
+     "R_sealed_4kHz_dB": 43.35,
+     "width_1dB_real_air_m": 0.00013815999388048768,
+     "width_1dB_ideal_air_m": 1.1458533503398378e-06,
+     "real_over_ideal": 120.5738883073581,
+     "ideal_note": null,
+     "loss_at_0p1mm_real_air_dB": 0.16297075727577948
+    },
+    "Rw40": {
+     "band_hz": 4000.0,
+     "R_sealed_4kHz_dB": 53.35,
+     "width_1dB_real_air_m": 9.446092232914508e-05,
+     "width_1dB_ideal_air_m": 1.1571945086190981e-07,
+     "real_over_ideal": 816.2925214868767,
+     "ideal_note": null,
+     "loss_at_0p1mm_real_air_dB": 1.4062860986079144
+    },
+    "Rw50": {
+     "band_hz": 4000.0,
+     "R_sealed_4kHz_dB": 63.35,
+     "width_1dB_real_air_m": 7.094082747800697e-05,
+     "width_1dB_ideal_air_m": null,
+     "real_over_ideal": null,
+     "ideal_note": "below 1.5e-08 m, the lower end of the ideal-air model",
+     "loss_at_0p1mm_real_air_dB": 6.833926402753171
+    }
+   },
+   "gap": "uniform, mid-wall, along the whole perimeter"
+  },
+  "sensitivity": {
+   "error_dB": [
+    -4.0,
+    -3.0,
+    3.0,
+    4.0
+   ],
+   "definition": "e: the real gap leaks e dB more than the model; change = w(e) / w(0) - 1",
+   "regimes": {
+    "friction_w6": {
+     "power": 6,
+     "change_power_law": [
+      0.1659144011798317,
+      0.12201845430196334,
+      -0.10874906186625444,
+      -0.14230410140910588
+     ],
+     "flat_50dB_4kHz": {
+      "band_hz": 4000.0,
+      "leaf_R_dB": 50.0,
+      "gap_length_m": 6.0,
+      "width_m": 0.00010602609828772926,
+      "local_slope": 6.366992961881458,
+      "width_with_error_m": [
+       0.0001235797643378288,
+       0.00011874098740385626,
+       9.55583687061099e-05,
+       9.248460856397854e-05
+      ],
+      "change": [
+       0.1655598605775639,
+       0.11992225802388634,
+       -0.09872785805257567,
+       -0.12771845745943033
+      ],
+      "change_power_law_local_slope": [
+       0.15564383115266844,
+       0.11459734449593029,
+       -0.10281501661728443,
+       -0.1346814883244999
+      ]
+     }
+    },
+    "headline_40dB_4kHz": {
+     "band_hz": 4000.0,
+     "leaf_R_dB": 40.0,
+     "gap_length_m": 6.0,
+     "width_m": 0.00016117912155306135,
+     "local_slope": 4.755072057686679,
+     "width_with_error_m": [
+      0.00019818659036627007,
+      0.00018773202825471684,
+      0.00014030143847504713,
+      0.00013432513073721503
+     ],
+     "change": [
+      0.22960460670475613,
+      0.16474160204995325,
+      -0.12953093972001284,
+      -0.16660961145023856
+     ],
+     "change_power_law_local_slope": [
+      0.213726130664057,
+      0.15635325327859606,
+      -0.13521236078619514,
+      -0.17609090326425014
+     ],
+     "width_ideal_air_m": 2.4135238653946643e-06,
+     "real_over_ideal": 66.78165642530533,
+     "real_over_ideal_with_error": [
+      82.11503238392972,
+      77.7833734923597,
+      58.1313657124765,
+      55.655190596281884
+     ]
+    },
+    "resonant_w3": {
+     "power": 3,
+     "change_power_law": [
+      0.35935639087852556,
+      0.2589254117941673,
+      -0.2056717652757185,
+      -0.2643577455403586
+     ],
+     "flat_20dB_4kHz": {
+      "band_hz": 4000.0,
+      "leaf_R_dB": 20.0,
+      "gap_length_m": 6.0,
+      "width_m": 0.0005911188092884219,
+      "local_slope": 2.754312773692915,
+      "width_with_error_m": [
+       0.0008473675219347523,
+       0.0007701320182639515,
+       0.00046502977766566694,
+       0.00043113783582150825
+      ],
+      "change": [
+       0.4334978157010396,
+       0.30283795095443233,
+       -0.21330573421363241,
+       -0.27064097936503806
+      ],
+      "change_power_law_local_slope": [
+       0.3970977363638304,
+       0.285050194658524,
+       -0.22182028051773517,
+       -0.28423046292905785
+      ]
+     },
+     "flat_30dB_4kHz": {
+      "band_hz": 4000.0,
+      "leaf_R_dB": 30.0,
+      "gap_length_m": 6.0,
+      "width_m": 0.0002841097463770721,
+      "local_slope": 3.557402591070466,
+      "width_with_error_m": [
+       0.00037267234985111216,
+       0.0003473935889120093,
+       0.00023557713068862198,
+       0.0002220161176678613
+      ],
+      "change": [
+       0.3117196949537213,
+       0.22274435615787191,
+       -0.17082348038858675,
+       -0.21855508127060097
+      ],
+      "change_power_law_local_slope": [
+       0.2955124441273109,
+       0.2143145302729439,
+       -0.1764901307940142,
+       -0.22810467430621673
+      ]
+     }
+    },
+    "plug_w2": {
+     "power": 2,
+     "change_power_law": [
+      0.5848931924611136,
+      0.4125375446227544,
+      -0.2920542156158621,
+      -0.36904265551980675
+     ],
+     "flat_30dB_1kHz": {
+      "band_hz": 1000.0,
+      "leaf_R_dB": 30.0,
+      "gap_length_m": 6.0,
+      "width_m": 0.0008300366115725522,
+      "local_slope": 2.0323324561267326,
+      "width_with_error_m": [
+       0.0013204733018472327,
+       0.001173315373590088,
+       0.0005946198885457404,
+       0.0005335762142634085
+      ],
+      "change": [
+       0.5908615155487178,
+       0.41357062716447457,
+       -0.2836220953926373,
+       -0.3571654468921346
+      ],
+      "change_power_law_local_slope": [
+       0.5733240892419176,
+       0.40479723630312714,
+       -0.28815349706153603,
+       -0.36440304522265665
+      ]
+     },
+     "flat_40dB_1kHz": {
+      "band_hz": 1000.0,
+      "leaf_R_dB": 40.0,
+      "gap_length_m": 6.0,
+      "width_m": 0.0002856654244466023,
+      "local_slope": 2.339575661144934,
+      "width_with_error_m": [
+       0.00043122498489741305,
+       0.00038821602482181196,
+       0.0002172931798688562,
+       0.00020063436181083996
+      ],
+      "change": [
+       0.5095456012319028,
+       0.3589884935283052,
+       -0.23934378726511407,
+       -0.2976596233180354
+      ],
+      "change_power_law_local_slope": [
+       0.4824196910085212,
+       0.3434712631762826,
+       -0.255659553420023,
+       -0.32542720117291546
+      ]
+     }
+    }
+   },
+   "at_breach_json_gap_length": {
+    "gap_length_m": 6.0,
+    "headline_40dB_4kHz": {
+     "band_hz": 4000.0,
+     "leaf_R_dB": 40.0,
+     "gap_length_m": 6.0,
+     "width_m": 0.00016117912155306135,
+     "local_slope": 4.755072057686679,
+     "width_with_error_m": [
+      0.00019818659036627007,
+      0.00018773202825471684,
+      0.00014030143847504713,
+      0.00013432513073721503
+     ],
+     "change": [
+      0.22960460670475613,
+      0.16474160204995325,
+      -0.12953093972001284,
+      -0.16660961145023856
+     ],
+     "change_power_law_local_slope": [
+      0.213726130664057,
+      0.15635325327859606,
+      -0.13521236078619514,
+      -0.17609090326425014
+     ],
+     "width_ideal_air_m": 2.4135238653946643e-06,
+     "real_over_ideal": 66.78165642530533,
+     "real_over_ideal_with_error": [
+      82.11503238392972,
+      77.7833734923597,
+      58.1313657124765,
+      55.655190596281884
+     ]
+    },
+    "flat_50dB_4kHz": {
+     "band_hz": 4000.0,
+     "leaf_R_dB": 50.0,
+     "gap_length_m": 6.0,
+     "width_m": 0.00010602609828772926,
+     "local_slope": 6.366992961881458,
+     "width_with_error_m": [
+      0.0001235797643378288,
+      0.00011874098740385626,
+      9.55583687061099e-05,
+      9.248460856397854e-05
+     ],
+     "change": [
+      0.1655598605775639,
+      0.11992225802388634,
+      -0.09872785805257567,
+      -0.12771845745943033
+     ],
+     "change_power_law_local_slope": [
+      0.15564383115266844,
+      0.11459734449593029,
+      -0.10281501661728443,
+      -0.1346814883244999
+     ]
+    }
+   },
+   "ratings": {
+    "error_dB": [
+     -4.0,
+     -3.0,
+     3.0,
+     4.0
+    ],
+    "note": "change of the 1 dB width, smallest and largest over the four cases and R_w and STC; per case under rating_widths",
+    "Rw30": {
+     "change_min": [
+      0.4784509335385734,
+      0.33458794331055675,
+      -0.28328384350891544,
+      -0.35787647401751277
+     ],
+     "change_max": [
+      0.5661809133035978,
+      0.3995143295201562,
+      -0.23918827369556217,
+      -0.306184132145891
+     ]
+    },
+    "Rw40": {
+     "change_min": [
+      0.3598502299692128,
+      0.2534050100578533,
+      -0.2562399456973805,
+      -0.3223055235475949
+     ],
+     "change_max": [
+      0.5191431966559568,
+      0.3650290590704004,
+      -0.1800920803475753,
+      -0.229037032819157
+     ]
+    },
+    "Rw50": {
+     "change_min": [
+      0.23546974159475798,
+      0.16778478650518625,
+      -0.17794184107430822,
+      -0.2248576048884271
+     ],
+     "change_max": [
+      0.3661808580115673,
+      0.25705903861641355,
+      -0.1251017346567438,
+      -0.15998053310867133
+     ]
+    },
+    "all": {
+     "change_min": [
+      0.23546974159475798,
+      0.16778478650518625,
+      -0.28328384350891544,
+      -0.35787647401751277
+     ],
+     "change_max": [
+      0.5661809133035978,
+      0.3995143295201562,
+      -0.1251017346567438,
+      -0.15998053310867133
+     ]
+    }
+   },
+   "breach_json_check": {
+    "available": true,
+    "breach_json_gap_length_m": 6.0,
+    "breach_json_width_m": 0.00016117912155306306,
+    "this_study_width_m": 0.00016117912155306135,
+    "rel_difference": -1.0547118733938987e-14
+   }
+  },
+  "validation_direction": {
+   "convention": "model_minus_reference_dB is R (or TL, or rating) of the model minus the reference. Positive: the model transmits less than the reference (it under-predicts the transmitted sound). Negative: it transmits more. Below 0.5 dB: no clear bias.",
+   "rows": [
+    {
+     "data_set": "E1",
+     "criterion": "E1-fig4-rms",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "none",
+     "quantity": "mean relative error of the resonance frequency, real-air model (model / measured - 1)",
+     "model_minus_reference_dB": null,
+     "direction": "no level; model frequency higher by 0.19 %",
+     "source": "validate_E1.json: results/fig4/lossy/mean_rel_A",
+     "note": {
+      "mean_rel": 0.001907052911455859
+     }
+    },
+    {
+     "data_set": "E1",
+     "criterion": "E1-fig4-lossless-ratio",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "none",
+     "quantity": "mean relative error of the resonance frequency, lossless model (model / measured - 1)",
+     "model_minus_reference_dB": null,
+     "direction": "no level; model frequency higher by 5.15 %",
+     "source": "validate_E1.json: results/fig4/lossless/mean_rel_A",
+     "note": {
+      "mean_rel": 0.05146472240213262
+     }
+    },
+    {
+     "data_set": "E1",
+     "criterion": "E1-fig7-rms",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "none",
+     "quantity": "mean relative error of the resonance frequency, real-air model (model / measured - 1)",
+     "model_minus_reference_dB": null,
+     "direction": "no level; model frequency lower by 0.15 %",
+     "source": "validate_E1.json: results/fig7/lossy/mean_rel_A",
+     "note": {
+      "mean_rel": -0.0015111829230550682
+     }
+    },
+    {
+     "data_set": "E1",
+     "criterion": "E1-fig7-lossless-ratio",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "none",
+     "quantity": "mean relative error of the resonance frequency, lossless model (model / measured - 1)",
+     "model_minus_reference_dB": null,
+     "direction": "no level; model frequency higher by 4.89 %",
+     "source": "validate_E1.json: results/fig7/lossless/mean_rel_A",
+     "note": {
+      "mean_rel": 0.04885915752814896
+     }
+    },
+    {
+     "data_set": "E2",
+     "criterion": "E2-fig6-peaks",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "R_min, full model minus measured, mean over the d4.4mm tube",
+     "model_minus_reference_dB": 4.552885308961143,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E2.json: results/fig6/errors_per_series/d4.4mm/full/mean",
+     "note": null
+    },
+    {
+     "data_set": "E2",
+     "criterion": "E2-fig6-peaks",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "R_min, full model minus measured, mean over the d9.3mm tube",
+     "model_minus_reference_dB": 2.1052005308592197,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E2.json: results/fig6/errors_per_series/d9.3mm/full/mean",
+     "note": null
+    },
+    {
+     "data_set": "E2",
+     "criterion": "E2-fig6-peaks",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "R_min, full model minus measured, mean over the d29.4mm tube",
+     "model_minus_reference_dB": -0.08060287651891347,
+     "direction": "no clear bias (below 0.5 dB)",
+     "source": "validate_E2.json: results/fig6/errors_per_series/d29.4mm/full/mean",
+     "note": null
+    },
+    {
+     "data_set": "E2",
+     "criterion": "E2-fig6-peaks",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "worst point",
+     "quantity": "R_min, full model minus measured, worst point",
+     "model_minus_reference_dB": 5.502796448278576,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E2.json: results/fig6/points (largest |err_full_dB|)",
+     "note": {
+      "series": "d4.4mm"
+     }
+    },
+    {
+     "data_set": "E2",
+     "criterion": "E2-fig7-contours",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "Gomperts' calculation",
+     "compared_with": "calculated graph",
+     "statistic": "mean",
+     "quantity": "R of the viscous-only model minus Gomperts' contour label, mean",
+     "model_minus_reference_dB": -2.397078685040856,
+     "direction": "model over-predicts the transmitted sound",
+     "source": "validate_E2.json: results/fig7/errors_viscous_only/mean",
+     "note": null
+    },
+    {
+     "data_set": "E2",
+     "criterion": "E2-fig7-contours-full-posthoc",
+     "passed": true,
+     "post_hoc": true,
+     "reference": "Gomperts' calculation",
+     "compared_with": "calculated graph",
+     "statistic": "mean",
+     "quantity": "R of the full model minus Gomperts' contour label, mean",
+     "model_minus_reference_dB": 0.12692279945758156,
+     "direction": "no clear bias (below 0.5 dB)",
+     "source": "validate_E2.json: results/fig7/errors_full/mean",
+     "note": null
+    },
+    {
+     "data_set": "E2",
+     "criterion": "E2-fig7-arrow-middle",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "Gomperts' calculation",
+     "compared_with": "calculated graph",
+     "statistic": "single point",
+     "quantity": "loss of the wall at the arrow tip, model minus Gomperts' 1 dB (sign inverted to R)",
+     "model_minus_reference_dB": -1.244986805469952,
+     "direction": "model over-predicts the transmitted sound",
+     "source": "validate_E2.json: results/arrow/middle/deltaR_at_tip_viscous_only_dB",
+     "note": {
+      "deltaR_model_dB": 2.244986805469952
+     }
+    },
+    {
+     "data_set": "E2",
+     "criterion": "E2-fig7-arrow-middle-full-posthoc",
+     "passed": true,
+     "post_hoc": true,
+     "reference": "Gomperts' calculation",
+     "compared_with": "calculated graph",
+     "statistic": "single point",
+     "quantity": "loss of the wall at the arrow tip, model minus Gomperts' 1 dB (sign inverted to R)",
+     "model_minus_reference_dB": -0.18432630201514044,
+     "direction": "no clear bias (below 0.5 dB)",
+     "source": "validate_E2.json: results/arrow/middle/deltaR_at_tip_full_dB",
+     "note": {
+      "deltaR_model_dB": 1.1843263020151404
+     }
+    },
+    {
+     "data_set": "E2",
+     "criterion": "E2-fig7-arrow-corner",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "Gomperts' calculation",
+     "compared_with": "calculated graph",
+     "statistic": "single point",
+     "quantity": "loss of the wall at the arrow tip, model minus Gomperts' 1 dB (sign inverted to R)",
+     "model_minus_reference_dB": -1.021524803702083,
+     "direction": "model over-predicts the transmitted sound",
+     "source": "validate_E2.json: results/arrow/corner/deltaR_at_tip_viscous_only_dB",
+     "note": {
+      "deltaR_model_dB": 2.021524803702083
+     }
+    },
+    {
+     "data_set": "E2",
+     "criterion": "E2-fig7-arrow-corner-full-posthoc",
+     "passed": true,
+     "post_hoc": true,
+     "reference": "Gomperts' calculation",
+     "compared_with": "calculated graph",
+     "statistic": "single point",
+     "quantity": "loss of the wall at the arrow tip, model minus Gomperts' 1 dB (sign inverted to R)",
+     "model_minus_reference_dB": -0.05543645670073327,
+     "direction": "no clear bias (below 0.5 dB)",
+     "source": "validate_E2.json: results/arrow/corner/deltaR_at_tip_full_dB",
+     "note": {
+      "deltaR_model_dB": 1.0554364567007333
+     }
+    },
+    {
+     "data_set": "E3",
+     "criterion": "E3-fig3-Trompette2009-mae",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "band R, model minus measured, mean 250 to 3150 Hz",
+     "model_minus_reference_dB": -3.2532792513875157,
+     "direction": "model over-predicts the transmitted sound",
+     "source": "validate_E3.json: results/fig3/labs/Trompette2009/error_lossy/mean",
+     "note": null
+    },
+    {
+     "data_set": "E3",
+     "criterion": "E3-fig3-Trompette2009-resonance",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "single band",
+     "quantity": "band R at 3150 Hz, model minus measured",
+     "model_minus_reference_dB": -3.785110968711469,
+     "direction": "model over-predicts the transmitted sound",
+     "source": "validate_E3.json: results/fig3/model_R_dB/lossy and labs/Trompette2009/R_meas_dB at 3150 Hz",
+     "note": null
+    },
+    {
+     "data_set": "E3",
+     "criterion": "E3-fig3-GompertsKihlman1967-mae",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "band R, model minus measured, mean 250 to 3150 Hz",
+     "model_minus_reference_dB": 2.6559608152791516,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E3.json: results/fig3/labs/GompertsKihlman1967/error_lossy/mean",
+     "note": null
+    },
+    {
+     "data_set": "E3",
+     "criterion": "E3-fig3-GompertsKihlman1967-resonance",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "single band",
+     "quantity": "band R at 3150 Hz, model minus measured",
+     "model_minus_reference_dB": -8.085240968711469,
+     "direction": "model over-predicts the transmitted sound",
+     "source": "validate_E3.json: results/fig3/model_R_dB/lossy and labs/GompertsKihlman1967/R_meas_dB at 3150 Hz",
+     "note": null
+    },
+    {
+     "data_set": "E3",
+     "criterion": "E3-fig3-KimAn2009-mae",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "band R, model minus measured, mean 250 to 3150 Hz",
+     "model_minus_reference_dB": 4.448319498612485,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E3.json: results/fig3/labs/KimAn2009/error_lossy/mean",
+     "note": null
+    },
+    {
+     "data_set": "E3",
+     "criterion": "E3-fig3-KimAn2009-resonance",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "single band",
+     "quantity": "band R at 3150 Hz, model minus measured",
+     "model_minus_reference_dB": 0.4202090312885316,
+     "direction": "no clear bias (below 0.5 dB)",
+     "source": "validate_E3.json: results/fig3/model_R_dB/lossy and labs/KimAn2009/R_meas_dB at 3150 Hz",
+     "note": null
+    },
+    {
+     "data_set": "E3",
+     "criterion": "E3-fig2-Uris2004_L3.8m-mae",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "band R, model minus measured, mean 250 to 3150 Hz",
+     "model_minus_reference_dB": 1.782076512949798,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E3.json: results/fig2/labs/Uris2004_L3.8m/error_lossy/mean",
+     "note": null
+    },
+    {
+     "data_set": "E3",
+     "criterion": "E3-fig2-Uris2004_L6.8m-mae",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "band R, model minus measured, mean 250 to 3150 Hz",
+     "model_minus_reference_dB": 0.2872765129497976,
+     "direction": "no clear bias (below 0.5 dB)",
+     "source": "validate_E3.json: results/fig2/labs/Uris2004_L6.8m/error_lossy/mean",
+     "note": null
+    },
+    {
+     "data_set": "E3",
+     "criterion": "E3-fig2-Uris2004_L9.8m-mae",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "band R, model minus measured, mean 250 to 3150 Hz",
+     "model_minus_reference_dB": -0.010919153716869301,
+     "direction": "no clear bias (below 0.5 dB)",
+     "source": "validate_E3.json: results/fig2/labs/Uris2004_L9.8m/error_lossy/mean",
+     "note": null
+    },
+    {
+     "data_set": "E7",
+     "criterion": "E7-rating-mean",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured level difference, no room term",
+     "statistic": "mean",
+     "quantity": "rating, model R_w minus measured D_p,w, door-weighted mean",
+     "model_minus_reference_dB": -3.3933333333333335,
+     "direction": "model over-predicts the transmitted sound",
+     "source": "validate_E7.json: criteria E7-rating-mean/mean_signed",
+     "note": null
+    },
+    {
+     "data_set": "E7",
+     "criterion": "E7-slope",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured level difference, no room term",
+     "statistic": "none",
+     "quantity": "rating change per mm of width, model over published",
+     "model_minus_reference_dB": null,
+     "direction": "model over-predicts the growth of the transmitted sound with width (slope x 1.30)",
+     "source": "validate_E7.json: criteria E7-slope/ratio",
+     "note": {
+      "ratio": 1.3019919125287154
+     }
+    },
+    {
+     "data_set": "E7",
+     "criterion": "E7-rating-mean-room-term",
+     "passed": false,
+     "post_hoc": true,
+     "reference": "measured",
+     "compared_with": "measured level difference, post-hoc room term",
+     "statistic": "mean",
+     "quantity": "rating, model minus measured with the receiving-room term, mean, over the plausible A",
+     "model_minus_reference_dB": [
+      -1.1266666666666671,
+      2.7399999999999998
+     ],
+     "direction": "sign depends on the assumed room absorption A",
+     "source": "validate_E7.json: results/room_term_post_hoc/*/edge_mean_dB",
+     "note": {
+      "A_m2": [
+       4.058823529411765,
+       5.0,
+       6.0,
+       8.0,
+       10.0,
+       12.0,
+       15.0,
+       20.0,
+       23.000000000000004
+      ]
+     }
+    },
+    {
+     "data_set": "E7",
+     "criterion": "E7-slope-room-term",
+     "passed": true,
+     "post_hoc": true,
+     "reference": "measured",
+     "compared_with": "measured level difference, post-hoc room term",
+     "statistic": "none",
+     "quantity": "slope ratio, model over published, with the room term, over the plausible A",
+     "model_minus_reference_dB": null,
+     "direction": "slope x 0.74 to x 1.09",
+     "source": "validate_E7.json: results/room_term_post_hoc/*/edge_slope_ratio",
+     "note": {
+      "ratio_range": [
+       0.7438961644214407,
+       1.0865600057195333
+      ]
+     }
+    },
+    {
+     "data_set": "E8",
+     "criterion": "E8-fig5-resonance-bands",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "none",
+     "quantity": "bands of the local minima",
+     "model_minus_reference_dB": null,
+     "direction": "no level; same bands",
+     "source": "validate_E8.json: criteria E8-fig5-resonance-bands",
+     "note": null
+    },
+    {
+     "data_set": "E8",
+     "criterion": "E8-fig5-level-max",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "worst point",
+     "quantity": "band R, model minus measured, worst band (1600 Hz)",
+     "model_minus_reference_dB": -6.891668867698289,
+     "direction": "model over-predicts the transmitted sound",
+     "source": "validate_E8.json: results/model_R_dB/lossy and results/measured/TL_dB",
+     "note": null
+    },
+    {
+     "data_set": "E8",
+     "criterion": "E8-fig5-level-max",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "band R, model minus measured, mean over all bands",
+     "model_minus_reference_dB": -1.9482011687895664,
+     "direction": "model over-predicts the transmitted sound",
+     "source": "validate_E8.json: results/errors_vs_measured/lossy/mean",
+     "note": null
+    },
+    {
+     "data_set": "E8",
+     "criterion": "E8-fig5-level-max",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "band R, model minus measured, mean above 1250 Hz (diagnosis)",
+     "model_minus_reference_dB": -4.478960040997981,
+     "direction": "model over-predicts the transmitted sound",
+     "source": "diagnose_E8.json: findings/mean_error_above_1250Hz_dB/level1_diffuse_n25",
+     "note": null
+    },
+    {
+     "data_set": "E15",
+     "criterion": "T18-fig4-deficit",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "TL minimum at the first resonance, model minus measured, mean, all 15 slits",
+     "model_minus_reference_dB": 3.0915878852402585,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E15.json: results/T18/stats/L2_lossy/mean_dB",
+     "note": null
+    },
+    {
+     "data_set": "E15",
+     "criterion": "T18-fig4-deficit",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "TL minimum at the first resonance, model minus measured, mean, w <= 1.5 mm",
+     "model_minus_reference_dB": 1.9125028559462613,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E15.json: results/T18/stats/L2_lossy/narrow_w_le_1p5_mean_dB",
+     "note": null
+    },
+    {
+     "data_set": "E15",
+     "criterion": "T18-fig4-deficit",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "TL minimum at the first resonance, model minus measured, mean, w >= 6 mm",
+     "model_minus_reference_dB": 4.338032789004604,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E15.json: results/T18/stats/L2_lossy/wide_w_ge_6_mean_dB",
+     "note": null
+    },
+    {
+     "data_set": "E15",
+     "criterion": "T19-fig3-peak-skew",
+     "passed": true,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "none",
+     "quantity": "shape of the measured peak",
+     "model_minus_reference_dB": null,
+     "direction": "no level; a test of the measured shape",
+     "source": "validate_E15.json: criteria T19-fig3-peak-skew",
+     "note": null
+    },
+    {
+     "data_set": "E15",
+     "criterion": "T20-fig23-spectra",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "TL 1 to 12 kHz, model minus measured, mean, fig3_d50.8_w1",
+     "model_minus_reference_dB": 1.2615176276813624,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E15.json: results/T20/fig3_d50.8_w1/errors_A/L2_lossy/mean",
+     "note": null
+    },
+    {
+     "data_set": "E15",
+     "criterion": "T20-fig23-spectra",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "TL 1 to 12 kHz, model minus measured, mean, fig3_d76.2_w1",
+     "model_minus_reference_dB": 4.10322084029551,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E15.json: results/T20/fig3_d76.2_w1/errors_A/L2_lossy/mean",
+     "note": null
+    },
+    {
+     "data_set": "E15",
+     "criterion": "T20-fig23-spectra",
+     "passed": false,
+     "post_hoc": false,
+     "reference": "measured",
+     "compared_with": "measured",
+     "statistic": "mean",
+     "quantity": "TL 1 to 12 kHz, model minus measured, mean, fig3_d152.4_w1",
+     "model_minus_reference_dB": 0.9649084987269115,
+     "direction": "model under-predicts the transmitted sound",
+     "source": "validate_E15.json: results/T20/fig3_d152.4_w1/errors_A/L2_lossy/mean",
+     "note": null
+    }
+   ],
+   "budget_rows": [
+    {
+     "data_set": "E16",
+     "criterion": "T32a-foam",
+     "passed": true,
+     "post_hoc": false,
+     "quantity": "band integral of the measured TL over the bound",
+     "share_of_bound": 0.832341856110669,
+     "direction": "measured attenuation at 83 % of the bound",
+     "source": "validate_E16.json: criteria T32a-foam/share_of_bound"
+    },
+    {
+     "data_set": "E16",
+     "criterion": "T32b-foam",
+     "passed": false,
+     "post_hoc": false,
+     "quantity": "band integral of the measured TL over the bound",
+     "share_of_bound": 1.1652785985549365,
+     "direction": "measured attenuation above the bound by 17 %",
+     "source": "validate_E16.json: criteria T32b-foam/share_of_bound"
+    },
+    {
+     "data_set": "E16",
+     "criterion": "T32a-helmholtz",
+     "passed": true,
+     "post_hoc": false,
+     "quantity": "band integral of the measured TL over the bound",
+     "share_of_bound": 0.6954830970173146,
+     "direction": "measured attenuation at 70 % of the bound",
+     "source": "validate_E16.json: criteria T32a-helmholtz/share_of_bound"
+    },
+    {
+     "data_set": "E16",
+     "criterion": "T32b-helmholtz",
+     "passed": true,
+     "post_hoc": false,
+     "quantity": "band integral of the measured TL over the bound",
+     "share_of_bound": 0.9736763358242404,
+     "direction": "measured attenuation at 97 % of the bound",
+     "source": "validate_E16.json: criteria T32b-helmholtz/share_of_bound"
+    },
+    {
+     "data_set": "E16",
+     "criterion": "T32a-fano",
+     "passed": false,
+     "post_hoc": false,
+     "quantity": "band integral of the measured TL over the bound",
+     "share_of_bound": 1.2821742606258602,
+     "direction": "measured attenuation above the bound by 28 %",
+     "source": "validate_E16.json: criteria T32a-fano/share_of_bound"
+    },
+    {
+     "data_set": "E16",
+     "criterion": "T32b-fano",
+     "passed": false,
+     "post_hoc": false,
+     "quantity": "band integral of the measured TL over the bound",
+     "share_of_bound": 1.795043964876204,
+     "direction": "measured attenuation above the bound by 80 %",
+     "source": "validate_E16.json: criteria T32b-fano/share_of_bound"
+    },
+    {
+     "data_set": "E16",
+     "criterion": "T32c-foam",
+     "passed": true,
+     "post_hoc": true,
+     "quantity": "band integral of the measured TL over the bound",
+     "share_of_bound": 0.832341856110669,
+     "direction": "measured attenuation at 83 % of the bound",
+     "source": "validate_E16.json: criteria T32c-foam/share_of_bound"
+    },
+    {
+     "data_set": "E16",
+     "criterion": "T32c-helmholtz",
+     "passed": true,
+     "post_hoc": true,
+     "quantity": "band integral of the measured TL over the bound",
+     "share_of_bound": 0.9736763358242404,
+     "direction": "measured attenuation at 97 % of the bound",
+     "source": "validate_E16.json: criteria T32c-helmholtz/share_of_bound"
+    },
+    {
+     "data_set": "E16",
+     "criterion": "T32c-fano",
+     "passed": true,
+     "post_hoc": true,
+     "quantity": "band integral of the measured TL over the bound",
+     "share_of_bound": 0.897521982438102,
+     "direction": "measured attenuation at 90 % of the bound",
+     "source": "validate_E16.json: criteria T32c-fano/share_of_bound"
+    }
+   ],
+   "failed_stored_criteria": {
+    "E2-fig6-peaks": {
+     "data_set": "E2",
+     "direction": "model under-predicts the transmitted sound",
+     "model_minus_reference_dB": 4.552885308961143,
+     "quantity": "R_min, full model minus measured, mean over the d4.4mm tube",
+     "compared_with": "measured"
+    },
+    "E2-fig7-contours": {
+     "data_set": "E2",
+     "direction": "model over-predicts the transmitted sound",
+     "model_minus_reference_dB": -2.397078685040856,
+     "quantity": "R of the viscous-only model minus Gomperts' contour label, mean",
+     "compared_with": "calculated graph"
+    },
+    "E2-fig7-arrow-middle": {
+     "data_set": "E2",
+     "direction": "model over-predicts the transmitted sound",
+     "model_minus_reference_dB": -1.244986805469952,
+     "quantity": "loss of the wall at the arrow tip, model minus Gomperts' 1 dB (sign inverted to R)",
+     "compared_with": "calculated graph"
+    },
+    "E2-fig7-arrow-corner": {
+     "data_set": "E2",
+     "direction": "model over-predicts the transmitted sound",
+     "model_minus_reference_dB": -1.021524803702083,
+     "quantity": "loss of the wall at the arrow tip, model minus Gomperts' 1 dB (sign inverted to R)",
+     "compared_with": "calculated graph"
+    },
+    "E3-fig3-GompertsKihlman1967-mae": {
+     "data_set": "E3",
+     "direction": "model under-predicts the transmitted sound",
+     "model_minus_reference_dB": 2.6559608152791516,
+     "quantity": "band R, model minus measured, mean 250 to 3150 Hz",
+     "compared_with": "measured"
+    },
+    "E3-fig3-KimAn2009-mae": {
+     "data_set": "E3",
+     "direction": "model under-predicts the transmitted sound",
+     "model_minus_reference_dB": 4.448319498612485,
+     "quantity": "band R, model minus measured, mean 250 to 3150 Hz",
+     "compared_with": "measured"
+    },
+    "E3-fig3-KimAn2009-resonance": {
+     "data_set": "E3",
+     "direction": "no clear bias (below 0.5 dB)",
+     "model_minus_reference_dB": 0.4202090312885316,
+     "quantity": "band R at 3150 Hz, model minus measured",
+     "compared_with": "measured"
+    },
+    "E7-rating-mean": {
+     "data_set": "E7",
+     "direction": "model over-predicts the transmitted sound",
+     "model_minus_reference_dB": -3.3933333333333335,
+     "quantity": "rating, model R_w minus measured D_p,w, door-weighted mean",
+     "compared_with": "measured level difference, no room term"
+    },
+    "E7-slope": {
+     "data_set": "E7",
+     "direction": "model over-predicts the growth of the transmitted sound with width (slope x 1.30)",
+     "model_minus_reference_dB": null,
+     "quantity": "rating change per mm of width, model over published",
+     "compared_with": "measured level difference, no room term"
+    },
+    "E8-fig5-level-max": {
+     "data_set": "E8",
+     "direction": "model over-predicts the transmitted sound",
+     "model_minus_reference_dB": -6.891668867698289,
+     "quantity": "band R, model minus measured, worst band (1600 Hz)",
+     "compared_with": "measured"
+    },
+    "T18-fig4-deficit": {
+     "data_set": "E15",
+     "direction": "model under-predicts the transmitted sound",
+     "model_minus_reference_dB": 3.0915878852402585,
+     "quantity": "TL minimum at the first resonance, model minus measured, mean, all 15 slits",
+     "compared_with": "measured"
+    },
+    "T20-fig23-spectra": {
+     "data_set": "E15",
+     "direction": "model under-predicts the transmitted sound",
+     "model_minus_reference_dB": 1.2615176276813624,
+     "quantity": "TL 1 to 12 kHz, model minus measured, mean, fig3_d50.8_w1",
+     "compared_with": "measured"
+    }
+   },
+   "against_measurements": {
+    "definition": "failed stored criteria whose first row compares the full model with a measurement; 'leaks less' = the model under-predicts the transmitted sound",
+    "n_failed_stored": 12,
+    "n_left_out": 5,
+    "left_out": {
+     "E2-fig7-contours": "calculated graph",
+     "E2-fig7-arrow-middle": "calculated graph",
+     "E2-fig7-arrow-corner": "calculated graph",
+     "E7-rating-mean": "measured level difference, no room term",
+     "E7-slope": "measured level difference, no room term"
+    },
+    "n_kept": 7,
+    "n_directional": 6,
+    "model_leaks_less": [
+     "E2-fig6-peaks",
+     "E3-fig3-GompertsKihlman1967-mae",
+     "E3-fig3-KimAn2009-mae",
+     "T18-fig4-deficit",
+     "T20-fig23-spectra"
+    ],
+    "model_leaks_more": [
+     "E8-fig5-level-max"
+    ],
+    "no_clear_bias": [
+     "E3-fig3-KimAn2009-resonance"
+    ],
+    "n_less": 5,
+    "n_more": 1,
+    "n_no_clear_bias": 1,
+    "room_dependent": [
+     {
+      "criterion": "E7-rating-mean-room-term",
+      "range_dB": [
+       -1.1266666666666671,
+       2.7399999999999998
+      ],
+      "direction": "sign depends on the assumed room absorption A"
+     }
+    ]
+   },
+   "measured_errors": {
+    "largest_series_mean": {
+     "dB": 4.552885308961143,
+     "criterion": "E2-fig6-peaks",
+     "quantity": "R_min, full model minus measured, mean over the d4.4mm tube",
+     "source": "validate_E2.json: results/fig6/errors_per_series/d4.4mm/full/mean"
+    },
+    "worst_single_point": {
+     "dB": 5.502796448278576,
+     "criterion": "E2-fig6-peaks",
+     "quantity": "R_min, full model minus measured, worst point",
+     "source": "validate_E2.json: results/fig6/points (largest |err_full_dB|)"
+    }
+   },
+   "not_covered": "the bent slit (results/bent_slit.json) is not a validation data set and is not in this table"
+  },
+  "error_rerun": {
+   "definition": "every gap leaks e dB more than the model; a case holds if 0.1 mm (mean width, or widest point of a wedge) keeps the unrounded rating within 1 dB of the sealed door",
+   "errors": [
+    {
+     "name": "none",
+     "error_dB": 0.0,
+     "n_cases": 24,
+     "n_hold": 21,
+     "fails": [
+      "Rw50 wedge STC",
+      "Rw50 floor_wedge Rw",
+      "Rw50 floor_wedge STC"
+     ],
+     "n_hold_widest_point": 24,
+     "fails_widest_point": [],
+     "n_uniform": 12,
+     "n_uniform_hold": 12,
+     "all_hold_up_to_Rw": 40,
+     "cases": [
+      {
+       "door": "Rw30",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.001100898099736014,
+       "loss_widest_dB": 0.001100898099736014,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw30",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.001100898099736014,
+       "loss_widest_dB": 0.001100898099736014,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw30",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 0.0015965065691752045,
+       "loss_widest_dB": 0.0015965065691752045,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw30",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 0.0015965065691752045,
+       "loss_widest_dB": 0.0015965065691752045,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw30",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.004732443116864715,
+       "loss_widest_dB": 0.00015723100959519343,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw30",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.004732443116864715,
+       "loss_widest_dB": 0.00015723100959874614,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw30",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.006823809588595964,
+       "loss_widest_dB": 0.00022813213186623216,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw30",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.006823809588595964,
+       "loss_widest_dB": 0.00022813213186623216,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw40",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.010963735185235635,
+       "loss_widest_dB": 0.010963735185235635,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw40",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.010963735185214318,
+       "loss_widest_dB": 0.010963735185214318,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw40",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 0.015870214618104228,
+       "loss_widest_dB": 0.015870214618104228,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw40",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 0.0158702146180687,
+       "loss_widest_dB": 0.0158702146180687,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw40",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.046668849336718665,
+       "loss_widest_dB": 0.0015713823828349405,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw40",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.046668849336718665,
+       "loss_widest_dB": 0.0015713823828349405,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw40",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.06689041404330709,
+       "loss_widest_dB": 0.002279368613116617,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw40",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.06689041404330709,
+       "loss_widest_dB": 0.0022793686131095114,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw50",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.10543481375293595,
+       "loss_widest_dB": 0.10543481375293595,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw50",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.10543481374892139,
+       "loss_widest_dB": 0.10543481374892139,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw50",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 0.15015913949339676,
+       "loss_widest_dB": 0.15015913949339676,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw50",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 0.15015913949339676,
+       "loss_widest_dB": 0.15015913949339676,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw50",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.7365903041126458,
+       "loss_widest_dB": 0.015622071263990733,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw50",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 1.0359419057182038,
+       "loss_widest_dB": 0.015622071263976522,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw50",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 1.1937209488568072,
+       "loss_widest_dB": 0.022601508713947283,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      },
+      {
+       "door": "Rw50",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 1.543250726211184,
+       "loss_widest_dB": 0.022601508713925966,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": null
+      }
+     ]
+    },
+    {
+     "name": "round",
+     "error_dB": 3.0,
+     "n_cases": 24,
+     "n_hold": 20,
+     "fails": [
+      "Rw50 wedge Rw",
+      "Rw50 wedge STC",
+      "Rw50 floor_wedge Rw",
+      "Rw50 floor_wedge STC"
+     ],
+     "n_hold_widest_point": 24,
+     "fails_widest_point": [],
+     "n_uniform": 12,
+     "n_uniform_hold": 12,
+     "all_hold_up_to_Rw": 40,
+     "cases": [
+      {
+       "door": "Rw30",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.002195575879373024,
+       "loss_widest_dB": 0.002195575879373024,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0006272380964211388
+      },
+      {
+       "door": "Rw30",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.002195575879373024,
+       "loss_widest_dB": 0.002195575879373024,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00044670452846284274
+      },
+      {
+       "door": "Rw30",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 0.003183337469035763,
+       "loss_widest_dB": 0.003183337469035763,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0005251154351080297
+      },
+      {
+       "door": "Rw30",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 0.003183337469035763,
+       "loss_widest_dB": 0.003183337469035763,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0003868158215611033
+      },
+      {
+       "door": "Rw30",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.009427691433039342,
+       "loss_widest_dB": 0.0003136966202035296,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0005408666078245031
+      },
+      {
+       "door": "Rw30",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.00942769143303579,
+       "loss_widest_dB": 0.0003136966202035296,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00037142563509730243
+      },
+      {
+       "door": "Rw30",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.013584643252610107,
+       "loss_widest_dB": 0.00045514030371762715,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00045237013130626323
+      },
+      {
+       "door": "Rw30",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.013584643252606554,
+       "loss_widest_dB": 0.00045514030371762715,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0003229548605065515
+      },
+      {
+       "door": "Rw40",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.021777157192843788,
+       "loss_widest_dB": 0.021777157192843788,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00022692704949020816
+      },
+      {
+       "door": "Rw40",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.02177715719280826,
+       "loss_widest_dB": 0.02177715719280826,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00019915098768528904
+      },
+      {
+       "door": "Rw40",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 0.0314603633298276,
+       "loss_widest_dB": 0.0314603633298276,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00019817797738263474
+      },
+      {
+       "door": "Rw40",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 0.03146036332978497,
+       "loss_widest_dB": 0.03146036332978497,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00017972026602291766
+      },
+      {
+       "door": "Rw40",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.09173914121475946,
+       "loss_widest_dB": 0.00313327744423475,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00019091525957278183
+      },
+      {
+       "door": "Rw40",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.09173914121475946,
+       "loss_widest_dB": 0.003133277444220539,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0001576599316943012
+      },
+      {
+       "door": "Rw40",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.13068920488905178,
+       "loss_widest_dB": 0.004543643012453913,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00016446020720362837
+      },
+      {
+       "door": "Rw40",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.130689204846675,
+       "loss_widest_dB": 0.0045436430124468075,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0001405640274683606
+      },
+      {
+       "door": "Rw50",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.23068837062695735,
+       "loss_widest_dB": 0.23068837062695735,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00011693310565885569
+      },
+      {
+       "door": "Rw50",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.23068837064959524,
+       "loss_widest_dB": 0.23068837064959524,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00011372820574830089
+      },
+      {
+       "door": "Rw50",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 0.5058867408113557,
+       "loss_widest_dB": 0.5058867408113557,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00010852888562606536
+      },
+      {
+       "door": "Rw50",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 0.5638935336109228,
+       "loss_widest_dB": 0.5638935336109228,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00010610529439775466
+      },
+      {
+       "door": "Rw50",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 1.6389506704874748,
+       "loss_widest_dB": 0.0309718712943976,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 8.781033976939421e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 2.081735732410287,
+       "loss_widest_dB": 0.030971871294376285,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 8.362756878679435e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 2.2630756479847207,
+       "loss_widest_dB": 0.044684477314191895,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 7.997777849501017e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 2.7770996060459368,
+       "loss_widest_dB": 0.044684477314177684,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 7.684509360294785e-05
+      }
+     ]
+    },
+    {
+     "name": "largest_series_mean",
+     "error_dB": 4.552885308961143,
+     "n_cases": 24,
+     "n_hold": 19,
+     "fails": [
+      "Rw50 floor STC",
+      "Rw50 wedge Rw",
+      "Rw50 wedge STC",
+      "Rw50 floor_wedge Rw",
+      "Rw50 floor_wedge STC"
+     ],
+     "n_hold_widest_point": 23,
+     "fails_widest_point": [
+      "Rw50 floor STC"
+     ],
+     "n_uniform": 12,
+     "n_uniform_hold": 11,
+     "all_hold_up_to_Rw": 40,
+     "cases": [
+      {
+       "door": "Rw30",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.0031380940622511844,
+       "loss_widest_dB": 0.0031380940622511844,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0005292759009969492
+      },
+      {
+       "door": "Rw30",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.0031380940622511844,
+       "loss_widest_dB": 0.0031380940622511844,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0003874608016023933
+      },
+      {
+       "door": "Rw30",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 0.004549077956539804,
+       "loss_widest_dB": 0.004549077956539804,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.000444513590687346
+      },
+      {
+       "door": "Rw30",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 0.004549077956536252,
+       "loss_widest_dB": 0.004549077956536252,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00033704321122325967
+      },
+      {
+       "door": "Rw30",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.013462010606904329,
+       "loss_widest_dB": 0.00044851186077110583,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0004561579502910559
+      },
+      {
+       "door": "Rw30",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.013462010606897223,
+       "loss_widest_dB": 0.00044851186077110583,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0003225744560659634
+      },
+      {
+       "door": "Rw30",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.019386422208988563,
+       "loss_widest_dB": 0.0006507263021440224,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0003825056351943535
+      },
+      {
+       "door": "Rw30",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.019386422208981458,
+       "loss_widest_dB": 0.0006507263021440224,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00027941794147260394
+      },
+      {
+       "door": "Rw40",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.03101843815474581,
+       "loss_widest_dB": 0.03101843815474581,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0001991873382284414
+      },
+      {
+       "door": "Rw40",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.03101843815469607,
+       "loss_widest_dB": 0.03101843815469607,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00018016282270967538
+      },
+      {
+       "door": "Rw40",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 0.044736072568412055,
+       "loss_widest_dB": 0.044736072568412055,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00017577973687494112
+      },
+      {
+       "door": "Rw40",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 0.04473607256837653,
+       "loss_widest_dB": 0.04473607256837653,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00016325328095884907
+      },
+      {
+       "door": "Rw40",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.12955173246612617,
+       "loss_widest_dB": 0.004477585085638225,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00016547435983288577
+      },
+      {
+       "door": "Rw40",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.12955173246613327,
+       "loss_widest_dB": 0.004477585085624014,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00014089581455833773
+      },
+      {
+       "door": "Rw40",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.18365862530011157,
+       "loss_widest_dB": 0.006491422303611216,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00014383289284651416
+      },
+      {
+       "door": "Rw40",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.2739096569069943,
+       "loss_widest_dB": 0.006491422303604111,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00012643852590228666
+      },
+      {
+       "door": "Rw50",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.49151368146926444,
+       "loss_widest_dB": 0.49151368146926444,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00010883516599127591
+      },
+      {
+       "door": "Rw50",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.54799059482675,
+       "loss_widest_dB": 0.54799059482675,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00010636459235970018
+      },
+      {
+       "door": "Rw50",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 0.8937029265632503,
+       "loss_widest_dB": 0.8937029265632503,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00010157615016257057
+      },
+      {
+       "door": "Rw50",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 1.0259124071334185,
+       "loss_widest_dB": 1.0259124071334185,
+       "holds_mean": false,
+       "holds_widest": false,
+       "width_1dB_mean_m": 9.968104806834261e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 2.239099731070006,
+       "loss_widest_dB": 0.0440455115946321,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 8.025423713826846e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 2.753618035222132,
+       "loss_widest_dB": 0.04404551159461789,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 7.705483443788211e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 2.9549142704651885,
+       "loss_widest_dB": 0.06339919517076709,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 7.361257450874652e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 3.5672075002486068,
+       "loss_widest_dB": 0.06339919517075998,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 7.119431058237508e-05
+      }
+     ]
+    },
+    {
+     "name": "worst_single_point",
+     "error_dB": 5.502796448278576,
+     "n_cases": 24,
+     "n_hold": 18,
+     "fails": [
+      "Rw50 floor Rw",
+      "Rw50 floor STC",
+      "Rw50 wedge Rw",
+      "Rw50 wedge STC",
+      "Rw50 floor_wedge Rw",
+      "Rw50 floor_wedge STC"
+     ],
+     "n_hold_widest_point": 22,
+     "fails_widest_point": [
+      "Rw50 floor Rw",
+      "Rw50 floor STC"
+     ],
+     "n_uniform": 12,
+     "n_uniform_hold": 10,
+     "all_hold_up_to_Rw": 40,
+     "cases": [
+      {
+       "door": "Rw30",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.0039040745422376233,
+       "loss_widest_dB": 0.0039040745422376233,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0004776762026666437
+      },
+      {
+       "door": "Rw30",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.0039040745422376233,
+       "loss_widest_dB": 0.0039040745422376233,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.000356045280711643
+      },
+      {
+       "door": "Rw30",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 0.005658654651252704,
+       "loss_widest_dB": 0.005658654651252704,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0004022230195000791
+      },
+      {
+       "door": "Rw30",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 0.005658654651245598,
+       "loss_widest_dB": 0.005658654651245598,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0003107297415701528
+      },
+      {
+       "door": "Rw30",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.016735069161974536,
+       "loss_widest_dB": 0.0005581426033920422,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0004114352651925892
+      },
+      {
+       "door": "Rw30",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.016735069161970983,
+       "loss_widest_dB": 0.0005581426033920422,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0002952995692670668
+      },
+      {
+       "door": "Rw30",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.024088470530859496,
+       "loss_widest_dB": 0.0008097680505088078,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0003456711753369235
+      },
+      {
+       "door": "Rw30",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.024088470530855943,
+       "loss_widest_dB": 0.0008097680505123606,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0002564002802096197
+      },
+      {
+       "door": "Rw40",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.0384825954356387,
+       "loss_widest_dB": 0.0384825954356387,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00018478279835607662
+      },
+      {
+       "door": "Rw40",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.03848259543559607,
+       "loss_widest_dB": 0.03848259543559607,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0001699272859225989
+      },
+      {
+       "door": "Rw40",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 0.055427432082964856,
+       "loss_widest_dB": 0.055427432082964856,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0001642593294167704
+      },
+      {
+       "door": "Rw40",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 0.055427432082936434,
+       "loss_widest_dB": 0.055427432082936434,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00015420246917999768
+      },
+      {
+       "door": "Rw40",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.15964525278295127,
+       "loss_widest_dB": 0.005569768482637016,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00015223968049124525
+      },
+      {
+       "door": "Rw40",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.20671496389206823,
+       "loss_widest_dB": 0.005569768482629911,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0001319547100113928
+      },
+      {
+       "door": "Rw40",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 0.26371702718160606,
+       "loss_widest_dB": 0.008073177635921525,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00013296944755805546
+      },
+      {
+       "door": "Rw40",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 0.4082121662822402,
+       "loss_widest_dB": 0.00807317763591442,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.00011888586808503173
+      },
+      {
+       "door": "Rw50",
+       "case": "mid_wall",
+       "rating": "Rw",
+       "loss_mean_dB": 0.7165080224731781,
+       "loss_widest_dB": 0.7165080224731781,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0001044438485681106
+      },
+      {
+       "door": "Rw50",
+       "case": "mid_wall",
+       "rating": "STC",
+       "loss_mean_dB": 0.8202618056911248,
+       "loss_widest_dB": 0.8202618056911248,
+       "holds_mean": true,
+       "holds_widest": true,
+       "width_1dB_mean_m": 0.0001023223968463437
+      },
+      {
+       "door": "Rw50",
+       "case": "floor",
+       "rating": "Rw",
+       "loss_mean_dB": 1.1627876443860927,
+       "loss_widest_dB": 1.1627876443860927,
+       "holds_mean": false,
+       "holds_widest": false,
+       "width_1dB_mean_m": 9.776565586674532e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "floor",
+       "rating": "STC",
+       "loss_mean_dB": 1.3369699091298344,
+       "loss_widest_dB": 1.3369699091298344,
+       "holds_mean": false,
+       "holds_widest": false,
+       "width_1dB_mean_m": 9.61270639191614e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 2.6416856398711133,
+       "loss_widest_dB": 0.054575836049721715,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 7.621544070422305e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "wedge",
+       "rating": "STC",
+       "loss_mean_dB": 3.2272805164457736,
+       "loss_widest_dB": 0.054575836049707505,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 7.348856358856354e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "floor_wedge",
+       "rating": "Rw",
+       "loss_mean_dB": 3.4379380139943976,
+       "loss_widest_dB": 0.07841265440774947,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 7.018224821152291e-05
+      },
+      {
+       "door": "Rw50",
+       "case": "floor_wedge",
+       "rating": "STC",
+       "loss_mean_dB": 4.105936561997652,
+       "loss_widest_dB": 0.07841265440774947,
+       "holds_mean": false,
+       "holds_widest": true,
+       "width_1dB_mean_m": 6.810880378837472e-05
+      }
+     ]
+    }
+   ],
+   "preset_flag": {
+    "statement": "every case up to R_w 40 holds at the worst measured point (expected before the run)",
+    "error_dB": 5.502796448278576,
+    "verdict": true
+   }
+  },
+  "thick_door": {
+   "depth_m": 0.054,
+   "case": "mid_wall",
+   "f1_normal_real_air_hz": 2872.2187018210634,
+   "f1_note": "first resonance of a 2 mm gap of this depth at normal incidence, real air",
+   "spline_error_dB": 2.0820511047506438e-05,
+   "doors": {
+    "Rw30": {
+     "Rw": {
+      "width_real_m": 0.0006268404976451109,
+      "width_ideal_m": 0.000200287815790136,
+      "real_over_ideal": 3.129698604841355
+     },
+     "STC": {
+      "width_real_m": 0.0005893962212535982,
+      "width_ideal_m": 9.423088992279675e-05,
+      "real_over_ideal": 6.254809030631991
+     }
+    },
+    "Rw40": {
+     "Rw": {
+      "width_real_m": 0.00027458233320361763,
+      "width_ideal_m": 2.5175640678418377e-05,
+      "real_over_ideal": 10.906667151434252
+     },
+     "STC": {
+      "width_real_m": 0.0002671672625685346,
+      "width_ideal_m": 1.0143565622322042e-05,
+      "real_over_ideal": 26.338594584590982
+     }
+    },
+    "Rw50": {
+     "Rw": {
+      "width_real_m": 0.00014744553926776893,
+      "width_ideal_m": 2.4465994036198075e-06,
+      "real_over_ideal": 60.26550118896433
+     },
+     "STC": {
+      "width_real_m": 0.0001458625960735494,
+      "width_ideal_m": 9.984606570409656e-07,
+      "real_over_ideal": 146.0874747992848
+     }
+    }
+   },
+   "preset_flag": {
+    "statement": "real over ideal in R_w at least 2 for the R_w 40 door",
+    "threshold": 2.0,
+    "value": 10.906667151434252,
+    "verdict": true,
+    "meaning": "true: a thicker door brings the gap resonance, and with it the boundary layers, into the R_w range"
+   }
+  },
+  "numerics": {
+   "spline_error_dB": {
+    "real_mid": 7.043735135771634e-06,
+    "real_edge": 7.043728453957456e-06,
+    "ideal_mid": 0.00024226629395919275
+   },
+   "wedge_quadrature_change_dB": 1.3024791126182303e-08,
+   "ratings_monotonic_on_search_grid": true
+  },
+  "findings": {
+   "rating_widths.Rw30": "R_w 30 door (1 dB of R_w / STC): mid-wall 0.875 mm / 0.587 mm; floor 0.73 mm / 0.512 mm; wedge (mean) 0.755 mm / 0.494 mm; floor plus wedge (mean) 0.629 mm / 0.433 mm.",
+   "rating_widths.Rw40": "R_w 40 door (1 dB of R_w / STC): mid-wall 0.3 mm / 0.246 mm; floor 0.257 mm / 0.219 mm; wedge (mean) 0.257 mm / 0.199 mm; floor plus wedge (mean) 0.218 mm / 0.176 mm.",
+   "rating_widths.Rw50": "R_w 50 door (1 dB of R_w / STC): mid-wall 0.137 mm / 0.131 mm; floor 0.125 mm / 0.121 mm; wedge (mean) 0.107 mm / 0.0992 mm; floor plus wedge (mean) 0.0958 mm / 0.0904 mm.",
+   "rule_0p1mm": "With a mean gap of 0.1 mm both ratings stay within 1 dB in every case except R_w 50 wedge STC (1.04 dB, 1 dB at 0.099 mm); R_w 50 floor wedge Rw (1.19 dB, 1 dB at 0.096 mm); R_w 50 floor wedge STC (1.54 dB, 1 dB at 0.090 mm). If 0.1 mm is the widest point of the wedge, every case holds.",
+   "door_4kHz_band": "The R_w 40 door (53.4 dB at 4 kHz) loses 1 dB in its 4 kHz band at 0.0945 mm in real air and at 0.12 um in ideal air (816 times); 0.1 mm costs it 1.41 dB there.",
+   "sensitivity.friction_w6": "Friction regime (leak as w^6): +-3 dB moves the width by -11 % to +12 %; the 50 dB, 4 kHz width 0.106 mm moves by -10 % to +12 %.",
+   "sensitivity.headline_40dB_4kHz": "The 40 dB, 4 kHz width 0.161 mm (local slope w^4.76) moves by -13 % to +16 % for +-3 dB and -17 % to +23 % for +-4 dB; the factor 67 over ideal air stays between 56 and 82.",
+   "sensitivity.resonant_w3": "Resonant regime (w^3), +-3 dB (+-4 dB): 20 dB at 4 kHz (0.591 mm, slope w^2.75) -21 % to +30 % (-27 % to +43 %); 30 dB at 4 kHz (0.284 mm, slope w^3.56) -17 % to +22 % (-22 % to +31 %); pure w^3 -21 % to +26 %.",
+   "sensitivity.plug_w2": "Plug regime below the resonance (w^2), +-3 dB (+-4 dB): 30 dB at 1 kHz (0.83 mm, slope w^2.03) -28 % to +41 % (-36 % to +59 %); 40 dB at 1 kHz (0.286 mm, slope w^2.34) -24 % to +36 % (-30 % to +51 %); pure w^2 -29 % to +41 %.",
+   "sensitivity.ratings": "Rating widths, +-3 dB (+-4 dB): R_w 30 door -28 % to +40 % (-36 % to +57 %); R_w 40 door -26 % to +37 % (-32 % to +52 %); R_w 50 door -18 % to +26 % (-22 % to +37 %).",
+   "sensitivity.at_breach_json_gap_length": "At the 6 m gap of the band headline: 40 dB, 4 kHz width 0.161 mm (slope w^4.76), -13 % to +16 % for +-3 dB, -17 % to +23 % for +-4 dB, factor 67 between 56 and 82; 50 dB, 4 kHz 0.106 mm, -10 % to +12 %.",
+   "ideal_air_mid_wall": "Mid-wall 1 dB widths, ideal air to real air: R_w 30 R_w 0.849 mm to 0.875 mm, STC 0.182 mm to 0.587 mm (3 times); R_w 40 R_w 0.266 mm to 0.3 mm, STC 0.0142 mm to 0.246 mm (17 times); R_w 50 R_w 0.0839 mm to 0.137 mm, STC 0.00287 mm to 0.131 mm (46 times).",
+   "validation_direction": "Of 12 failed stored criteria, the model transmits more than the reference in 6 (E2-fig7-contours, E2-fig7-arrow-middle, E2-fig7-arrow-corner, E7-rating-mean, E7-slope, E8-fig5-level-max) and less in 5 (E2-fig6-peaks, E3-fig3-GompertsKihlman1967-mae, E3-fig3-KimAn2009-mae, T18-fig4-deficit, T20-fig23-spectra); E3-fig3-KimAn2009-resonance: no clear bias (below 0.5 dB).",
+   "against_measurements": "Of 7 failed criteria against a measurement (5 left out: calculated graph or no room term), the model leaks less in 5, more in 1, no clear bias in 1; E7-rating-mean-room-term -1.13 to +2.74 dB (sign depends on the assumed room absorption A).",
+   "error_rerun": "+0.00 dB: 21 of 24 hold (widest point 24), all up to R_w 40; +3.00 dB: 20 of 24 hold (widest point 24), all up to R_w 40; +4.55 dB: 19 of 24 hold (widest point 23), all up to R_w 40; +5.50 dB: 18 of 24 hold (widest point 22), all up to R_w 40. Pre-set flag (every case up to R_w 40 holds at the worst measured point (expected before the run)): True.",
+   "thick_door": "54 mm gap (f_1 2872 Hz), mid-wall, ideal to real air: R_w 30 R_w 0.2 mm to 0.627 mm (3.1 times), STC 0.0942 mm to 0.589 mm (6.3 times); R_w 40 R_w 0.0252 mm to 0.275 mm (10.9 times), STC 0.0101 mm to 0.267 mm (26.3 times); R_w 50 R_w 0.00245 mm to 0.147 mm (60.3 times), STC 0.000998 mm to 0.146 mm (146.1 times). Pre-set flag (real over ideal in R_w at least 2 for the R_w 40 door): True."
+  }
+ }
+}

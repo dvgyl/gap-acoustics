@@ -1,0 +1,502 @@
+{
+ "study": "validate_E16",
+ "question": "Does the integral of the measured insertion loss over the wavelength stay within the budget law, for published duct (E16) and wall (E17) measurements?",
+ "code_version": {
+  "gap_acoustics": "0.1.0",
+  "library_sha256": "28bea14b5ee9ce1ca7bc7398512354b4bbaaa5848b356ed252ea388ea3e3fad7",
+  "study_sha256": "37f405b6b43613a214b336f81756776ee262d4692ede01dc0e2efd5f9970c0a3",
+  "numpy": "2.5.3"
+ },
+ "air": {
+  "c0_m_s": 343.0,
+  "c0_source": "the sound speed of the authors' L/lambda axis in Fig. S12: the first point (100 Hz in Fig. 3d) lies at L/lambda = 0.0072885 = 100 x 0.025 / 343.0",
+  "gamma": 1.4,
+  "note": "The prefactors do not depend on c0; the measured integral is proportional to c0 (+-1 % for 15 to 30 degC is in the sensitivity)."
+ },
+ "inputs": {
+  "E16.yaml": "1f14bbd4426e11fc8cd1b87727530a5c2f5bea251bea1b6fb26d2c7394f707c7",
+  "E17.yaml": "f7bd586e39169c39e341aa5f274c2d36cd1aa5e1804e73b662578f303595cd44",
+  "E16_fig3d.csv": "6062ad65d0431d8e7e33a201670015efd2b3e5523ee976ebbdea49d1d3dcc15c",
+  "E16_figS12.csv": "3b6d6e3904281902376337f7d56eb5e07b437ccf31ca0cacbd4b7c38fca0f50e",
+  "E16_figS13.csv": "669e6f0259553284ddd4622de7616bd050641359d2bf5bc074e219ebbf616551",
+  "E16_fig3d_sim.csv": "e31e6ae67744964a14cc5b2b750f7d8090a826ffde25b6f0d3a73a57624ccfd0"
+ },
+ "law": {
+  "formula": "B = (20/ln 10)(pi^2/2)[kappa V/A + L (rho_eff(0)/rho0 - 1)], duct, r = 0",
+  "prefactor_adiabatic_dB_m": 42.86314729961156,
+  "prefactor_isothermal_dB_m": 60.008406219456184,
+  "tolerance": 0.1
+ },
+ "criteria": [
+  {
+   "id": "T32a-foam",
+   "criterion": "E16 foam liner: band integral of the measured TL not above 60.0 dB m x V/A plus 10 % (zero-frequency bound)",
+   "value": 9.185965045147597,
+   "threshold": 12.139917601739405,
+   "passed": true,
+   "share_of_bound": 0.832341856110669,
+   "value_passB": 9.187634267507097,
+   "pass_B": true,
+   "status": "pass"
+  },
+  {
+   "id": "T32b-foam",
+   "criterion": "E16 foam liner: band integral of the measured TL not above 42.9 dB m x V/A plus 10 % (audio-band, adiabatic bound)",
+   "value": 9.185965045147597,
+   "threshold": 8.671369715528147,
+   "passed": false,
+   "share_of_bound": 1.1652785985549365,
+   "value_passB": 9.187634267507097,
+   "pass_B": false,
+   "status": "fail"
+  },
+  {
+   "id": "T32a-helmholtz",
+   "criterion": "E16 Helmholtz resonator: band integral of the measured TL not above 60.0 dB m x V/A plus 10 % (zero-frequency bound)",
+   "value": 7.675552264720665,
+   "threshold": 12.139917601739405,
+   "passed": true,
+   "share_of_bound": 0.6954830970173146,
+   "value_passB": 7.65868601460799,
+   "pass_B": true,
+   "status": "pass"
+  },
+  {
+   "id": "T32b-helmholtz",
+   "criterion": "E16 Helmholtz resonator: band integral of the measured TL not above 42.9 dB m x V/A plus 10 % (audio-band, adiabatic bound)",
+   "value": 7.675552264720665,
+   "threshold": 8.671369715528147,
+   "passed": true,
+   "share_of_bound": 0.9736763358242404,
+   "value_passB": 7.65868601460799,
+   "pass_B": true,
+   "status": "pass"
+  },
+  {
+   "id": "T32a-fano",
+   "criterion": "E16 Fano resonator: band integral of the measured TL not above 60.0 dB m x V/A plus 10 % (zero-frequency bound)",
+   "value": 7.040122899632726,
+   "threshold": 6.039846085988265,
+   "passed": false,
+   "share_of_bound": 1.2821742606258602,
+   "value_passB": 7.0048353588946215,
+   "pass_B": false,
+   "status": "fail"
+  },
+  {
+   "id": "T32b-fano",
+   "criterion": "E16 Fano resonator: band integral of the measured TL not above 42.9 dB m x V/A plus 10 % (audio-band, adiabatic bound)",
+   "value": 7.040122899632726,
+   "threshold": 4.314175775705904,
+   "passed": false,
+   "share_of_bound": 1.795043964876204,
+   "value_passB": 7.0048353588946215,
+   "pass_B": false,
+   "status": "fail"
+  },
+  {
+   "id": "T32c-foam",
+   "criterion": "E16 foam liner, post hoc: band integral not above the full law (volume term with the stated process, plus the inertance term) plus 10 %",
+   "value": 9.185965045147597,
+   "threshold": 12.139917601739405,
+   "passed": true,
+   "share_of_bound": 0.832341856110669,
+   "status": "pass",
+   "post_hoc": "Added after T32a failed for the Fano resonator. The law of the plan (section 3.2, tau_0) contains the series-inertance term; criteria T32a and T32b keep only V/A."
+  },
+  {
+   "id": "T32c-helmholtz",
+   "criterion": "E16 Helmholtz resonator, post hoc: band integral not above the full law (volume term with the stated process, plus the inertance term) plus 10 %",
+   "value": 7.675552264720665,
+   "threshold": 8.671369715528147,
+   "passed": true,
+   "share_of_bound": 0.9736763358242404,
+   "status": "pass",
+   "post_hoc": "Added after T32a failed for the Fano resonator. The law of the plan (section 3.2, tau_0) contains the series-inertance term; criteria T32a and T32b keep only V/A."
+  },
+  {
+   "id": "T32c-fano",
+   "criterion": "E16 Fano resonator, post hoc: band integral not above the full law (volume term with the stated process, plus the inertance term) plus 10 %",
+   "value": 7.040122899632726,
+   "threshold": 8.628351551411807,
+   "passed": true,
+   "share_of_bound": 0.897521982438102,
+   "status": "pass",
+   "post_hoc": "Added after T32a failed for the Fano resonator. The law of the plan (section 3.2, tau_0) contains the series-inertance term; criteria T32a and T32b keep only V/A."
+  }
+ ],
+ "no_published_test": [
+  {
+   "id": "T32-E16b",
+   "status": "no published test",
+   "passed": null,
+   "citation": "Jimenez N., Romero-Garcia V., Pagneux V., Groby J.-P., Quasi-perfect absorption by sub-wavelength acoustic panels in transmission using accumulation of resonances due to slow sound, Phys. Rev. B 95, 014205 (2017); arXiv:1610.04645",
+   "reasons": {
+    "gap_floor": "Fig. 6(b): all measured |T|^2 markers in the band gap (about 370 to 600 Hz) have the same vector y value, the zero line. TL in the band gap cannot be recovered, and the band gap holds most of the transmission loss.",
+    "band": "The measured band is 100 to 600 Hz and ends inside the band gap, so the band cannot hold the budget.",
+    "period": "The slit period d, which sets the wall area per slit A, is missing in the arXiv text ('d = cm').",
+    "reference": "The untreated slit panel (no resonators) was not measured. Its |T|^2 must come from the model, so the test would mix data and model."
+   }
+  },
+  {
+   "id": "T33",
+   "status": "no published test",
+   "passed": null,
+   "criterion": "E17, wall case: (a) a band below or above the tuned band with IL below -1 dB; (b) the sum of IL x band width in wavelength within +-25 % of the gross gain from zero",
+   "value": null,
+   "threshold": null,
+   "reasons": {
+    "nieradka2018": {
+     "reference": "The insertion loss is the enclosure against no enclosure (ISO 11546-1). No spectrum of the same slit without its lining exists.",
+     "confounded": "Fig. 4(a) (wool cut 4 cm above the slit, 40 kg/m3) and Fig. 4(b) (wool to the edge, 80 kg/m3) differ in the wool density too, which changes the panel transmission and the interior absorption. Their difference is not the effect of the slit treatment.",
+     "treatment": "A porous lining on one slit wall, not a tuned resonator; there is no tuned band for criterion (a).",
+     "band": "1/3-octave bands from 100 Hz to 5 kHz only."
+    },
+    "field_fricke": "Before and after measurement of resonator arrays in a ventilation opening of a building, in 1/3-octave bands. A search snippet reports more than 10 dB at 1.25 kHz. This is the closest candidate. A person must supply the PDF.",
+    "wang_hui_ng": "A person must supply the PDF.",
+    "lim_sonic_crystal_window": "A window with sonic crystals, measured with and without Helmholtz resonators in a reverberation chamber (from the search summary). A person must supply the PDF."
+   },
+   "to_supply_by_a_person": [
+    "Field C. D., Fricke F. R., Theory and applications of quarter-wave resonators: a prelude to their use for attenuating noise entering buildings through ventilation openings, Applied Acoustics 53, 117-132 (1998); conference version: A multiple quarter-wave resonator system for the attenuation of noise entering buildings, Proc. Institute of Acoustics",
+    "Wang Z., Hui C. K., Ng C. F., The acoustic performance of ventilated window with quarter-wave resonators and membrane absorber, Applied Acoustics 78, 1-6 (2014)",
+    "Lim K.-M., Lee H. M., Tan L. B., Lee H. P., Incorporating sonic crystals in windows for noise attenuation, Proc. Institute of Acoustics"
+   ]
+  }
+ ],
+ "verdict": {
+  "T32": {
+   "status": "fail",
+   "failed": [
+    "T32b-foam",
+    "T32a-fano",
+    "T32b-fano"
+   ],
+   "post_hoc_full_law": "pass",
+   "E16b": "no published test"
+  },
+  "T33": {
+   "status": "no published test"
+  }
+ },
+ "summary": {
+  "n": 9,
+  "passed": 6,
+  "failed": [
+   "T32b-foam",
+   "T32a-fano",
+   "T32b-fano"
+  ],
+  "n_fixed_before": 6,
+  "passed_fixed_before": 3,
+  "post_hoc_passed": 3,
+  "post_hoc_n": 3,
+  "no_published_test": [
+   "T32-E16b",
+   "T33"
+  ]
+ },
+ "results": {
+  "foam": {
+   "device": "foam",
+   "label": "foam liner",
+   "process_stated": "isothermal",
+   "added_volume_m3": 0.00013,
+   "volume_source": "stated",
+   "duct_area_m2": 0.0007068583470577034,
+   "V_over_A_m": 0.18391237868396795,
+   "n_points": {
+    "pass_A": 221,
+    "pass_B": 221,
+    "check_C": 643
+   },
+   "band_Hz": [
+    100,
+    6500
+   ],
+   "tl_ceiling_dB": 40.0,
+   "band_integral_dB_m": {
+    "pass_A": 9.185965045147597,
+    "pass_B": 9.187634267507097,
+    "check_C": 9.144525989906947
+   },
+   "digitizing_error_dB_m": {
+    "A_minus_B": -0.0016692223594994005,
+    "A_minus_C": 0.041439055240649836,
+    "relative_A_minus_B": -0.0001817144253538339
+   },
+   "pointwise_A_minus_B_dB": {
+    "n": 221,
+    "rms": 0.000754668262796543,
+    "max_abs": 0.0029380982583919746,
+    "mean": 0.00023799086743675328,
+    "rule": "points matched by frequency (within 10 Hz), both TL below 35 dB"
+   },
+   "bounds_dB_m": {
+    "adiabatic_42p9_V_over_A": 7.88306337775286,
+    "isothermal_60p0_V_over_A": 11.036288728854004,
+    "law_with_inertance_adiabatic": 7.88306337775286,
+    "law_with_inertance_isothermal": 11.036288728854004,
+    "law_from_xi0_theory": 11.41231296852158,
+    "law_from_xi0_simulated": 11.112270937424297,
+    "law_with_inertance_stated_process": 11.036288728854004
+   },
+   "share_of_bound": {
+    "adiabatic_42p9_V_over_A": 1.1652785985549365,
+    "isothermal_60p0_V_over_A": 0.832341856110669,
+    "law_with_inertance_adiabatic": 1.1652785985549365,
+    "law_with_inertance_isothermal": 0.832341856110669,
+    "law_from_xi0_theory": 0.8049170286939303,
+    "law_from_xi0_simulated": 0.8266505646663799,
+    "law_with_inertance_stated_process": 0.832341856110669
+   },
+   "below_band": {
+    "measured_f2_extrapolation": {
+     "a_dB_per_Hz2": 3.2186806751002706e-05,
+     "f1_Hz": 100.007,
+     "integral_dB_m": 1.104084752082402,
+     "fit_rms_dB": 0.0811842092904463
+    },
+    "band_plus_below_share_of_42p9_V_over_A": 1.3053364287632143,
+    "band_plus_below_share_of_law_stated_process": 0.9323831634022959
+   },
+   "simulation_context": {
+    "band_integral_dB_m": 9.155600600387547,
+    "below_band_integral_dB_m": 1.0889077229978648,
+    "lowest_f_Hz": 10.003,
+    "highest_f_Hz": 6700.802,
+    "to_highest_f_dB_m": 10.244508323385412,
+    "band_share_of_0_to_highest_f": 0.8937081518580852
+   },
+   "sensitivity": {
+    "tl_ceiling": {
+     "pass_A": {
+      "30dB": 9.185965045147597,
+      "40dB": 9.185965045147597,
+      "50dB": 9.185965045147597,
+      "60dB": 9.185965045147597
+     },
+     "pass_B": {
+      "30dB": 9.187634267507097,
+      "40dB": 9.187634267507097,
+      "50dB": 9.187634267507097,
+      "60dB": 9.187634267507097
+     },
+     "check_C": {
+      "30dB": 9.144525989906947,
+      "40dB": 9.144525989906947,
+      "50dB": 9.144525989906947,
+      "60dB": 9.144525989906947
+     }
+    },
+    "to_6680Hz_all_points_dB_m": 9.195386673242673,
+    "c0_pm1pct_dB_m": [
+     9.094105394696122,
+     9.277824695599072
+    ],
+    "fluid_volume_porosity": {
+     "porosity": 0.94,
+     "isothermal_60p0_V_over_A": 10.374111405122763,
+     "share": 0.885470059692201
+    }
+   }
+  },
+  "helmholtz": {
+   "device": "helmholtz",
+   "label": "Helmholtz resonator",
+   "process_stated": "adiabatic",
+   "added_volume_m3": 0.00013,
+   "volume_source": "stated",
+   "duct_area_m2": 0.0007068583470577034,
+   "V_over_A_m": 0.18391237868396795,
+   "n_points": {
+    "pass_A": 221,
+    "pass_B": 220,
+    "check_C": 643
+   },
+   "band_Hz": [
+    100,
+    6500
+   ],
+   "tl_ceiling_dB": 40.0,
+   "band_integral_dB_m": {
+    "pass_A": 7.675552264720665,
+    "pass_B": 7.65868601460799,
+    "check_C": 7.642178224524766
+   },
+   "digitizing_error_dB_m": {
+    "A_minus_B": 0.01686625011267484,
+    "A_minus_C": 0.0333740401958984,
+    "relative_A_minus_B": 0.002197398901209704
+   },
+   "pointwise_A_minus_B_dB": {
+    "n": 219,
+    "rms": 0.014967858251831058,
+    "max_abs": 0.14491658325915324,
+    "mean": 0.002296474872201151,
+    "rule": "points matched by frequency (within 10 Hz), both TL below 35 dB"
+   },
+   "bounds_dB_m": {
+    "adiabatic_42p9_V_over_A": 7.88306337775286,
+    "isothermal_60p0_V_over_A": 11.036288728854004,
+    "law_with_inertance_adiabatic": 7.88306337775286,
+    "law_with_inertance_isothermal": 11.036288728854004,
+    "law_from_xi0_theory": 7.843955955828917,
+    "law_from_xi0_simulated": 8.18686113422581,
+    "law_with_inertance_stated_process": 7.88306337775286
+   },
+   "share_of_bound": {
+    "adiabatic_42p9_V_over_A": 0.9736763358242404,
+    "isothermal_60p0_V_over_A": 0.6954830970173146,
+    "law_with_inertance_adiabatic": 0.9736763358242404,
+    "law_with_inertance_isothermal": 0.6954830970173146,
+    "law_from_xi0_theory": 0.9785307704356614,
+    "law_from_xi0_simulated": 0.9375451884278849,
+    "law_with_inertance_stated_process": 0.9736763358242404
+   },
+   "below_band": {
+    "measured_f2_extrapolation": {
+     "a_dB_per_Hz2": 1.4136377379669326e-05,
+     "f1_Hz": 100.007,
+     "integral_dB_m": 0.4849116855647465,
+     "fit_rms_dB": 0.029361154834593447
+    },
+    "band_plus_below_share_of_42p9_V_over_A": 1.035189438323611,
+    "band_plus_below_share_of_law_stated_process": 1.035189438323611
+   },
+   "simulation_context": {
+    "band_integral_dB_m": 7.585743935140304,
+    "below_band_integral_dB_m": 0.5769795660899834,
+    "lowest_f_Hz": 10.003,
+    "highest_f_Hz": 6700.802,
+    "to_highest_f_dB_m": 8.162723501230287,
+    "band_share_of_0_to_highest_f": 0.9293153117335138
+   },
+   "sensitivity": {
+    "tl_ceiling": {
+     "pass_A": {
+      "30dB": 7.563463990500036,
+      "40dB": 7.675552264720665,
+      "50dB": 7.691242854238283,
+      "60dB": 7.691242854238283
+     },
+     "pass_B": {
+      "30dB": 7.564222388089354,
+      "40dB": 7.65868601460799,
+      "50dB": 7.65868601460799,
+      "60dB": 7.65868601460799
+     },
+     "check_C": {
+      "30dB": 7.537772940208647,
+      "40dB": 7.642178224524766,
+      "50dB": 7.6736599331233935,
+      "60dB": 7.688488250049724
+     }
+    },
+    "to_6680Hz_all_points_dB_m": 7.6950017012991925,
+    "c0_pm1pct_dB_m": [
+     7.598796742073458,
+     7.752307787367871
+    ]
+   }
+  },
+  "fano": {
+   "device": "fano",
+   "label": "Fano resonator",
+   "process_stated": "adiabatic",
+   "added_volume_m3": 6.467753875577986e-05,
+   "volume_source": "derived: (K0/Keff(0) - 1) S0 L",
+   "duct_area_m2": 0.0007068583470577034,
+   "V_over_A_m": 0.0915,
+   "n_points": {
+    "pass_A": 221,
+    "pass_B": 217,
+    "check_C": 643
+   },
+   "band_Hz": [
+    100,
+    6500
+   ],
+   "tl_ceiling_dB": 40.0,
+   "band_integral_dB_m": {
+    "pass_A": 7.040122899632726,
+    "pass_B": 7.0048353588946215,
+    "check_C": 7.03799046472184
+   },
+   "digitizing_error_dB_m": {
+    "A_minus_B": 0.03528754073810436,
+    "A_minus_C": 0.00213243491088555,
+    "relative_A_minus_B": 0.0050123472617140345
+   },
+   "pointwise_A_minus_B_dB": {
+    "n": 214,
+    "rms": 0.022375564400494295,
+    "max_abs": 0.25025879957230046,
+    "mean": 0.007215951826287482,
+    "rule": "points matched by frequency (within 10 Hz), both TL below 35 dB"
+   },
+   "bounds_dB_m": {
+    "adiabatic_42p9_V_over_A": 3.921977977914458,
+    "isothermal_60p0_V_over_A": 5.490769169080241,
+    "law_with_inertance_adiabatic": 7.843955955828916,
+    "law_with_inertance_isothermal": 9.4127471469947,
+    "law_from_xi0_theory": 7.843955955828917,
+    "law_from_xi0_simulated": 7.522482351081829,
+    "law_with_inertance_stated_process": 7.843955955828916
+   },
+   "share_of_bound": {
+    "adiabatic_42p9_V_over_A": 1.795043964876204,
+    "isothermal_60p0_V_over_A": 1.2821742606258602,
+    "law_with_inertance_adiabatic": 0.897521982438102,
+    "law_with_inertance_isothermal": 0.7479349853650848,
+    "law_from_xi0_theory": 0.8975219824381019,
+    "law_from_xi0_simulated": 0.9358776227132346,
+    "law_with_inertance_stated_process": 0.897521982438102
+   },
+   "below_band": {
+    "measured_f2_extrapolation": {
+     "a_dB_per_Hz2": 2.7709262867994207e-06,
+     "f1_Hz": 100.007,
+     "integral_dB_m": 0.09504942463123474,
+     "fit_rms_dB": 0.021457960990293342
+    },
+    "band_plus_below_share_of_42p9_V_over_A": 1.8192790383943316,
+    "band_plus_below_share_of_law_stated_process": 0.9096395191971658
+   },
+   "simulation_context": {
+    "band_integral_dB_m": 6.840358677331973,
+    "below_band_integral_dB_m": 0.3809999169261815,
+    "lowest_f_Hz": 10.003,
+    "highest_f_Hz": 6700.802,
+    "to_highest_f_dB_m": 7.221358594258154,
+    "band_share_of_0_to_highest_f": 0.9472398563299264
+   },
+   "sensitivity": {
+    "tl_ceiling": {
+     "pass_A": {
+      "30dB": 6.8001455619392495,
+      "40dB": 7.040122899632726,
+      "50dB": 7.126317873807616,
+      "60dB": 7.172537434820778
+     },
+     "pass_B": {
+      "30dB": 6.800160177351198,
+      "40dB": 7.0048353588946215,
+      "50dB": 7.0048353588946215,
+      "60dB": 7.0048353588946215
+     },
+     "check_C": {
+      "30dB": 6.796886493580807,
+      "40dB": 7.03799046472184,
+      "50dB": 7.1187232944979595,
+      "60dB": 7.173902346341338
+     }
+    },
+    "to_6680Hz_all_points_dB_m": 7.046263148893495,
+    "c0_pm1pct_dB_m": [
+     6.969721670636399,
+     7.110524128629053
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+# E7 Table 3: average weighted SPL differences Dp,w of sealed doors and doors with slits.
+apt,n_doors,Dpw_sealed_dB,Dpw_with_slit_dB,w_min_mm,w_max_mm
+D,6,32.5,21.5,8.1,11.4
+H1,2,32.4,23,7.4,11.9
+H2,5,32.4,28.8,1.4,2.8
+S,11,30.7,24,4.2,13.6
+P,6,32.7,24.3,5.7,11.5

@@ -1,0 +1,61 @@
+# Ringger and Hartmann 1989: straight and bent slits in a door test rig. Values were extracted by script.
+id: RH1989
+source:
+  citation: "Ringger M., Hartmann P., Evaluation of an acoustical method for detecting air leaks, Air Infiltration Review 11(1), 6-9 (December 1989)"
+  archive: AIVC open archive (scanned print, 4 pages)
+  pdf_sha256: b085dc43b8875822d68fba857f2d71fbbf3bdb3746deb530accd4ab13c28fd23
+quantity: >-
+  Ts = Ds - D0 in dB, third-octave bands 200 Hz to 10 kHz. Ds = sound pressure level 0.5 cm from the
+  slit exit minus the mean level in the sender room; D0 = the same at the reference beam. Ts is a
+  near-field level difference, not a transmission loss. The authors state that D0 is raised at high
+  frequency by the sound of the slit itself, which lowers Ts at the top of the range.
+setup:
+  beams: wooden beams 100 mm thick (Fig. 1)
+  slit_widths_mm: [0.5, 1.0, 1.5, 2.0]
+  noise: pink noise in the sender room
+figures:
+  fig3:
+    pdf_page: 7
+    file: RH1989_fig3.csv
+    geometry: "straight slit between two beams, depth 100 mm; flat exit; microphone 5 mm from the exit"
+    y_axis_dB: [-10, 30]
+  fig4:
+    pdf_page: 8
+    file: RH1989_fig4.csv
+    geometry: >-
+      slit with a rectangular bend: the 100 mm slit between two beams ends on a third beam that is
+      centred under the joint (sketch of Fig. 4). The gap between the upper beams and the third beam
+      forms two horizontal legs of about 50 mm (read from the sketch, about 0.54 beam widths), each
+      ending at a side face of the third beam. The microphone is at one of these exits. The paper
+      gives no dimension of the bend; the leg length is a reading of the sketch.
+    y_axis_dB: [-10, 40]
+    y_axis_note: "the top label is not legible in the scan; 6 gridlines at 10 dB steps and the bottom label -10 give [-10, 40]"
+series:
+  upper: "upper envelope of the four curves; it follows curve 4 (w = 2.0 mm) where the curves are apart"
+  lower: "lower envelope; curve 1 (w = 0.5 mm)"
+text_of_the_paper: >-
+  Fig. 3: "a peak in the sound transmission is observed at approximately 1250-1600 Hz, resp. a dip at
+  2500 Hz". Fig. 4: "The peak and dip occur at higher frequencies than with the simple slit and are
+  less pronounced." Table (energetic sum of bands, pink noise): simple slit 11.3 dB, slit with
+  rectangular bend 19.2 dB.
+method:
+  pass_A: "raster at 400 dpi; gridlines found in the raster and traced for scan skew; a dark run on a gridline is kept only if it is thicker than the line; blobs under 25 px removed; envelope at the band-centre column (at an octave gridline: linear extrapolation from both sides)"
+  pass_B: "the same procedure on an independent raster at 600 dpi"
+  flags: "label_zone: curve labels and leader lines overlap the curves; *_pass_mismatch: |A - B| > 1 dB. Flagged points are not used in comparisons."
+digitizing:
+  fig3:
+    n_bands: 18
+    n_unflagged_bands: 15
+    max_abs_A_minus_B_dB: 0.250
+    rms_A_minus_B_dB: 0.074
+    x_fit_residual_octaves_max: [0.0240, 0.0191]
+    y_fit_residual_dB_max: [0.038, 0.028]
+  fig4:
+    n_bands: 18
+    n_unflagged_bands: 14
+    max_abs_A_minus_B_dB: 0.660
+    rms_A_minus_B_dB: 0.203
+    x_fit_residual_octaves_max: [0.0344, 0.0326]
+    y_fit_residual_dB_max: [0.121, 0.054]
+digitized_on: 2026-11-30
+digitized_by: "automated script, two passes at two raster resolutions"

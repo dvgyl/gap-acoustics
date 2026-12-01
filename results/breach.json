@@ -1,0 +1,8670 @@
+{
+ "study": "breach",
+ "created_utc": "2026-11-30T21:42:39+00:00",
+ "code_version": {
+  "gap_acoustics": "0.1.0",
+  "source_sha256": "b80b6fe87f8696a5986d3b2f59c13bc9b0ac3b507e76813cd19397d5ac686401",
+  "python": "3.14.6",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "air": {
+  "T_celsius": 20.0,
+  "p_atm": 101325.0,
+  "c0": 343.23197767690584,
+  "rho0": 1.2041183163746156,
+  "mu": 1.8134058821488238e-05,
+  "nu": 1.5060030708682049e-05,
+  "Pr": 0.707,
+  "gamma": 1.4,
+  "thermal": true
+ },
+ "inputs": {
+  "depth_m": 0.04,
+  "area_m2": 1.8900000000000001,
+  "gap_length_m": 6.0,
+  "delta_R_dB": 1.0,
+  "leaf_R_flat_dB": [
+   20.0,
+   30.0,
+   40.0,
+   50.0
+  ],
+  "bands_hz": [
+   100.0,
+   125.0,
+   160.0,
+   200.0,
+   250.0,
+   315.0,
+   400.0,
+   500.0,
+   630.0,
+   800.0,
+   1000.0,
+   1250.0,
+   1600.0,
+   2000.0,
+   2500.0,
+   3150.0,
+   4000.0,
+   5000.0,
+   6300.0,
+   8000.0,
+   10000.0
+  ],
+  "points_per_band": 25,
+  "search_range_m": {
+   "lossless": [
+    3e-08,
+    0.02
+   ],
+   "real_air": [
+    1e-06,
+    0.02
+   ]
+  },
+  "mount": "mid",
+  "level": "tl",
+  "max_angle_deg": 90.0,
+  "ranges": {
+   "below": "X_1 <= 0.333 over the whole band; in real air also w >= 10 delta_v",
+   "resonant_lossless": "no loss; X_1 >= 1.1 over the whole band; no mode with 1.1 > X_n >= 1 in the band",
+   "resonant_thin": "real air; the same onset rule; 3 w_att <= w <= w_c,n / 3 for every mode that counts (row A2)"
+  },
+  "much": 3.0,
+  "leaf_class_meaning": "breach: a leaf with this R in every band (as in the table of claim C5); F6: a mass-law leaf with this R_w"
+ },
+ "data": {
+  "breach": [
+   {
+    "band_hz": 100.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0008594417550556271,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00021894649256850348,
+    "X1_band": [
+     0.023190533838841256,
+     0.02884878035193405
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0008564443315838433,
+      "in_range": true,
+      "error": -0.003487640033954187
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0017571489415798204,
+    "width_over_delta_v": 3.92535064148939
+   },
+   {
+    "band_hz": 100.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0002533586906896976,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00021894649256850348,
+    "X1_band": [
+     0.02165618412090726,
+     0.026990364002344162
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002532108753027461,
+      "in_range": true,
+      "error": -0.000583423392934046
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0005179978195923662,
+    "width_over_delta_v": 1.157171725920329
+   },
+   {
+    "band_hz": 100.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 7.817807253629492e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00021894649256850348,
+    "X1_band": [
+     0.021142450395072208,
+     0.026365584382888874
+    ],
+    "laws": {
+     "below": {
+      "width_m": 7.819655187700997e-05,
+      "in_range": true,
+      "error": 0.0002363749848972585
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.00015983691344273793,
+    "width_over_delta_v": 0.3570647404266352
+   },
+   {
+    "band_hz": 100.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 2.450973046120817e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00021894649256850348,
+    "X1_band": [
+     0.020964192363004924,
+     0.026148143297163716
+    ],
+    "laws": {
+     "below": {
+      "width_m": 2.4521600165624444e-05,
+      "in_range": true,
+      "error": 0.0004842853916757761
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 5.011072208788728e-05,
+    "width_over_delta_v": 0.11194392827982674
+   },
+   {
+    "band_hz": 100.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0010442818889122706,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00021894649256850348,
+    "X1_band": [
+     0.027090843317690082,
+     0.03331997800450466
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0008564443315838433,
+      "in_range": false,
+      "error": -0.17987246482276908
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.002135058955443007,
+    "width_over_delta_v": 4.769575783843799
+   },
+   {
+    "band_hz": 100.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0004590068889524926,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00021894649256850348,
+    "X1_band": [
+     0.031234443542961093,
+     0.03709244432710739
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002532108753027461,
+      "in_range": false,
+      "error": -0.4483505990931793
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0009384504119752888,
+    "width_over_delta_v": 2.0964340810752176
+   },
+   {
+    "band_hz": 100.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.00028698422582897976,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00021894649256850348,
+    "X1_band": [
+     0.040851105604466184,
+     0.04700858318459961
+    ],
+    "laws": {
+     "below": {
+      "width_m": 7.819655187700997e-05,
+      "in_range": false,
+      "error": -0.7275231708253922
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0005867460193772607,
+    "width_over_delta_v": 1.3107505055792972
+   },
+   {
+    "band_hz": 100.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00019228135079253408,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00021894649256850348,
+    "X1_band": [
+     0.05613462104397698,
+     0.06355602881628623
+    ],
+    "laws": {
+     "below": {
+      "width_m": 2.4521600165624444e-05,
+      "in_range": false,
+      "error": -0.8724702106337784
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0003931237574194555,
+    "width_over_delta_v": 0.878211605661477
+   },
+   {
+    "band_hz": 125.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0009721170467060694,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00019583169632733053,
+    "X1_band": [
+     0.0294346422083011,
+     0.036604207506863114
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.000968647870059236,
+      "in_range": true,
+      "error": -0.0035686820415179454
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0025021346923996724,
+    "width_over_delta_v": 4.964043435957305
+   },
+   {
+    "band_hz": 125.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0002850524026402619,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00019583169632733053,
+    "X1_band": [
+     0.02734599133353113,
+     0.03407807374230628
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002849543249796876,
+      "in_range": true,
+      "error": -0.00034406887879512293
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0007336971491394239,
+    "width_over_delta_v": 1.4555989044990956
+   },
+   {
+    "band_hz": 125.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 8.778581722645232e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00019583169632733053,
+    "X1_band": [
+     0.026646364073308195,
+     0.03322811402116913
+    ],
+    "laws": {
+     "below": {
+      "width_m": 8.783450882420049e-05,
+      "in_range": true,
+      "error": 0.0005546636038320507
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.00022595215208624707,
+    "width_over_delta_v": 0.4482717500425431
+   },
+   {
+    "band_hz": 125.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 2.7502030590735367e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00019583169632733053,
+    "X1_band": [
+     0.02640300829960719,
+     0.032931506441318606
+    ],
+    "laws": {
+     "below": {
+      "width_m": 2.7524702790005993e-05,
+      "in_range": true,
+      "error": 0.000824382737697249
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 7.07875508259888e-05,
+    "width_over_delta_v": 0.14043707482759085
+   },
+   {
+    "band_hz": 125.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0011456110300983075,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00019583169632733053,
+    "X1_band": [
+     0.03364566248479608,
+     0.04141762393301066
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.000968647870059236,
+      "in_range": false,
+      "error": -0.15447054487934342
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.002948691324894965,
+    "width_over_delta_v": 5.849977565344842
+   },
+   {
+    "band_hz": 125.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0004599854344304706,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00019583169632733053,
+    "X1_band": [
+     0.03733833411761448,
+     0.0447012259727854
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002849543249796876,
+      "in_range": false,
+      "error": -0.380514460566555
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.001183957752193411,
+    "width_over_delta_v": 2.348881427558131
+   },
+   {
+    "band_hz": 125.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.0002782070694538861,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00019583169632733053,
+    "X1_band": [
+     0.04827568312977217,
+     0.055830250375371704
+    ],
+    "laws": {
+     "below": {
+      "width_m": 8.783450882420049e-05,
+      "in_range": false,
+      "error": -0.6842836920117898
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0007160779275603947,
+    "width_over_delta_v": 1.4206437194358263
+   },
+   {
+    "band_hz": 125.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00018529289685449382,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00019583169632733053,
+    "X1_band": [
+     0.06589660803769468,
+     0.07478848699542064
+    ],
+    "laws": {
+     "below": {
+      "width_m": 2.7524702790005993e-05,
+      "in_range": false,
+      "error": -0.8514530062551696
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.00047692588772702205,
+    "width_over_delta_v": 0.9461844039014949
+   },
+   {
+    "band_hz": 160.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0010997244710785287,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00017309240055540017,
+    "X1_band": [
+     0.037373875057853695,
+     0.04645993344929552
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.001095960511067052,
+      "in_range": true,
+      "error": -0.0034226391341326545
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.003563493859270516,
+    "width_over_delta_v": 6.353395455547741
+   },
+   {
+    "band_hz": 160.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.00032069834581843244,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00017309240055540017,
+    "X1_band": [
+     0.03453679099263873,
+     0.043034075184039504
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0003207348203952632,
+      "in_range": true,
+      "error": 0.00011373484555310398
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.001039175371701437,
+    "width_over_delta_v": 1.8527580921485305
+   },
+   {
+    "band_hz": 160.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 9.856110404683374e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00017309240055540017,
+    "X1_band": [
+     0.03358559562082095,
+     0.041879812404233815
+    ],
+    "laws": {
+     "below": {
+      "width_m": 9.86679032367532e-05,
+      "in_range": true,
+      "error": 0.0010835835388847137
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0003193726231165538,
+    "width_over_delta_v": 0.5694132366908168
+   },
+   {
+    "band_hz": 160.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 3.0854215729112416e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00017309240055540017,
+    "X1_band": [
+     0.03325382872028491,
+     0.041475799321569536
+    ],
+    "laws": {
+     "below": {
+      "width_m": 3.089653138182671e-05,
+      "in_range": true,
+      "error": 0.001371470695797461
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 9.99785047753554e-05,
+    "width_over_delta_v": 0.1782528616514113
+   },
+   {
+    "band_hz": 160.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0012595799746614557,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00017309240055540017,
+    "X1_band": [
+     0.041860469751485836,
+     0.0515413367760292
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.001095960511067052,
+      "in_range": false,
+      "error": -0.12990001975728516
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.00408148188297039,
+    "width_over_delta_v": 7.276922445005395
+   },
+   {
+    "band_hz": 160.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0004683377318437624,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00017309240055540017,
+    "X1_band": [
+     0.044829086670668185,
+     0.054115571223390814
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0003207348203952632,
+      "in_range": false,
+      "error": -0.3151633990014273
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0015175788803291578,
+    "width_over_delta_v": 2.7057093803136993
+   },
+   {
+    "band_hz": 160.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.00027041624868992596,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00017309240055540017,
+    "X1_band": [
+     0.05717150148336201,
+     0.0664932565324592
+    ],
+    "laws": {
+     "below": {
+      "width_m": 9.86679032367532e-05,
+      "in_range": false,
+      "error": -0.6351258339143251
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0008762437019415109,
+    "width_over_delta_v": 1.562265286183816
+   },
+   {
+    "band_hz": 160.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.0001786364237100902,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00017309240055540017,
+    "X1_band": [
+     0.07746085546583018,
+     0.08815912065499595
+    ],
+    "laws": {
+     "below": {
+      "width_m": 3.089653138182671e-05,
+      "in_range": false,
+      "error": -0.8270423761283487
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0005788448067438671,
+    "width_over_delta_v": 1.0320292695514128
+   },
+   {
+    "band_hz": 200.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.001243992124356333,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00015481854961219886,
+    "X1_band": [
+     0.047469413850950895,
+     0.05898524987887234
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0012404242497073004,
+      "in_range": true,
+      "error": -0.0028680845956952083
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.005074692793679428,
+    "width_over_delta_v": 8.035161984609582
+   },
+   {
+    "band_hz": 200.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0003607362655733298,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00015481854961219886,
+    "X1_band": [
+     0.0436257964997513,
+     0.05435218209617225
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0003610724507152332,
+      "in_range": true,
+      "error": 0.0009319416260216151
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0014715734058774756,
+    "width_over_delta_v": 2.330058423082564
+   },
+   {
+    "band_hz": 200.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.000110630301821687,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00015481854961219886,
+    "X1_band": [
+     0.042335094580961505,
+     0.052787883605061425
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00011084617662898973,
+      "in_range": true,
+      "error": 0.0019513171685157094
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0004513009241980392,
+    "width_over_delta_v": 0.7145804046014002
+   },
+   {
+    "band_hz": 200.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 3.4604708099282534e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00015481854961219886,
+    "X1_band": [
+     0.04188351687880224,
+     0.052238485162926326
+    ],
+    "laws": {
+     "below": {
+      "width_m": 3.468252550549533e-05,
+      "in_range": true,
+      "error": 0.002248751990322706
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.00014116509210994606,
+    "width_over_delta_v": 0.22351784192503424
+   },
+   {
+    "band_hz": 200.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0013889788219551898,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00015481854961219886,
+    "X1_band": [
+     0.052154825023585406,
+     0.06426492961304571
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0012404242497073004,
+      "in_range": false,
+      "error": -0.10695236665939745
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.00566614585441725,
+    "width_over_delta_v": 8.971656338561552
+   },
+   {
+    "band_hz": 200.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.00048657583760468965,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00015481854961219886,
+    "X1_band": [
+     0.054150539159546915,
+     0.0659006686519625
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0003610724507152332,
+      "in_range": false,
+      "error": -0.25793181080935546
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0019849184318177873,
+    "width_over_delta_v": 3.142878155256598
+   },
+   {
+    "band_hz": 200.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.00026380881332726093,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00015481854961219886,
+    "X1_band": [
+     0.06786517216035606,
+     0.07943154227613261
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00011084617662898973,
+      "in_range": false,
+      "error": -0.5798238306334274
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0010761713500346062,
+    "width_over_delta_v": 1.703987112578364
+   },
+   {
+    "band_hz": 200.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00017231694150754456,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00015481854961219886,
+    "X1_band": [
+     0.09119412667861004,
+     0.10412511923028957
+    ],
+    "laws": {
+     "below": {
+      "width_m": 3.468252550549533e-05,
+      "in_range": false,
+      "error": -0.7987282898473634
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0007029429882843328,
+    "width_over_delta_v": 1.1130251635813473
+   },
+   {
+    "band_hz": 250.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.001406584256568652,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00013847392044432014,
+    "X1_band": [
+     0.06030541559039177,
+     0.07490040615995648
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0014043293612959016,
+      "in_range": true,
+      "error": -0.0016031000362901615
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.007223669667812051,
+    "width_over_delta_v": 10.157755713533325
+   },
+   {
+    "band_hz": 250.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.00040560435460758104,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00013847392044432014,
+    "X1_band": [
+     0.05511510629953918,
+     0.0686563684821506
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00040655378285339716,
+      "in_range": true,
+      "error": 0.0023407742915746432
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.00208302621035931,
+    "width_over_delta_v": 2.92910284699185
+   },
+   {
+    "band_hz": 250.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.00012412006163919963,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00013847392044432014,
+    "X1_band": [
+     0.053367795077439106,
+     0.06654155480166976
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0001245375474545005,
+      "in_range": true,
+      "error": 0.003363564356859916
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0006374323615830173,
+    "width_over_delta_v": 0.8963425115786178
+   },
+   {
+    "band_hz": 250.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 3.8792035715903864e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00013847392044432014,
+    "X1_band": [
+     0.052754294917621285,
+     0.06579591394382703
+    ],
+    "laws": {
+     "below": {
+      "width_m": 3.893374743854659e-05,
+      "in_range": true,
+      "error": 0.003653113842247535
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.00019922080774403974,
+    "width_over_delta_v": 0.28013965078357117
+   },
+   {
+    "band_hz": 250.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0015372465406812543,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00013847392044432014,
+    "X1_band": [
+     0.06514523016353818,
+     0.0803454560552681
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0014043293612959016,
+      "in_range": true,
+      "error": -0.08646445177651751
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.007894700339500205,
+    "width_over_delta_v": 11.101343384723302
+   },
+   {
+    "band_hz": 250.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0005165396470269886,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00013847392044432014,
+    "X1_band": [
+     0.06596801263218997,
+     0.08084435699020576
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00040655378285339716,
+      "in_range": false,
+      "error": -0.21292821336489742
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.002652746725285905,
+    "width_over_delta_v": 3.7302305399426263
+   },
+   {
+    "band_hz": 250.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.0002586703584252009,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00013847392044432014,
+    "X1_band": [
+     0.08076727689893502,
+     0.09519200859732661
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0001245375474545005,
+      "in_range": false,
+      "error": -0.5185472807449149
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0013284303541662708,
+    "width_over_delta_v": 1.8680077634489398
+   },
+   {
+    "band_hz": 250.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00016634262961140589,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00013847392044432014,
+    "X1_band": [
+     0.10754948878367895,
+     0.1232576088691649
+    ],
+    "laws": {
+     "below": {
+      "width_m": 3.893374743854659e-05,
+      "in_range": false,
+      "error": -0.7659424554637619
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0008542710487314202,
+    "width_over_delta_v": 1.2012560132454086
+   },
+   {
+    "band_hz": 315.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0015888409760853955,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00012336237316810415,
+    "X1_band": [
+     0.07661863665738564,
+     0.0951126845243574
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.001590227821496352,
+      "in_range": true,
+      "error": 0.000872866090332991
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.010272415024422367,
+    "width_over_delta_v": 12.879461826827086
+   },
+   {
+    "band_hz": 315.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0004556913360204995,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00012336237316810415,
+    "X1_band": [
+     0.06963875796139864,
+     0.08673426715886413
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0004578395932310141,
+      "in_range": true,
+      "error": 0.0047142814460223725
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0029462045586017716,
+    "width_over_delta_v": 3.6939248517822802
+   },
+   {
+    "band_hz": 315.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.00013914497278338104,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00012336237316810415,
+    "X1_band": [
+     0.06728006483106547,
+     0.08388374632680347
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00013993134017884602,
+      "in_range": true,
+      "error": 0.005651425126865339
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0008996211266620941,
+    "width_over_delta_v": 1.1279369001256985
+   },
+   {
+    "band_hz": 315.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 4.345120595124368e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00012336237316810415,
+    "X1_band": [
+     0.06644848921030584,
+     0.08287416620684783
+    ],
+    "laws": {
+     "below": {
+      "width_m": 4.370757862410355e-05,
+      "in_range": true,
+      "error": 0.005900242979390402
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0002809273096307885,
+    "width_over_delta_v": 0.352224141246321
+   },
+   {
+    "band_hz": 315.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0017059226767644944,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00012336237316810415,
+    "X1_band": [
+     0.08159229437897758,
+     0.10070172510590308
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.001590227821496352,
+      "in_range": true,
+      "error": -0.06781951892894289
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.011029389346738848,
+    "width_over_delta_v": 13.828549443028773
+   },
+   {
+    "band_hz": 315.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0005574615742465137,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00012336237316810415,
+    "X1_band": [
+     0.08111703693470508,
+     0.09984298368751117
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0004578395932310141,
+      "in_range": false,
+      "error": -0.17870645371414606
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0036041848976837137,
+    "width_over_delta_v": 4.518894699657478
+   },
+   {
+    "band_hz": 315.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.0002554126554846294,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00012336237316810415,
+    "X1_band": [
+     0.09640055366657323,
+     0.11446836144581622
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00013993134017884602,
+      "in_range": false,
+      "error": -0.45213623062907704
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.001651332536810723,
+    "width_over_delta_v": 2.0704259242531124
+   },
+   {
+    "band_hz": 315.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.0001607243477792319,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00012336237316810415,
+    "X1_band": [
+     0.1270911718132326,
+     0.14627507430834083
+    ],
+    "laws": {
+     "below": {
+      "width_m": 4.370757862410355e-05,
+      "in_range": false,
+      "error": -0.7280587588127002
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0010391393662225953,
+    "width_over_delta_v": 1.3028636175814736
+   },
+   {
+    "band_hz": 400.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0017912853466505946,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00010947324628425174,
+    "X1_band": [
+     0.09733203178318317,
+     0.12075728029477423
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0018009389162415386,
+      "in_range": true,
+      "error": 0.0053891858206702725
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.014579979014616632,
+    "width_over_delta_v": 16.36276814153706
+   },
+   {
+    "band_hz": 400.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0005112443675146205,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00010947324628425174,
+    "X1_band": [
+     0.0879960132773063,
+     0.10957837974656603
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00051567310963627,
+      "in_range": true,
+      "error": 0.008662671714467107
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.004161219854581925,
+    "width_over_delta_v": 4.6700393462997685
+   },
+   {
+    "band_hz": 400.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.00015578391159244484,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00010947324628425174,
+    "X1_band": [
+     0.08482354274183719,
+     0.10575069098511498
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00015724058058312813,
+      "in_range": true,
+      "error": 0.009350573982852328
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.001267986792880174,
+    "width_over_delta_v": 1.4230318080450959
+   },
+   {
+    "band_hz": 400.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 4.8606785066071086e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00010947324628425174,
+    "X1_band": [
+     0.08369962521645075,
+     0.10438781091008299
+    ],
+    "laws": {
+     "below": {
+      "width_m": 4.90685011896395e-05,
+      "in_range": true,
+      "error": 0.009499005600572152
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0003956298238895451,
+    "width_over_delta_v": 0.44400606281338906
+   },
+   {
+    "band_hz": 400.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0018954515415891618,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00010947324628425174,
+    "X1_band": [
+     0.10242438125511723,
+     0.12647314533961557
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0018009389162415386,
+      "in_range": true,
+      "error": -0.04986285498408627
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.015427828822061642,
+    "width_over_delta_v": 17.314290074741592
+   },
+   {
+    "band_hz": 400.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0006058506117007519,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00010947324628425174,
+    "X1_band": [
+     0.1003750177676661,
+     0.1237307661094754
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00051567310963627,
+      "in_range": false,
+      "error": -0.1488444516237004
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.004931257446562823,
+    "width_over_delta_v": 5.534234456952488
+   },
+   {
+    "band_hz": 400.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.00025461270553572656,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00010947324628425174,
+    "X1_band": [
+     0.11544528601423781,
+     0.1381554955967252
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00015724058058312813,
+      "in_range": false,
+      "error": -0.3824323092899833
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.002072393385290034,
+    "width_over_delta_v": 2.325798440968986
+   },
+   {
+    "band_hz": 400.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00015547380132056233,
+    "monotonic_leak": true,
+    "delta_v_m": 0.00010947324628425174,
+    "X1_band": [
+     0.15052883526673153,
+     0.17408818087105135
+    ],
+    "laws": {
+     "below": {
+      "width_m": 4.90685011896395e-05,
+      "in_range": false,
+      "error": -0.6843937642685662
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0012654626828802133,
+    "width_over_delta_v": 1.420199058652817
+   },
+   {
+    "band_hz": 500.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0020127243205734775,
+    "monotonic_leak": true,
+    "delta_v_m": 9.791584816366526e-05,
+    "X1_band": [
+     0.12358962664370364,
+     0.1532398295503651
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002039542425558469,
+      "in_range": true,
+      "error": 0.013324281279291306
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.02062416716181853,
+    "width_over_delta_v": 20.55565425128352
+   },
+   {
+    "band_hz": 500.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0005721976688894004,
+    "monotonic_leak": true,
+    "delta_v_m": 9.791584816366526e-05,
+    "X1_band": [
+     0.11119151476537927,
+     0.1384358257608118
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0005808886179505322,
+      "in_range": true,
+      "error": 0.015188718049132133
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.005863247267472499,
+    "width_over_delta_v": 5.843769722884679
+   },
+   {
+    "band_hz": 500.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.00017403606518757395,
+    "monotonic_leak": true,
+    "delta_v_m": 9.791584816366526e-05,
+    "X1_band": [
+     0.1069447177817555,
+     0.13332119596555417
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00017670487751669564,
+      "in_range": true,
+      "error": 0.0153348234243591
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0017833286277332669,
+    "width_over_delta_v": 1.7774044595587282
+   },
+   {
+    "band_hz": 500.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 5.4260065256969525e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 9.791584816366526e-05,
+    "X1_band": [
+     0.10543141432976195,
+     0.1314885029425916
+    ],
+    "laws": {
+     "below": {
+      "width_m": 5.508897424425263e-05,
+      "in_range": true,
+      "error": 0.015276593998873489
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0005559969860910061,
+    "width_over_delta_v": 0.5541499795444188
+   },
+   {
+    "band_hz": 500.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0021045331635755112,
+    "monotonic_leak": true,
+    "delta_v_m": 9.791584816366526e-05,
+    "X1_band": [
+     0.1287915430650735,
+     0.15907184769113916
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002039542425558469,
+      "in_range": true,
+      "error": -0.03088130856851201
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.021564922388777576,
+    "width_over_delta_v": 21.493284315505363
+   },
+   {
+    "band_hz": 500.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0006585715183107473,
+    "monotonic_leak": true,
+    "delta_v_m": 9.791584816366526e-05,
+    "X1_band": [
+     0.12448258316305033,
+     0.15349654666661774
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0005808886179505322,
+      "in_range": false,
+      "error": -0.11795666560174622
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.006748310706447607,
+    "width_over_delta_v": 6.725893005695587
+   },
+   {
+    "band_hz": 500.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.0002570053262885752,
+    "monotonic_leak": true,
+    "delta_v_m": 9.791584816366526e-05,
+    "X1_band": [
+     0.1388220867614868,
+     0.16745033449449448
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00017670487751669564,
+      "in_range": false,
+      "error": -0.3124466326496098
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.002633505620552661,
+    "width_over_delta_v": 2.624757188019182
+   },
+   {
+    "band_hz": 500.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.0001505986493347749,
+    "monotonic_leak": true,
+    "delta_v_m": 9.791584816366526e-05,
+    "X1_band": [
+     0.17876616514325233,
+     0.20786068158882517
+    ],
+    "laws": {
+     "below": {
+      "width_m": 5.508897424425263e-05,
+      "in_range": false,
+      "error": -0.6342000775731262
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0015431679770926186,
+    "width_over_delta_v": 1.5380416159297412
+   },
+   {
+    "band_hz": 630.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0022486664029538563,
+    "monotonic_leak": true,
+    "delta_v_m": 8.723037061043186e-05,
+    "X1_band": [
+     0.15678616540462698,
+     0.19427310351906993
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002309353250682909,
+      "in_range": true,
+      "error": 0.0269879283335821
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.02900795792733504,
+    "width_over_delta_v": 25.778480444572807
+   },
+   {
+    "band_hz": 630.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0006378610105995269,
+    "monotonic_leak": true,
+    "delta_v_m": 8.723037061043186e-05,
+    "X1_band": [
+     0.14048210703928804,
+     0.17486648132132707
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0006544201927105445,
+      "in_range": true,
+      "error": 0.025960486431759966
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.008228452799691772,
+    "width_over_delta_v": 7.312373043193803
+   },
+   {
+    "band_hz": 630.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.00019374072827607605,
+    "monotonic_leak": true,
+    "delta_v_m": 8.723037061043186e-05,
+    "X1_band": [
+     0.13483360695863983,
+     0.16807726690654878
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00019859360853112645,
+      "in_range": true,
+      "error": 0.02504832256093903
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0024992692945744114,
+    "width_over_delta_v": 2.2210237893097595
+   },
+   {
+    "band_hz": 630.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 6.036568495196675e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 8.723037061043186e-05,
+    "X1_band": [
+     0.1328064510454742,
+     0.16562569577563915
+    ],
+    "laws": {
+     "below": {
+      "width_m": 6.185041549482885e-05,
+      "in_range": true,
+      "error": 0.024595605003794985
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0007787216667804443,
+    "width_over_delta_v": 0.6920260057309401
+   },
+   {
+    "band_hz": 630.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.002328475082302386,
+    "monotonic_leak": true,
+    "delta_v_m": 8.723037061043186e-05,
+    "X1_band": [
+     0.16209669284656994,
+     0.20021899226403134
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002309353250682909,
+      "in_range": true,
+      "error": -0.008212169314077089
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.03003749561675718,
+    "width_over_delta_v": 26.693398939014987
+   },
+   {
+    "band_hz": 630.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0007146948853621694,
+    "monotonic_leak": true,
+    "delta_v_m": 8.723037061043186e-05,
+    "X1_band": [
+     0.15452224850064314,
+     0.19066241067145834
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0006544201927105445,
+      "in_range": false,
+      "error": -0.08433625857148941
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.009219615296530393,
+    "width_over_delta_v": 8.193188683720887
+   },
+   {
+    "band_hz": 630.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.0002632781298499083,
+    "monotonic_leak": true,
+    "delta_v_m": 8.723037061043186e-05,
+    "X1_band": [
+     0.16784664649739103,
+     0.20402583101144053
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00019859360853112645,
+      "in_range": false,
+      "error": -0.24568892735472458
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0033963067637962615,
+    "width_over_delta_v": 3.018193411394528
+   },
+   {
+    "band_hz": 630.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00014609084213704137,
+    "monotonic_leak": true,
+    "delta_v_m": 8.723037061043186e-05,
+    "X1_band": [
+     0.21297218400584367,
+     0.24909404147192246
+    ],
+    "laws": {
+     "below": {
+      "width_m": 6.185041549482885e-05,
+      "in_range": false,
+      "error": -0.5766304404159044
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0018845823447681948,
+    "width_over_delta_v": 1.674770393782672
+   },
+   {
+    "band_hz": 800.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0024886573908913454,
+    "monotonic_leak": true,
+    "delta_v_m": 7.740927480609943e-05,
+    "X1_band": [
+     0.1985784251676713,
+     0.24589305438503628
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002613869676829475,
+      "in_range": true,
+      "error": 0.050313187502793566
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.04041636377294648,
+    "width_over_delta_v": 32.14934382378755
+   },
+   {
+    "band_hz": 800.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0007063657560422524,
+    "monotonic_leak": true,
+    "delta_v_m": 7.740927480609943e-05,
+    "X1_band": [
+     0.17742808905105137,
+     0.22080702020075027
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0007373101789065825,
+      "in_range": true,
+      "error": 0.04380793179685094
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.011471541023463636,
+    "width_over_delta_v": 9.125079104688817
+   },
+   {
+    "band_hz": 800.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.0002144332116582742,
+    "monotonic_leak": true,
+    "delta_v_m": 7.740927480609943e-05,
+    "X1_band": [
+     0.16998252793539279,
+     0.21187741140735736
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002232094218035976,
+      "in_range": true,
+      "error": 0.04092747610062086
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0034824442766217727,
+    "width_over_delta_v": 2.7701229884326217
+   },
+   {
+    "band_hz": 800.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 6.678956340040455e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 7.740927480609943e-05,
+    "X1_band": [
+     0.1672866470909487,
+     0.2086220189783645
+    ],
+    "laws": {
+     "below": {
+      "width_m": 6.944429950923688e-05,
+      "in_range": true,
+      "error": 0.03974776856852835
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0010846777465258889,
+    "width_over_delta_v": 0.8628108655933552
+   },
+   {
+    "band_hz": 800.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0025565337054317813,
+    "monotonic_leak": true,
+    "delta_v_m": 7.740927480609943e-05,
+    "X1_band": [
+     0.20400854764172704,
+     0.25196331658446175
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002613869676829475,
+      "in_range": true,
+      "error": 0.02242723077574671
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.04151869060591028,
+    "width_over_delta_v": 33.02619371949394
+   },
+   {
+    "band_hz": 800.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.000773172828001105,
+    "monotonic_leak": true,
+    "delta_v_m": 7.740927480609943e-05,
+    "X1_band": [
+     0.19212300754163922,
+     0.2372954516015128
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0007373101789065825,
+      "in_range": false,
+      "error": -0.046383742154052054
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.012556503112973,
+    "width_over_delta_v": 9.988116151944407
+   },
+   {
+    "band_hz": 800.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.00027341377464370765,
+    "monotonic_leak": true,
+    "delta_v_m": 7.740927480609943e-05,
+    "X1_band": [
+     0.20443307378871253,
+     0.2501934089658289
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002232094218035976,
+      "in_range": false,
+      "error": -0.18362042258307065
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.004440302074917857,
+    "width_over_delta_v": 3.5320544641268765
+   },
+   {
+    "band_hz": 800.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00014190041185386696,
+    "monotonic_leak": true,
+    "delta_v_m": 7.740927480609943e-05,
+    "X1_band": [
+     0.2546901075560593,
+     0.29974966545134996
+    ],
+    "laws": {
+     "below": {
+      "width_m": 6.944429950923688e-05,
+      "in_range": false,
+      "error": -0.5106124175259437
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.002304495060673142,
+    "width_over_delta_v": 1.8331189926440956
+   },
+   {
+    "band_hz": 1000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0027120786764067797,
+    "monotonic_leak": true,
+    "delta_v_m": 6.923696022216007e-05,
+    "X1_band": [
+     0.2508550483017326,
+     0.3104286805461747
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002956685833296413,
+      "in_range": true,
+      "error": 0.09019176287824804
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.05544908829128188,
+    "width_over_delta_v": 39.17096688971548
+   },
+   {
+    "band_hz": 1000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0007737058428311169,
+    "monotonic_leak": true,
+    "delta_v_m": 6.923696022216007e-05,
+    "X1_band": [
+     0.2239423535954271,
+     0.27863342607821756
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0008307168757348345,
+      "in_range": true,
+      "error": 0.0736856693431509
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.01581859846612672,
+    "width_over_delta_v": 11.174751756121777
+   },
+   {
+    "band_hz": 1000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.0002350898738676149,
+    "monotonic_leak": true,
+    "delta_v_m": 6.923696022216007e-05,
+    "X1_band": [
+     0.21425476028165658,
+     0.26704255622456335
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002508920586170136,
+      "in_range": true,
+      "error": 0.0672176325140117
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.004806467926565611,
+    "width_over_delta_v": 3.39543898393696
+   },
+   {
+    "band_hz": 1000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 7.323404471043209e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 6.923696022216007e-05,
+    "X1_band": [
+     0.2107073999619418,
+     0.2627658679662393
+    ],
+    "laws": {
+     "below": {
+      "width_m": 7.7973384647801e-05,
+      "in_range": true,
+      "error": 0.06471498271204723
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0014972873192810605,
+    "width_over_delta_v": 1.057730502255538
+   },
+   {
+    "band_hz": 1000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0027677040129784024,
+    "monotonic_leak": true,
+    "delta_v_m": 6.923696022216007e-05,
+    "X1_band": [
+     0.25643606018144244,
+     0.31665610240344333
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002956685833296413,
+      "in_range": true,
+      "error": 0.06828108043050518
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.056586361418947434,
+    "width_over_delta_v": 39.97437212866788
+   },
+   {
+    "band_hz": 1000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0008300366115726024,
+    "monotonic_leak": true,
+    "delta_v_m": 6.923696022216007e-05,
+    "X1_band": [
+     0.23934394946060117,
+     0.2958918360724929
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0008307168757348345,
+      "in_range": true,
+      "error": 0.0008195592251567518
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.01697029432090948,
+    "width_over_delta_v": 11.988345659735359
+   },
+   {
+    "band_hz": 1000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.0002856654244466064,
+    "monotonic_leak": true,
+    "delta_v_m": 6.923696022216007e-05,
+    "X1_band": [
+     0.2510888877543432,
+     0.3087805323603634
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002508920586170136,
+      "in_range": false,
+      "error": -0.12172759758012741
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0058404969884179704,
+    "width_over_delta_v": 4.125909391891182
+   },
+   {
+    "band_hz": 1000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.0001378800876243455,
+    "monotonic_leak": true,
+    "delta_v_m": 6.923696022216007e-05,
+    "X1_band": [
+     0.30601058611228754,
+     0.3624358477202774
+    ],
+    "laws": {
+     "below": {
+      "width_m": 7.7973384647801e-05,
+      "in_range": false,
+      "error": -0.4344840796718986
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0028189909160088495,
+    "width_over_delta_v": 1.9914231818082535
+   },
+   {
+    "band_hz": 1250.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0028822108503449356,
+    "monotonic_leak": true,
+    "delta_v_m": 6.192741984487954e-05,
+    "X1_band": [
+     0.31562945696800754,
+     0.3903879452295201
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.003341357721242971,
+      "in_range": false,
+      "error": 0.1593037063346998
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.07418530293131828,
+    "width_over_delta_v": 46.54175577740061
+   },
+   {
+    "band_hz": 1250.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0008321424620163201,
+    "monotonic_leak": true,
+    "delta_v_m": 6.192741984487954e-05,
+    "X1_band": [
+     0.28232241143011483,
+     0.3512049056655531
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0009359206412817115,
+      "in_range": false,
+      "error": 0.12471203429991062
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.021418537307673277,
+    "width_over_delta_v": 13.437383054238866
+   },
+   {
+    "band_hz": 1250.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.00025368590753496164,
+    "monotonic_leak": true,
+    "delta_v_m": 6.192741984487954e-05,
+    "X1_band": [
+     0.26995988556688627,
+     0.33645102438794433
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002820224882574826,
+      "in_range": false,
+      "error": 0.11169946725801383
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.006529628426607036,
+    "width_over_delta_v": 4.096503748588479
+   },
+   {
+    "band_hz": 1250.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 7.910640701218273e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 6.192741984487954e-05,
+    "X1_band": [
+     0.26536684648494063,
+     0.3309230240469534
+    ],
+    "laws": {
+     "below": {
+      "width_m": 8.755308120604114e-05,
+      "in_range": true,
+      "error": 0.10677610718127517
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.002036121946909126,
+    "width_over_delta_v": 1.2774051819102814
+   },
+   {
+    "band_hz": 1250.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.002924759052084647,
+    "monotonic_leak": true,
+    "delta_v_m": 6.192741984487954e-05,
+    "X1_band": [
+     0.32143102280906016,
+     0.39684798338563965
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.003341357721242971,
+      "in_range": false,
+      "error": 0.14243862887145853
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.07528045224520889,
+    "width_over_delta_v": 47.228821407557476
+   },
+   {
+    "band_hz": 1250.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0008770717824728451,
+    "monotonic_leak": true,
+    "delta_v_m": 6.192741984487954e-05,
+    "X1_band": [
+     0.2986196175500311,
+     0.36944285333675947
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0009359206412817115,
+      "in_range": false,
+      "error": 0.06709696969493884
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.022574974300534744,
+    "width_over_delta_v": 14.162898836570301
+   },
+   {
+    "band_hz": 1250.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.0002960991277940034,
+    "monotonic_leak": true,
+    "delta_v_m": 6.192741984487954e-05,
+    "X1_band": [
+     0.3105728999807406,
+     0.3828658419931791
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002820224882574826,
+      "in_range": false,
+      "error": -0.04754029382455294
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.007621303448520572,
+    "width_over_delta_v": 4.781389706461124
+   },
+   {
+    "band_hz": 1250.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00013368193289999423,
+    "monotonic_leak": true,
+    "delta_v_m": 6.192741984487954e-05,
+    "X1_band": [
+     0.3698551182376171,
+     0.4407085193689121
+    ],
+    "laws": {
+     "below": {
+      "width_m": 8.755308120604114e-05,
+      "in_range": false,
+      "error": -0.34506421842704427
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.00344084288192981,
+    "width_over_delta_v": 2.1586872702730195
+   },
+   {
+    "band_hz": 1600.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0029394863905548995,
+    "monotonic_leak": true,
+    "delta_v_m": 5.473662314212587e-05,
+    "X1_band": [
+     0.3948100398290109,
+     0.4882129465087941
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0037712120658009566,
+      "in_range": false,
+      "error": 0.2829493199623383
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0952496918785365,
+    "width_over_delta_v": 53.70237003701166
+   },
+   {
+    "band_hz": 1600.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0008677231749963234,
+    "monotonic_leak": true,
+    "delta_v_m": 5.473662314212587e-05,
+    "X1_band": [
+     0.3552347268470249,
+     0.44185446422092883
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0010543273411010813,
+      "in_range": false,
+      "error": 0.21505034264591183
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0281172810732636,
+    "width_over_delta_v": 15.852698343177744
+   },
+   {
+    "band_hz": 1600.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.00026645239538908576,
+    "monotonic_leak": true,
+    "delta_v_m": 5.473662314212587e-05,
+    "X1_band": [
+     0.33992585405936077,
+     0.423631157661616
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0003170273290356142,
+      "in_range": false,
+      "error": 0.18980851559873058
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.008633994238808979,
+    "width_over_delta_v": 4.867899773378991
+   },
+   {
+    "band_hz": 1600.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 8.329235133870223e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 5.473662314212587e-05,
+    "X1_band": [
+     0.33412945635984365,
+     0.41666667879359365
+    ],
+    "laws": {
+     "below": {
+      "width_m": 9.831297355562223e-05,
+      "in_range": false,
+      "error": 0.18033615302610118
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.002698964971003843,
+    "width_over_delta_v": 1.521693275130076
+   },
+   {
+    "band_hz": 1600.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0029674217450738113,
+    "monotonic_leak": true,
+    "delta_v_m": 5.473662314212587e-05,
+    "X1_band": [
+     0.4009811580950796,
+     0.4950696963895736
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0037712120658009566,
+      "in_range": false,
+      "error": 0.27087161508521995
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.09615489556275623,
+    "width_over_delta_v": 54.212729516922884
+   },
+   {
+    "band_hz": 1600.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0008995741530720838,
+    "monotonic_leak": true,
+    "delta_v_m": 5.473662314212587e-05,
+    "X1_band": [
+     0.37284799523600876,
+     0.46153896932444993
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0010543273411010813,
+      "in_range": false,
+      "error": 0.1720293846821952
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.029149364724847884,
+    "width_over_delta_v": 16.434593539617943
+   },
+   {
+    "band_hz": 1600.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.0002989553179722303,
+    "monotonic_leak": true,
+    "delta_v_m": 5.473662314212587e-05,
+    "X1_band": [
+     0.38597752762478554,
+     0.47622502470095845
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0003170273290356142,
+      "in_range": false,
+      "error": 0.06045054219461177
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.009687203184134975,
+    "width_over_delta_v": 5.461705542119042
+   },
+   {
+    "band_hz": 1600.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00012862762434456072,
+    "monotonic_leak": true,
+    "delta_v_m": 5.473662314212587e-05,
+    "X1_band": [
+     0.45041528720381524,
+     0.539534675345575
+    ],
+    "laws": {
+     "below": {
+      "width_m": 9.831297355562223e-05,
+      "in_range": false,
+      "error": -0.23567760769438795
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.004167987178050767,
+    "width_over_delta_v": 2.3499371528742987
+   },
+   {
+    "band_hz": 2000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0027975828271225305,
+    "monotonic_leak": true,
+    "delta_v_m": 4.895792408183263e-05,
+    "X1_band": [
+     0.4897916654312027,
+     0.6058460323235438
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00424908912456662,
+      "in_range": false,
+      "error": 0.5188430109635198
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.11412349913280824,
+    "width_over_delta_v": 57.14259498516321
+   },
+   {
+    "band_hz": 2000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0008568812981820469,
+    "monotonic_leak": true,
+    "delta_v_m": 4.895792408183263e-05,
+    "X1_band": [
+     0.445592761493305,
+     0.5542592875631173
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0011874676973100916,
+      "in_range": false,
+      "error": 0.38580186057207033
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.03495528037344337,
+    "width_over_delta_v": 17.502402609019516
+   },
+   {
+    "band_hz": 2000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.0002666955242450996,
+    "monotonic_leak": true,
+    "delta_v_m": 4.895792408183263e-05,
+    "X1_band": [
+     0.42754326035445056,
+     0.5328230824848849
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0003563835033622571,
+      "in_range": false,
+      "error": 0.3362935293759639
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.010879472855934998,
+    "width_over_delta_v": 5.4474434781859005
+   },
+   {
+    "band_hz": 2000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 8.377850070537965e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 4.895792408183263e-05,
+    "X1_band": [
+     0.4205378097632945,
+     0.5244188427564127
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00011039850889106599,
+      "in_range": false,
+      "error": 0.31774271396070697
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.003417627374569098,
+    "width_over_delta_v": 1.711234744458217
+   },
+   {
+    "band_hz": 2000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.002808136110495348,
+    "monotonic_leak": true,
+    "delta_v_m": 4.895792408183263e-05,
+    "X1_band": [
+     0.49666539936876697,
+     0.613468808834487
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00424908912456662,
+      "in_range": false,
+      "error": 0.5131350324101962
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.11455400564513366,
+    "width_over_delta_v": 57.358153213391546
+   },
+   {
+    "band_hz": 2000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0008725402394630108,
+    "monotonic_leak": true,
+    "delta_v_m": 4.895792408183263e-05,
+    "X1_band": [
+     0.4654782750265778,
+     0.5764525434219911
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0011874676973100916,
+      "in_range": false,
+      "error": 0.3609317296826302
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.03559406509658841,
+    "width_over_delta_v": 17.822247487548072
+   },
+   {
+    "band_hz": 2000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.0002860876657128588,
+    "monotonic_leak": true,
+    "delta_v_m": 4.895792408183263e-05,
+    "X1_band": [
+     0.4817887486060339,
+     0.5945948556103424
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0003563835033622571,
+      "in_range": false,
+      "error": 0.24571432492288237
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.011670548286668681,
+    "width_over_delta_v": 5.84354159368903
+   },
+   {
+    "band_hz": 2000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00012184054408247807,
+    "monotonic_leak": true,
+    "delta_v_m": 4.895792408183263e-05,
+    "X1_band": [
+     0.5535342864897879,
+     0.6657029696666855
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00011039850889106599,
+      "in_range": false,
+      "error": -0.09390991543559235
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0049703154781084715,
+    "width_over_delta_v": 2.4886787249970594
+   },
+   {
+    "band_hz": 2500.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.002349733454157129,
+    "monotonic_leak": true,
+    "delta_v_m": 4.3789298513700694e-05,
+    "X1_band": [
+     0.6007246119287193,
+     0.7439285767664592
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.004777015571809639,
+      "in_range": false,
+      "error": 1.0330031746188837
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.1206731712015977,
+    "width_over_delta_v": 53.65999305565377
+   },
+   {
+    "band_hz": 2500.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0007628252085376517,
+    "monotonic_leak": true,
+    "delta_v_m": 4.3789298513700694e-05,
+    "X1_band": [
+     0.5562074276054448,
+     0.6920491485886248
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00133699065940228,
+      "in_range": false,
+      "error": 0.7526828484933172
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.03917573579415994,
+    "width_over_delta_v": 17.42035690064733
+   },
+   {
+    "band_hz": 2500.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.00024307886548061223,
+    "monotonic_leak": true,
+    "delta_v_m": 4.3789298513700694e-05,
+    "X1_band": [
+     0.5367229762327611,
+     0.6689402059994796
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0004006230390872603,
+      "in_range": false,
+      "error": 0.6481195857778663
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.012483585105253612,
+    "width_over_delta_v": 5.551102066742592
+   },
+   {
+    "band_hz": 2500.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 7.705201436240727e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 4.3789298513700694e-05,
+    "X1_band": [
+     0.5289124560581855,
+     0.6595794252870644
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00012397286439056262,
+      "in_range": false,
+      "error": 0.6089503359051371
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.003957091773167972,
+    "width_over_delta_v": 1.7596083284663584
+   },
+   {
+    "band_hz": 2500.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0023368978824661523,
+    "monotonic_leak": true,
+    "delta_v_m": 4.3789298513700694e-05,
+    "X1_band": [
+     0.6091619442754258,
+     0.7532715413383664
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.004777015571809639,
+      "in_range": false,
+      "error": 1.0441695838109988
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.12001398616195191,
+    "width_over_delta_v": 53.366871856487705
+   },
+   {
+    "band_hz": 2500.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0007555112709033226,
+    "monotonic_leak": true,
+    "delta_v_m": 4.3789298513700694e-05,
+    "X1_band": [
+     0.5809179721483679,
+     0.719587921614468
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00133699065940228,
+      "in_range": false,
+      "error": 0.7696501837804683
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.038800120403936114,
+    "width_over_delta_v": 17.253331214404817
+   },
+   {
+    "band_hz": 2500.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.00024518617288529727,
+    "monotonic_leak": true,
+    "delta_v_m": 4.3789298513700694e-05,
+    "X1_band": [
+     0.606090969543286,
+     0.7480229965647632
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0004006230390872603,
+      "in_range": false,
+      "error": 0.6339544533560599
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.012591808217441105,
+    "width_over_delta_v": 5.599225865849027
+   },
+   {
+    "band_hz": 2500.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00011364358807326326,
+    "monotonic_leak": true,
+    "delta_v_m": 4.3789298513700694e-05,
+    "X1_band": [
+     0.6851749957733053,
+     0.8263674783799589
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00012397286439056262,
+      "in_range": false,
+      "error": 0.0908918531386067
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0058362926804597865,
+    "width_over_delta_v": 2.5952365516361655
+   },
+   {
+    "band_hz": 3150.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0014824195425507424,
+    "monotonic_leak": true,
+    "delta_v_m": 3.9010607677485094e-05,
+    "X1_band": [
+     0.7242975165810007,
+     0.8991835884252302
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00535593804791588,
+      "in_range": false,
+      "error": 2.612970481150109
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.09584363073839251,
+    "width_over_delta_v": 38.000421700847234
+   },
+   {
+    "band_hz": 3150.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 0.0005312844736490325,
+    "monotonic_leak": true,
+    "delta_v_m": 3.9010607677485094e-05,
+    "X1_band": [
+     0.6887289685739805,
+     0.8575705232948418
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0015046484282566293,
+      "in_range": false,
+      "error": 1.8320956152213905
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.03434940747060215,
+    "width_over_delta_v": 13.61897456305615
+   },
+   {
+    "band_hz": 3150.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 0.00017676912475069308,
+    "monotonic_leak": true,
+    "delta_v_m": 3.9010607677485094e-05,
+    "X1_band": [
+     0.671559585370771,
+     0.8371804195779746
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00045033788083861714,
+      "in_range": false,
+      "error": 1.5476048573174341
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.011428744854106878,
+    "width_over_delta_v": 4.531309181648946
+   },
+   {
+    "band_hz": 3150.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 5.7002815394353316e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 3.9010607677485094e-05,
+    "X1_band": [
+     0.6643622890243467,
+     0.8285494825777943
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00013921900291807864,
+      "in_range": false,
+      "error": 1.442318014556692
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.0036854322497021103,
+    "width_over_delta_v": 1.4612132132269344
+   },
+   {
+    "band_hz": 3150.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0014257522460477648,
+    "monotonic_leak": true,
+    "delta_v_m": 3.9010607677485094e-05,
+    "X1_band": [
+     0.7377901145108794,
+     0.9140967385797603
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00535593804791588,
+      "in_range": false,
+      "error": 2.7565699529933956
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.09217989096359899,
+    "width_over_delta_v": 36.54780919679534
+   },
+   {
+    "band_hz": 3150.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0004808097887077176,
+    "monotonic_leak": true,
+    "delta_v_m": 3.9010607677485094e-05,
+    "X1_band": [
+     0.7294535336532565,
+     0.9029229148534326
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0015046484282566293,
+      "in_range": false,
+      "error": 2.129404732588128
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.031086041786129268,
+    "width_over_delta_v": 12.325103794402468
+   },
+   {
+    "band_hz": 3150.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.00018059488119314912,
+    "monotonic_leak": true,
+    "delta_v_m": 3.9010607677485094e-05,
+    "X1_band": [
+     0.7726934180026644,
+     0.9525473169347377
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00045033788083861714,
+      "in_range": false,
+      "error": 1.4936359096300937
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.011676093446891118,
+    "width_over_delta_v": 4.6293788265538645
+   },
+   {
+    "band_hz": 3150.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00010746377682937133,
+    "monotonic_leak": true,
+    "delta_v_m": 3.9010607677485094e-05,
+    "X1_band": [
+     0.8458126191633235,
+     1.0237460048924094
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00013921900291807864,
+      "in_range": false,
+      "error": 0.2954970225839686
+     },
+     "resonant_lossless": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     },
+     "resonant_thin": {
+      "width_m": null,
+      "in_range": false,
+      "error": null
+     }
+    },
+    "kw": 0.006947910661286182,
+    "width_over_delta_v": 2.7547321927874986
+   },
+   {
+    "band_hz": 4000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.00015294630616275882,
+    "monotonic_leak": true,
+    "delta_v_m": 3.4618480111080036e-05,
+    "X1_band": [
+     0.8432985316053218,
+     1.0514857018292263
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.006058081047854782,
+      "in_range": false,
+      "error": 38.60920142398231
+     },
+     "resonant_lossless": {
+      "width_m": 0.00018742312259167535,
+      "in_range": false,
+      "error": 0.225417777610319
+     },
+     "resonant_thin": {
+      "width_m": 0.0004939793820327954,
+      "in_range": false,
+      "error": 2.2297568632165854
+     }
+    },
+    "kw": 0.012448904014013159,
+    "width_over_delta_v": 4.4180537583395125
+   },
+   {
+    "band_hz": 4000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 8.827452178258055e-06,
+    "monotonic_leak": true,
+    "delta_v_m": 3.4618480111080036e-05,
+    "X1_band": [
+     0.8318646627206584,
+     1.0376274599701862
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.001693908215094206,
+      "in_range": false,
+      "error": 190.89095345838163
+     },
+     "resonant_lossless": {
+      "width_m": 7.540590848402071e-06,
+      "in_range": false,
+      "error": -0.1457794733825365
+     },
+     "resonant_thin": {
+      "width_m": 0.0002254416573985104,
+      "in_range": false,
+      "error": 24.538700504520595
+     }
+    },
+    "kw": 0.0007185012022355316,
+    "width_over_delta_v": 0.2549924823369911
+   },
+   {
+    "band_hz": 4000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 2.413523865416015e-06,
+    "monotonic_leak": true,
+    "delta_v_m": 3.4618480111080036e-05,
+    "X1_band": [
+     0.831140476590453,
+     1.0367435654284591
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0005062338437026378,
+      "in_range": false,
+      "error": 208.74884522858412
+     },
+     "resonant_lossless": {
+      "width_m": 2.543758183653386e-06,
+      "in_range": false,
+      "error": 0.05396023635959479
+     },
+     "resonant_thin": {
+      "width_m": 0.00011201890844613272,
+      "in_range": false,
+      "error": 45.413010474551164
+     }
+    },
+    "kw": 0.00019644624110189772,
+    "width_over_delta_v": 0.06971778823540954
+   },
+   {
+    "band_hz": 4000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 2.5007077807041256e-07,
+    "monotonic_leak": true,
+    "delta_v_m": 3.4618480111080036e-05,
+    "X1_band": [
+     0.8308526450828994,
+     1.0363911279323583
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00015634424193101403,
+      "in_range": false,
+      "error": 624.1999659352126
+     },
+     "resonant_lossless": {
+      "width_m": 2.508793679738208e-07,
+      "in_range": false,
+      "error": 0.003233444185871903
+     },
+     "resonant_thin": {
+      "width_m": 7.584314184532752e-05,
+      "in_range": false,
+      "error": 302.28670319077554
+     }
+    },
+    "kw": 2.0354248435364757e-05,
+    "width_over_delta_v": 0.007223620946616157
+   },
+   {
+    "band_hz": 4000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0005911188092884325,
+    "monotonic_leak": true,
+    "delta_v_m": 3.4618480111080036e-05,
+    "X1_band": [
+     0.908081526503892,
+     1.1266851952806267
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.006058081047854782,
+      "in_range": false,
+      "error": 9.248499883039218
+     },
+     "resonant_lossless": {
+      "width_m": 0.00018742312259167535,
+      "in_range": false,
+      "error": -0.6829349368576368
+     },
+     "resonant_thin": {
+      "width_m": 0.0004939793820327954,
+      "in_range": false,
+      "error": -0.1643314774107255
+     }
+    },
+    "kw": 0.048113494874982794,
+    "width_over_delta_v": 17.075238641087488
+   },
+   {
+    "band_hz": 4000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.00028410974630888226,
+    "monotonic_leak": true,
+    "delta_v_m": 3.4618480111080036e-05,
+    "X1_band": [
+     0.9310078787683908,
+     1.1511830660775633
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.001693908215094206,
+      "in_range": false,
+      "error": 4.962161584040134
+     },
+     "resonant_lossless": {
+      "width_m": 7.540590848402071e-06,
+      "in_range": false,
+      "error": -0.9734588800758563
+     },
+     "resonant_thin": {
+      "width_m": 0.0002254416573985104,
+      "in_range": false,
+      "error": -0.20649798070140224
+     }
+    },
+    "kw": 0.023124814518116814,
+    "width_over_delta_v": 8.206880989496408
+   },
+   {
+    "band_hz": 4000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.00016117912155306306,
+    "monotonic_leak": true,
+    "delta_v_m": 3.4618480111080036e-05,
+    "X1_band": [
+     0.9704897132604976,
+     1.1972332526568754
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0005062338437026378,
+      "in_range": false,
+      "error": 2.140815254635673
+     },
+     "resonant_lossless": {
+      "width_m": 2.543758183653386e-06,
+      "in_range": false,
+      "error": -0.9842178182934448
+     },
+     "resonant_thin": {
+      "width_m": 0.00011201890844613272,
+      "in_range": false,
+      "error": -0.30500360489150524
+     }
+    },
+    "kw": 0.013119005379193712,
+    "width_over_delta_v": 4.655869380628177
+   },
+   {
+    "band_hz": 4000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00010602609828784603,
+    "monotonic_leak": true,
+    "delta_v_m": 3.4618480111080036e-05,
+    "X1_band": [
+     1.0353397489031133,
+     1.2605971560941256
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00015634424193101403,
+      "in_range": false,
+      "error": 0.4745826212199309
+     },
+     "resonant_lossless": {
+      "width_m": 2.508793679738208e-07,
+      "in_range": false,
+      "error": -0.9976337960933663
+     },
+     "resonant_thin": {
+      "width_m": 7.584314184532752e-05,
+      "in_range": false,
+      "error": -0.2846747822463108
+     }
+    },
+    "kw": 0.00862988295487915,
+    "width_over_delta_v": 3.0627022892871367
+   },
+   {
+    "band_hz": 5000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.00016055301554714272,
+    "monotonic_leak": true,
+    "delta_v_m": 3.096370992243977e-05,
+    "X1_band": [
+     1.0618470838251053,
+     1.324530547010381
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.006916880487867176,
+      "in_range": false,
+      "error": 42.08159808954938
+     },
+     "resonant_lossless": {
+      "width_m": 0.0001620839925825315,
+      "in_range": false,
+      "error": 0.00953564796133799
+     },
+     "resonant_thin": {
+      "width_m": 0.0006961085248081675,
+      "in_range": false,
+      "error": 3.335692621131561
+     }
+    },
+    "kw": 0.016451692848004403,
+    "width_over_delta_v": 5.185199575545307
+   },
+   {
+    "band_hz": 5000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 1.472882546073233e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 3.096370992243977e-05,
+    "X1_band": [
+     1.0479718539001994,
+     1.3072228139457231
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0019160396134557656,
+      "in_range": false,
+      "error": 129.08773975657516
+     },
+     "resonant_lossless": {
+      "width_m": 1.4741662851366741e-05,
+      "in_range": false,
+      "error": 0.0008715827795391373
+     },
+     "resonant_thin": {
+      "width_m": 0.00033268176132594574,
+      "in_range": false,
+      "error": 21.587120895205754
+     }
+    },
+    "kw": 0.0015092467224365853,
+    "width_over_delta_v": 0.4756802559391688
+   },
+   {
+    "band_hz": 5000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 1.4549886152747222e-06,
+    "monotonic_leak": true,
+    "delta_v_m": 3.096370992243977e-05,
+    "X1_band": [
+     1.046186913961123,
+     1.304996309291805
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0005698747852835232,
+      "in_range": false,
+      "error": 390.66958373479974
+     },
+     "resonant_lossless": {
+      "width_m": 1.455113969411505e-06,
+      "in_range": false,
+      "error": 8.615472002104774e-05
+     },
+     "resonant_thin": {
+      "width_m": 0.00016953091190929996,
+      "in_range": false,
+      "error": 115.51700235282608
+     }
+    },
+    "kw": 0.00014909110062037058,
+    "width_over_delta_v": 0.046990125502379625
+   },
+   {
+    "band_hz": 5000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 1.4526782988209568e-07,
+    "monotonic_leak": true,
+    "delta_v_m": 3.096370992243977e-05,
+    "X1_band": [
+     1.0459604078027367,
+     1.3047137692439597
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00017565300744365106,
+      "in_range": false,
+      "error": 1208.1665965287498
+     },
+     "resonant_lossless": {
+      "width_m": 1.4526908042357058e-07,
+      "in_range": false,
+      "error": 8.608523138997626e-06
+     },
+     "resonant_thin": {
+      "width_m": 9.259543089094484e-05,
+      "in_range": false,
+      "error": 636.4118135178204
+     }
+    },
+    "kw": 1.4885436500659523e-05,
+    "width_over_delta_v": 0.004691551181882709
+   },
+   {
+    "band_hz": 5000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0007655243815151268,
+    "monotonic_leak": true,
+    "delta_v_m": 3.096370992243977e-05,
+    "X1_band": [
+     1.1375940605102486,
+     1.4147848455537042
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.006916880487867176,
+      "in_range": false,
+      "error": 8.035480325495678
+     },
+     "resonant_lossless": {
+      "width_m": 0.0001620839925825315,
+      "in_range": false,
+      "error": -0.7882706331812258
+     },
+     "resonant_thin": {
+      "width_m": 0.0006961085248081675,
+      "in_range": false,
+      "error": -0.09067752560613607
+     }
+    },
+    "kw": 0.07844245061001309,
+    "width_over_delta_v": 24.723277134189342
+   },
+   {
+    "band_hz": 5000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0003382694287444801,
+    "monotonic_leak": true,
+    "delta_v_m": 3.096370992243977e-05,
+    "X1_band": [
+     1.1516740588997232,
+     1.427199214407372
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0019160396134557656,
+      "in_range": false,
+      "error": 4.664241136325363
+     },
+     "resonant_lossless": {
+      "width_m": 1.4741662851366741e-05,
+      "in_range": false,
+      "error": -0.9564203513569587
+     },
+     "resonant_thin": {
+      "width_m": 0.00033268176132594574,
+      "in_range": true,
+      "error": -0.01651839316155035
+     }
+    },
+    "kw": 0.03466210038228795,
+    "width_over_delta_v": 10.924706037868292
+   },
+   {
+    "band_hz": 5000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.0001757243273312195,
+    "monotonic_leak": true,
+    "delta_v_m": 3.096370992243977e-05,
+    "X1_band": [
+     1.1995634296979543,
+     1.4821927592333943
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0005698747852835232,
+      "in_range": false,
+      "error": 2.243004505627595
+     },
+     "resonant_lossless": {
+      "width_m": 1.455113969411505e-06,
+      "in_range": false,
+      "error": -0.991719336807198
+     },
+     "resonant_thin": {
+      "width_m": 0.00016953091190929996,
+      "in_range": false,
+      "error": -0.03524506547261197
+     }
+    },
+    "kw": 0.0180062806626422,
+    "width_over_delta_v": 5.675170312969182
+   },
+   {
+    "band_hz": 5000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.0001077732610486818,
+    "monotonic_leak": true,
+    "delta_v_m": 3.096370992243977e-05,
+    "X1_band": [
+     1.2673449351092672,
+     1.5524520662304981
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00017565300744365106,
+      "in_range": false,
+      "error": 0.629838475095484
+     },
+     "resonant_lossless": {
+      "width_m": 1.4526908042357058e-07,
+      "in_range": false,
+      "error": -0.9986520860646692
+     },
+     "resonant_thin": {
+      "width_m": 9.259543089094484e-05,
+      "in_range": false,
+      "error": -0.1408311301898998
+     }
+    },
+    "kw": 0.01104340882018559,
+    "width_over_delta_v": 3.480631401038195
+   },
+   {
+    "band_hz": 6300.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.00048722696711548215,
+    "monotonic_leak": true,
+    "delta_v_m": 2.7584665226957702e-05,
+    "X1_band": [
+     1.3664495487937856,
+     1.7044866402100762
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.007904701853225955,
+      "in_range": false,
+      "error": 15.2238594879589
+     },
+     "resonant_lossless": {
+      "width_m": 0.0005329444754766379,
+      "in_range": true,
+      "error": 0.09383205661175942
+     },
+     "resonant_thin": {
+      "width_m": 0.0010923512014252193,
+      "in_range": false,
+      "error": 1.2419760710131444
+     }
+    },
+    "kw": 0.06285262831597963,
+    "width_over_delta_v": 17.662964661950262
+   },
+   {
+    "band_hz": 6300.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 4.62909396048813e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 2.7584665226957702e-05,
+    "X1_band": [
+     1.3237215293473652,
+     1.65118841315636
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002170066235729707,
+      "in_range": false,
+      "error": 45.87885478783579
+     },
+     "resonant_lossless": {
+      "width_m": 4.663238076947895e-05,
+      "in_range": true,
+      "error": 0.007375982589941765
+     },
+     "resonant_thin": {
+      "width_m": 0.0004981148956544961,
+      "in_range": false,
+      "error": 9.76052678788077
+     }
+    },
+    "kw": 0.005971564420188294,
+    "width_over_delta_v": 1.6781403444273992
+   },
+   {
+    "band_hz": 6300.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 4.575615171971732e-06,
+    "monotonic_leak": true,
+    "delta_v_m": 2.7584665226957702e-05,
+    "X1_band": [
+     1.3176576087091643,
+     1.6436243785205902
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0006420084885770007,
+      "in_range": false,
+      "error": 139.31085754537904
+     },
+     "resonant_lossless": {
+      "width_m": 4.57887163491059e-06,
+      "in_range": true,
+      "error": 0.0007116994800622223
+     },
+     "resonant_thin": {
+      "width_m": 0.00024178628994391463,
+      "in_range": false,
+      "error": 51.84235689771167
+     }
+    },
+    "kw": 0.0005902576399321762,
+    "width_over_delta_v": 0.16587532001295105
+   },
+   {
+    "band_hz": 6300.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 4.5675751494773093e-07,
+    "monotonic_leak": true,
+    "delta_v_m": 2.7584665226957702e-05,
+    "X1_band": [
+     1.316859697963139,
+     1.642629077810161
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00019740971840048914,
+      "in_range": false,
+      "error": 431.19807433946596
+     },
+     "resonant_lossless": {
+      "width_m": 4.5678987623088406e-07,
+      "in_range": true,
+      "error": 7.085002894124948e-05
+     },
+     "resonant_thin": {
+      "width_m": 0.0001232590558519645,
+      "in_range": false,
+      "error": 268.856656580833
+     }
+    },
+    "kw": 5.892204712621294e-05,
+    "width_over_delta_v": 0.016558385290873674
+   },
+   {
+    "band_hz": 6300.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0011089650131360358,
+    "monotonic_leak": true,
+    "delta_v_m": 2.7584665226957702e-05,
+    "X1_band": [
+     1.4398291161083936,
+     1.7929602844512824
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.007904701853225955,
+      "in_range": false,
+      "error": 6.127999314308658
+     },
+     "resonant_lossless": {
+      "width_m": 0.0005329444754766379,
+      "in_range": false,
+      "error": -0.5194217408450721
+     },
+     "resonant_thin": {
+      "width_m": 0.0010923512014252193,
+      "in_range": false,
+      "error": -0.014981366872733437
+     }
+    },
+    "kw": 0.14305728231488501,
+    "width_over_delta_v": 40.20222844873521
+   },
+   {
+    "band_hz": 6300.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0004209759448356466,
+    "monotonic_leak": true,
+    "delta_v_m": 2.7584665226957702e-05,
+    "X1_band": [
+     1.431030795408209,
+     1.7766849575666297
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002170066235729707,
+      "in_range": false,
+      "error": 4.154846167224409
+     },
+     "resonant_lossless": {
+      "width_m": 4.663238076947895e-05,
+      "in_range": false,
+      "error": -0.8892279206412026
+     },
+     "resonant_thin": {
+      "width_m": 0.0004981148956544961,
+      "in_range": true,
+      "error": 0.18323838158725514
+     }
+    },
+    "kw": 0.054306198910479934,
+    "width_over_delta_v": 15.261230882158355
+   },
+   {
+    "band_hz": 6300.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.00018421188977831775,
+    "monotonic_leak": true,
+    "delta_v_m": 2.7584665226957702e-05,
+    "X1_band": [
+     1.4901867965203872,
+     1.842405468351639
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0006420084885770007,
+      "in_range": false,
+      "error": 2.4851631420186804
+     },
+     "resonant_lossless": {
+      "width_m": 4.57887163491059e-06,
+      "in_range": false,
+      "error": -0.9751434522471875
+     },
+     "resonant_thin": {
+      "width_m": 0.00024178628994391463,
+      "in_range": false,
+      "error": 0.3125444304104499
+     }
+    },
+    "kw": 0.023763465943124937,
+    "width_over_delta_v": 6.678054211014776
+   },
+   {
+    "band_hz": 6300.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00010655034644840912,
+    "monotonic_leak": true,
+    "delta_v_m": 2.7584665226957702e-05,
+    "X1_band": [
+     1.568306844052259,
+     1.9304208897835393
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00019740971840048914,
+      "in_range": false,
+      "error": 0.8527365229738924
+     },
+     "resonant_lossless": {
+      "width_m": 4.5678987623088406e-07,
+      "in_range": false,
+      "error": -0.9957129198406496
+     },
+     "resonant_thin": {
+      "width_m": 0.0001232590558519645,
+      "in_range": false,
+      "error": 0.156815157908901
+     }
+    },
+    "kw": 0.013745071135755522,
+    "width_over_delta_v": 3.8626659258594342
+   },
+   {
+    "band_hz": 8000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.00023847312417494597,
+    "monotonic_leak": true,
+    "delta_v_m": 2.4478962040916316e-05,
+    "X1_band": [
+     1.6927054338658345,
+     2.11145285267369
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00904125241561843,
+      "in_range": false,
+      "error": 36.913087468027165
+     },
+     "resonant_lossless": {
+      "width_m": 0.0002684279909338108,
+      "in_range": false,
+      "error": 0.12561108033662394
+     },
+     "resonant_thin": {
+      "width_m": 0.0005882499333339291,
+      "in_range": false,
+      "error": 1.4667347122201657
+     }
+    },
+    "kw": 0.03872857940189831,
+    "width_over_delta_v": 9.741962252171508
+   },
+   {
+    "band_hz": 8000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 2.5873093745313552e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 2.4478962040916316e-05,
+    "X1_band": [
+     1.662989356650053,
+     2.0743855078467544
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002459636100947477,
+      "in_range": false,
+      "error": 94.06540366449202
+     },
+     "resonant_lossless": {
+      "width_m": 3.2553953783671784e-05,
+      "in_range": false,
+      "error": 0.25821651264910495
+     },
+     "resonant_thin": {
+      "width_m": 0.00026697685031522225,
+      "in_range": false,
+      "error": 9.318706102302912
+     }
+    },
+    "kw": 0.004201849449303301,
+    "width_over_delta_v": 1.056952239317458
+   },
+   {
+    "band_hz": 8000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 3.1883975026028417e-06,
+    "monotonic_leak": true,
+    "delta_v_m": 2.4478962040916316e-05,
+    "X1_band": [
+     1.6585153516650164,
+     2.0688047077857785
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0007235406495552162,
+      "in_range": false,
+      "error": 225.9292486161325
+     },
+     "resonant_lossless": {
+      "width_m": 3.211175649938205e-06,
+      "in_range": false,
+      "error": 0.0071440738856332064
+     },
+     "resonant_thin": {
+      "width_m": 0.00011375253881413265,
+      "in_range": false,
+      "error": 34.67702544029438
+     }
+    },
+    "kw": 0.0005178030282095054,
+    "width_over_delta_v": 0.1302505186810401
+   },
+   {
+    "band_hz": 8000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 3.161352189349366e-07,
+    "monotonic_leak": true,
+    "delta_v_m": 2.4478962040916316e-05,
+    "X1_band": [
+     1.657787416713839,
+     2.067896693728238
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00022189660224246766,
+      "in_range": false,
+      "error": 700.9040870866588
+     },
+     "resonant_lossless": {
+      "width_m": 3.163245309737796e-07,
+      "in_range": false,
+      "error": 0.0005988324852916893
+     },
+     "resonant_thin": {
+      "width_m": 6.610840994335766e-05,
+      "in_range": false,
+      "error": 208.1143472279922
+     }
+    },
+    "kw": 5.13410807637857e-05,
+    "width_over_delta_v": 0.012914567962747769
+   },
+   {
+    "band_hz": 8000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0006801187022209623,
+    "monotonic_leak": true,
+    "delta_v_m": 2.4478962040916316e-05,
+    "X1_band": [
+     1.7899172424158096,
+     2.2273353072892217
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00904125241561843,
+      "in_range": false,
+      "error": 12.293638869352892
+     },
+     "resonant_lossless": {
+      "width_m": 0.0002684279909338108,
+      "in_range": false,
+      "error": -0.6053218503516438
+     },
+     "resonant_thin": {
+      "width_m": 0.0005882499333339291,
+      "in_range": false,
+      "error": -0.13507755129660604
+     }
+    },
+    "kw": 0.11045282881586814,
+    "width_over_delta_v": 27.783804766074287
+   },
+   {
+    "band_hz": 8000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.00029922496023693663,
+    "monotonic_leak": true,
+    "delta_v_m": 2.4478962040916316e-05,
+    "X1_band": [
+     1.8096873119238714,
+     2.2449589731949637
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002459636100947477,
+      "in_range": false,
+      "error": 7.220023152479834
+     },
+     "resonant_lossless": {
+      "width_m": 3.2553953783671784e-05,
+      "in_range": false,
+      "error": -0.8912057545002448
+     },
+     "resonant_thin": {
+      "width_m": 0.00026697685031522225,
+      "in_range": false,
+      "error": -0.10777212534736147
+     }
+    },
+    "kw": 0.04859481617335041,
+    "width_over_delta_v": 12.223760130710827
+   },
+   {
+    "band_hz": 8000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.00016113923898748497,
+    "monotonic_leak": true,
+    "delta_v_m": 2.4478962040916316e-05,
+    "X1_band": [
+     1.8769659914511003,
+     2.3257272147524417
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0007235406495552162,
+      "in_range": false,
+      "error": 3.4901580403480166
+     },
+     "resonant_lossless": {
+      "width_m": 3.211175649938205e-06,
+      "in_range": false,
+      "error": -0.980072044089847
+     },
+     "resonant_thin": {
+      "width_m": 0.00011375253881413265,
+      "in_range": false,
+      "error": -0.294073004633171
+     }
+    },
+    "kw": 0.026169380023344065,
+    "width_over_delta_v": 6.582764363870597
+   },
+   {
+    "band_hz": 8000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00010441389460221455,
+    "monotonic_leak": true,
+    "delta_v_m": 2.4478962040916316e-05,
+    "X1_band": [
+     1.9540069020963682,
+     2.4220576944526044
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.00022189660224246766,
+      "in_range": false,
+      "error": 1.1251635434903258
+     },
+     "resonant_lossless": {
+      "width_m": 3.163245309737796e-07,
+      "in_range": false,
+      "error": -0.9969704747420937
+     },
+     "resonant_thin": {
+      "width_m": 6.610840994335766e-05,
+      "in_range": false,
+      "error": -0.36686194691606167
+     }
+    },
+    "kw": 0.0169570546859475,
+    "width_over_delta_v": 4.265454328810506
+   },
+   {
+    "band_hz": 10000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": false,
+    "width_m": 0.0002848617511072339,
+    "monotonic_leak": true,
+    "delta_v_m": 2.1894649256850347e-05,
+    "X1_band": [
+     2.137914791474037,
+     2.6667996657408533
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.010348753938215789,
+      "in_range": false,
+      "error": 35.329039957070556
+     },
+     "resonant_lossless": {
+      "width_m": 0.00029327270451303853,
+      "in_range": false,
+      "error": 0.029526440012082933
+     },
+     "resonant_thin": {
+      "width_m": 0.0007378763647647058,
+      "in_range": false,
+      "error": 1.590296387270814
+     }
+    },
+    "kw": 0.05824065697416023,
+    "width_over_delta_v": 13.010564716770103
+   },
+   {
+    "band_hz": 10000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": false,
+    "width_m": 2.5818630375034153e-05,
+    "monotonic_leak": true,
+    "delta_v_m": 2.1894649256850347e-05,
+    "X1_band": [
+     2.0935673081731663,
+     2.6114813461731834
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002790084995008045,
+      "in_range": false,
+      "error": 107.06479485859848
+     },
+     "resonant_lossless": {
+      "width_m": 2.5885363534955682e-05,
+      "in_range": false,
+      "error": 0.002584690161800962
+     },
+     "resonant_thin": {
+      "width_m": 0.0003469095944408778,
+      "in_range": false,
+      "error": 12.436405781475111
+     }
+    },
+    "kw": 0.005278679883734003,
+    "width_over_delta_v": 1.179221008391175
+   },
+   {
+    "band_hz": 10000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": false,
+    "width_m": 2.5405417300803686e-06,
+    "monotonic_leak": true,
+    "delta_v_m": 2.1894649256850347e-05,
+    "X1_band": [
+     2.0877541053103226,
+     2.604230052757122
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0008157540071918064,
+      "in_range": false,
+      "error": 320.09451206141
+     },
+     "resonant_lossless": {
+      "width_m": 2.541189020242533e-06,
+      "in_range": false,
+      "error": 0.0002547843062368216
+     },
+     "resonant_thin": {
+      "width_m": 0.00017367226986065204,
+      "in_range": false,
+      "error": 67.36032953300791
+     }
+    },
+    "kw": 0.0005194197495979407,
+    "width_over_delta_v": 0.11603482203696366
+   },
+   {
+    "band_hz": 10000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": false,
+    "width_m": 2.534884538860697e-07,
+    "monotonic_leak": true,
+    "delta_v_m": 2.1894649256850347e-05,
+    "X1_band": [
+     2.0870072405856512,
+     2.6032984260121976
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002494642402004379,
+      "in_range": false,
+      "error": 983.1246667296315
+     },
+     "resonant_lossless": {
+      "width_m": 2.5349491159396317e-07,
+      "in_range": false,
+      "error": 2.5475353194526207e-05
+     },
+     "resonant_thin": {
+      "width_m": 5.89074233687105e-05,
+      "in_range": false,
+      "error": 231.38700802990587
+     }
+    },
+    "kw": 5.182631235083324e-05,
+    "width_over_delta_v": 0.011577643967361516
+   },
+   {
+    "band_hz": 10000.0,
+    "leaf_R_dB": 20.0,
+    "lossy": true,
+    "width_m": 0.0008399690817338371,
+    "monotonic_leak": true,
+    "delta_v_m": 2.1894649256850347e-05,
+    "X1_band": [
+     2.2561229903462827,
+     2.8102650854270537
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.010348753938215789,
+      "in_range": false,
+      "error": 11.320398647119516
+     },
+     "resonant_lossless": {
+      "width_m": 0.00029327270451303853,
+      "in_range": false,
+      "error": -0.6508529767456744
+     },
+     "resonant_thin": {
+      "width_m": 0.0007378763647647058,
+      "in_range": false,
+      "error": -0.12154342247740224
+     }
+    },
+    "kw": 0.1717336601632597,
+    "width_over_delta_v": 38.36412595059176
+   },
+   {
+    "band_hz": 10000.0,
+    "leaf_R_dB": 30.0,
+    "lossy": true,
+    "width_m": 0.0003414537521166035,
+    "monotonic_leak": true,
+    "delta_v_m": 2.1894649256850347e-05,
+    "X1_band": [
+     2.2565597973952047,
+     2.8041952557231182
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.002790084995008045,
+      "in_range": false,
+      "error": 7.171194423001259
+     },
+     "resonant_lossless": {
+      "width_m": 2.5885363534955682e-05,
+      "in_range": false,
+      "error": -0.9241907187298499
+     },
+     "resonant_thin": {
+      "width_m": 0.0003469095944408778,
+      "in_range": false,
+      "error": 0.015978276092895927
+     }
+    },
+    "kw": 0.06981102507537748,
+    "width_over_delta_v": 15.595305871811135
+   },
+   {
+    "band_hz": 10000.0,
+    "leaf_R_dB": 40.0,
+    "lossy": true,
+    "width_m": 0.00017136561250819863,
+    "monotonic_leak": true,
+    "delta_v_m": 2.1894649256850347e-05,
+    "X1_band": [
+     2.334402382465107,
+     2.9223644006005416
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0008157540071918064,
+      "in_range": false,
+      "error": 3.7603133163765765
+     },
+     "resonant_lossless": {
+      "width_m": 2.541189020242533e-06,
+      "in_range": false,
+      "error": -0.9851709512600088
+     },
+     "resonant_thin": {
+      "width_m": 0.00017367226986065204,
+      "in_range": false,
+      "error": 0.01346044471053398
+     }
+    },
+    "kw": 0.035036103711585345,
+    "width_over_delta_v": 7.826826111616388
+   },
+   {
+    "band_hz": 10000.0,
+    "leaf_R_dB": 50.0,
+    "lossy": true,
+    "width_m": 0.00010558870784385702,
+    "monotonic_leak": true,
+    "delta_v_m": 2.1894649256850347e-05,
+    "X1_band": [
+     2.440947761648754,
+     3.0112355907409047
+    ],
+    "laws": {
+     "below": {
+      "width_m": 0.0002494642402004379,
+      "in_range": false,
+      "error": 1.3626034004445042
+     },
+     "resonant_lossless": {
+      "width_m": 2.5349491159396317e-07,
+      "in_range": false,
+      "error": -0.9975992232808756
+     },
+     "resonant_thin": {
+      "width_m": 5.89074233687105e-05,
+      "in_range": false,
+      "error": -0.44210489386969387
+     }
+    },
+    "kw": 0.021587860391843017,
+    "width_over_delta_v": 4.82258046727196
+   }
+  ],
+  "verdicts": {
+   "C5_below": {
+    "claim": "C5",
+    "law": "below",
+    "test": "closed form 'below' against the exact breach width (1 dB) inside its stated range",
+    "range": "X_1 <= 0.333 over the whole band; in real air also w >= 10 delta_v",
+    "criterion": "|w_law / w_exact - 1| <= 0.25",
+    "n_points": 53,
+    "max_abs_error": 0.10677610718127517,
+    "worst": {
+     "band_hz": 1250.0,
+     "leaf_R_dB": 50.0,
+     "lossy": false,
+     "width_m": 7.910640701218273e-05,
+     "error": 0.10677610718127517
+    },
+    "pass": true,
+    "note": null
+   },
+   "C5_resonant_lossless": {
+    "claim": "C5",
+    "law": "resonant_lossless",
+    "test": "closed form 'resonant_lossless' against the exact breach width (1 dB) inside its stated range",
+    "range": "no loss; X_1 >= 1.1 over the whole band; no mode with 1.1 > X_n >= 1 in the band",
+    "criterion": "|w_law / w_exact - 1| <= 0.25",
+    "n_points": 4,
+    "max_abs_error": 0.09383205661175942,
+    "worst": {
+     "band_hz": 6300.0,
+     "leaf_R_dB": 20.0,
+     "lossy": false,
+     "width_m": 0.00048722696711548215,
+     "error": 0.09383205661175942
+    },
+    "pass": true,
+    "note": null
+   },
+   "C5_resonant_thin": {
+    "claim": "C5",
+    "law": "resonant_thin",
+    "test": "closed form 'resonant_thin' against the exact breach width (1 dB) inside its stated range",
+    "range": "real air; the same onset rule; 3 w_att <= w <= w_c,n / 3 for every mode that counts (row A2)",
+    "criterion": "|w_law / w_exact - 1| <= 0.25",
+    "n_points": 2,
+    "max_abs_error": 0.18323838158725514,
+    "worst": {
+     "band_hz": 6300.0,
+     "leaf_R_dB": 30.0,
+     "lossy": true,
+     "width_m": 0.0004209759448356466,
+     "error": 0.18323838158725514
+    },
+    "pass": true,
+    "note": null
+   }
+  },
+  "table_C5": [
+   {
+    "leaf_R_dB": 30.0,
+    "band_hz": 1000.0,
+    "width_lossless_m": 0.0007737058428311169,
+    "width_real_air_m": 0.0008300366115726024
+   },
+   {
+    "leaf_R_dB": 30.0,
+    "band_hz": 4000.0,
+    "width_lossless_m": 8.827452178258055e-06,
+    "width_real_air_m": 0.00028410974630888226
+   },
+   {
+    "leaf_R_dB": 40.0,
+    "band_hz": 1000.0,
+    "width_lossless_m": 0.0002350898738676149,
+    "width_real_air_m": 0.0002856654244466064
+   },
+   {
+    "leaf_R_dB": 40.0,
+    "band_hz": 4000.0,
+    "width_lossless_m": 2.413523865416015e-06,
+    "width_real_air_m": 0.00016117912155306306
+   },
+   {
+    "leaf_R_dB": 50.0,
+    "band_hz": 1000.0,
+    "width_lossless_m": 7.323404471043209e-05,
+    "width_real_air_m": 0.0001378800876243455
+   },
+   {
+    "leaf_R_dB": 50.0,
+    "band_hz": 4000.0,
+    "width_lossless_m": 2.5007077807041256e-07,
+    "width_real_air_m": 0.00010602609828784603
+   }
+  ],
+  "F5": {
+   "curves": [
+    {
+     "leaf_R_dB": 20.0,
+     "lossy": false,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "width_m": [
+      0.0008594417550556271,
+      0.0009721170467060694,
+      0.0010997244710785287,
+      0.001243992124356333,
+      0.001406584256568652,
+      0.0015888409760853955,
+      0.0017912853466505946,
+      0.0020127243205734775,
+      0.0022486664029538563,
+      0.0024886573908913454,
+      0.0027120786764067797,
+      0.0028822108503449356,
+      0.0029394863905548995,
+      0.0027975828271225305,
+      0.002349733454157129,
+      0.0014824195425507424,
+      0.00015294630616275882,
+      0.00016055301554714272,
+      0.00048722696711548215,
+      0.00023847312417494597,
+      0.0002848617511072339
+     ],
+     "laws": {
+      "below": {
+       "width_m": [
+        0.0008564443315838433,
+        0.000968647870059236,
+        0.001095960511067052,
+        0.0012404242497073004,
+        0.0014043293612959016,
+        0.001590227821496352,
+        0.0018009389162415386,
+        0.002039542425558469,
+        0.002309353250682909,
+        0.002613869676829475,
+        0.002956685833296413,
+        0.003341357721242971,
+        0.0037712120658009566,
+        0.00424908912456662,
+        0.004777015571809639,
+        0.00535593804791588,
+        0.006058081047854782,
+        0.006916880487867176,
+        0.007904701853225955,
+        0.00904125241561843,
+        0.010348753938215789
+       ],
+       "in_range": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_lossless": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.00018742312259167535,
+        0.0001620839925825315,
+        0.0005329444754766379,
+        0.0002684279909338108,
+        0.00029327270451303853
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+       ]
+      },
+      "resonant_thin": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.0004939793820327954,
+        0.0006961085248081675,
+        0.0010923512014252193,
+        0.0005882499333339291,
+        0.0007378763647647058
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "leaf_R_dB": 20.0,
+     "lossy": true,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "width_m": [
+      0.0010442818889122706,
+      0.0011456110300983075,
+      0.0012595799746614557,
+      0.0013889788219551898,
+      0.0015372465406812543,
+      0.0017059226767644944,
+      0.0018954515415891618,
+      0.0021045331635755112,
+      0.002328475082302386,
+      0.0025565337054317813,
+      0.0027677040129784024,
+      0.002924759052084647,
+      0.0029674217450738113,
+      0.002808136110495348,
+      0.0023368978824661523,
+      0.0014257522460477648,
+      0.0005911188092884325,
+      0.0007655243815151268,
+      0.0011089650131360358,
+      0.0006801187022209623,
+      0.0008399690817338371
+     ],
+     "laws": {
+      "below": {
+       "width_m": [
+        0.0008564443315838433,
+        0.000968647870059236,
+        0.001095960511067052,
+        0.0012404242497073004,
+        0.0014043293612959016,
+        0.001590227821496352,
+        0.0018009389162415386,
+        0.002039542425558469,
+        0.002309353250682909,
+        0.002613869676829475,
+        0.002956685833296413,
+        0.003341357721242971,
+        0.0037712120658009566,
+        0.00424908912456662,
+        0.004777015571809639,
+        0.00535593804791588,
+        0.006058081047854782,
+        0.006916880487867176,
+        0.007904701853225955,
+        0.00904125241561843,
+        0.010348753938215789
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_lossless": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.00018742312259167535,
+        0.0001620839925825315,
+        0.0005329444754766379,
+        0.0002684279909338108,
+        0.00029327270451303853
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_thin": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.0004939793820327954,
+        0.0006961085248081675,
+        0.0010923512014252193,
+        0.0005882499333339291,
+        0.0007378763647647058
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "leaf_R_dB": 30.0,
+     "lossy": false,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "width_m": [
+      0.0002533586906896976,
+      0.0002850524026402619,
+      0.00032069834581843244,
+      0.0003607362655733298,
+      0.00040560435460758104,
+      0.0004556913360204995,
+      0.0005112443675146205,
+      0.0005721976688894004,
+      0.0006378610105995269,
+      0.0007063657560422524,
+      0.0007737058428311169,
+      0.0008321424620163201,
+      0.0008677231749963234,
+      0.0008568812981820469,
+      0.0007628252085376517,
+      0.0005312844736490325,
+      8.827452178258055e-06,
+      1.472882546073233e-05,
+      4.62909396048813e-05,
+      2.5873093745313552e-05,
+      2.5818630375034153e-05
+     ],
+     "laws": {
+      "below": {
+       "width_m": [
+        0.0002532108753027461,
+        0.0002849543249796876,
+        0.0003207348203952632,
+        0.0003610724507152332,
+        0.00040655378285339716,
+        0.0004578395932310141,
+        0.00051567310963627,
+        0.0005808886179505322,
+        0.0006544201927105445,
+        0.0007373101789065825,
+        0.0008307168757348345,
+        0.0009359206412817115,
+        0.0010543273411010813,
+        0.0011874676973100916,
+        0.00133699065940228,
+        0.0015046484282566293,
+        0.001693908215094206,
+        0.0019160396134557656,
+        0.002170066235729707,
+        0.002459636100947477,
+        0.002790084995008045
+       ],
+       "in_range": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_lossless": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        7.540590848402071e-06,
+        1.4741662851366741e-05,
+        4.663238076947895e-05,
+        3.2553953783671784e-05,
+        2.5885363534955682e-05
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+       ]
+      },
+      "resonant_thin": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.0002254416573985104,
+        0.00033268176132594574,
+        0.0004981148956544961,
+        0.00026697685031522225,
+        0.0003469095944408778
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "leaf_R_dB": 30.0,
+     "lossy": true,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "width_m": [
+      0.0004590068889524926,
+      0.0004599854344304706,
+      0.0004683377318437624,
+      0.00048657583760468965,
+      0.0005165396470269886,
+      0.0005574615742465137,
+      0.0006058506117007519,
+      0.0006585715183107473,
+      0.0007146948853621694,
+      0.000773172828001105,
+      0.0008300366115726024,
+      0.0008770717824728451,
+      0.0008995741530720838,
+      0.0008725402394630108,
+      0.0007555112709033226,
+      0.0004808097887077176,
+      0.00028410974630888226,
+      0.0003382694287444801,
+      0.0004209759448356466,
+      0.00029922496023693663,
+      0.0003414537521166035
+     ],
+     "laws": {
+      "below": {
+       "width_m": [
+        0.0002532108753027461,
+        0.0002849543249796876,
+        0.0003207348203952632,
+        0.0003610724507152332,
+        0.00040655378285339716,
+        0.0004578395932310141,
+        0.00051567310963627,
+        0.0005808886179505322,
+        0.0006544201927105445,
+        0.0007373101789065825,
+        0.0008307168757348345,
+        0.0009359206412817115,
+        0.0010543273411010813,
+        0.0011874676973100916,
+        0.00133699065940228,
+        0.0015046484282566293,
+        0.001693908215094206,
+        0.0019160396134557656,
+        0.002170066235729707,
+        0.002459636100947477,
+        0.002790084995008045
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_lossless": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        7.540590848402071e-06,
+        1.4741662851366741e-05,
+        4.663238076947895e-05,
+        3.2553953783671784e-05,
+        2.5885363534955682e-05
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_thin": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.0002254416573985104,
+        0.00033268176132594574,
+        0.0004981148956544961,
+        0.00026697685031522225,
+        0.0003469095944408778
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "leaf_R_dB": 40.0,
+     "lossy": false,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "width_m": [
+      7.817807253629492e-05,
+      8.778581722645232e-05,
+      9.856110404683374e-05,
+      0.000110630301821687,
+      0.00012412006163919963,
+      0.00013914497278338104,
+      0.00015578391159244484,
+      0.00017403606518757395,
+      0.00019374072827607605,
+      0.0002144332116582742,
+      0.0002350898738676149,
+      0.00025368590753496164,
+      0.00026645239538908576,
+      0.0002666955242450996,
+      0.00024307886548061223,
+      0.00017676912475069308,
+      2.413523865416015e-06,
+      1.4549886152747222e-06,
+      4.575615171971732e-06,
+      3.1883975026028417e-06,
+      2.5405417300803686e-06
+     ],
+     "laws": {
+      "below": {
+       "width_m": [
+        7.819655187700997e-05,
+        8.783450882420049e-05,
+        9.86679032367532e-05,
+        0.00011084617662898973,
+        0.0001245375474545005,
+        0.00013993134017884602,
+        0.00015724058058312813,
+        0.00017670487751669564,
+        0.00019859360853112645,
+        0.0002232094218035976,
+        0.0002508920586170136,
+        0.0002820224882574826,
+        0.0003170273290356142,
+        0.0003563835033622571,
+        0.0004006230390872603,
+        0.00045033788083861714,
+        0.0005062338437026378,
+        0.0005698747852835232,
+        0.0006420084885770007,
+        0.0007235406495552162,
+        0.0008157540071918064
+       ],
+       "in_range": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_lossless": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2.543758183653386e-06,
+        1.455113969411505e-06,
+        4.57887163491059e-06,
+        3.211175649938205e-06,
+        2.541189020242533e-06
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+       ]
+      },
+      "resonant_thin": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.00011201890844613272,
+        0.00016953091190929996,
+        0.00024178628994391463,
+        0.00011375253881413265,
+        0.00017367226986065204
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "leaf_R_dB": 40.0,
+     "lossy": true,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "width_m": [
+      0.00028698422582897976,
+      0.0002782070694538861,
+      0.00027041624868992596,
+      0.00026380881332726093,
+      0.0002586703584252009,
+      0.0002554126554846294,
+      0.00025461270553572656,
+      0.0002570053262885752,
+      0.0002632781298499083,
+      0.00027341377464370765,
+      0.0002856654244466064,
+      0.0002960991277940034,
+      0.0002989553179722303,
+      0.0002860876657128588,
+      0.00024518617288529727,
+      0.00018059488119314912,
+      0.00016117912155306306,
+      0.0001757243273312195,
+      0.00018421188977831775,
+      0.00016113923898748497,
+      0.00017136561250819863
+     ],
+     "laws": {
+      "below": {
+       "width_m": [
+        7.819655187700997e-05,
+        8.783450882420049e-05,
+        9.86679032367532e-05,
+        0.00011084617662898973,
+        0.0001245375474545005,
+        0.00013993134017884602,
+        0.00015724058058312813,
+        0.00017670487751669564,
+        0.00019859360853112645,
+        0.0002232094218035976,
+        0.0002508920586170136,
+        0.0002820224882574826,
+        0.0003170273290356142,
+        0.0003563835033622571,
+        0.0004006230390872603,
+        0.00045033788083861714,
+        0.0005062338437026378,
+        0.0005698747852835232,
+        0.0006420084885770007,
+        0.0007235406495552162,
+        0.0008157540071918064
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_lossless": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2.543758183653386e-06,
+        1.455113969411505e-06,
+        4.57887163491059e-06,
+        3.211175649938205e-06,
+        2.541189020242533e-06
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_thin": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.00011201890844613272,
+        0.00016953091190929996,
+        0.00024178628994391463,
+        0.00011375253881413265,
+        0.00017367226986065204
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "leaf_R_dB": 50.0,
+     "lossy": false,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "width_m": [
+      2.450973046120817e-05,
+      2.7502030590735367e-05,
+      3.0854215729112416e-05,
+      3.4604708099282534e-05,
+      3.8792035715903864e-05,
+      4.345120595124368e-05,
+      4.8606785066071086e-05,
+      5.4260065256969525e-05,
+      6.036568495196675e-05,
+      6.678956340040455e-05,
+      7.323404471043209e-05,
+      7.910640701218273e-05,
+      8.329235133870223e-05,
+      8.377850070537965e-05,
+      7.705201436240727e-05,
+      5.7002815394353316e-05,
+      2.5007077807041256e-07,
+      1.4526782988209568e-07,
+      4.5675751494773093e-07,
+      3.161352189349366e-07,
+      2.534884538860697e-07
+     ],
+     "laws": {
+      "below": {
+       "width_m": [
+        2.4521600165624444e-05,
+        2.7524702790005993e-05,
+        3.089653138182671e-05,
+        3.468252550549533e-05,
+        3.893374743854659e-05,
+        4.370757862410355e-05,
+        4.90685011896395e-05,
+        5.508897424425263e-05,
+        6.185041549482885e-05,
+        6.944429950923688e-05,
+        7.7973384647801e-05,
+        8.755308120604114e-05,
+        9.831297355562223e-05,
+        0.00011039850889106599,
+        0.00012397286439056262,
+        0.00013921900291807864,
+        0.00015634424193101403,
+        0.00017565300744365106,
+        0.00019740971840048914,
+        0.00022189660224246766,
+        0.0002494642402004379
+       ],
+       "in_range": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_lossless": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2.508793679738208e-07,
+        1.4526908042357058e-07,
+        4.5678987623088406e-07,
+        3.163245309737796e-07,
+        2.5349491159396317e-07
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+       ]
+      },
+      "resonant_thin": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        7.584314184532752e-05,
+        9.259543089094484e-05,
+        0.0001232590558519645,
+        6.610840994335766e-05,
+        5.89074233687105e-05
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "leaf_R_dB": 50.0,
+     "lossy": true,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "width_m": [
+      0.00019228135079253408,
+      0.00018529289685449382,
+      0.0001786364237100902,
+      0.00017231694150754456,
+      0.00016634262961140589,
+      0.0001607243477792319,
+      0.00015547380132056233,
+      0.0001505986493347749,
+      0.00014609084213704137,
+      0.00014190041185386696,
+      0.0001378800876243455,
+      0.00013368193289999423,
+      0.00012862762434456072,
+      0.00012184054408247807,
+      0.00011364358807326326,
+      0.00010746377682937133,
+      0.00010602609828784603,
+      0.0001077732610486818,
+      0.00010655034644840912,
+      0.00010441389460221455,
+      0.00010558870784385702
+     ],
+     "laws": {
+      "below": {
+       "width_m": [
+        2.4521600165624444e-05,
+        2.7524702790005993e-05,
+        3.089653138182671e-05,
+        3.468252550549533e-05,
+        3.893374743854659e-05,
+        4.370757862410355e-05,
+        4.90685011896395e-05,
+        5.508897424425263e-05,
+        6.185041549482885e-05,
+        6.944429950923688e-05,
+        7.7973384647801e-05,
+        8.755308120604114e-05,
+        9.831297355562223e-05,
+        0.00011039850889106599,
+        0.00012397286439056262,
+        0.00013921900291807864,
+        0.00015634424193101403,
+        0.00017565300744365106,
+        0.00019740971840048914,
+        0.00022189660224246766,
+        0.0002494642402004379
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_lossless": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        2.508793679738208e-07,
+        1.4526908042357058e-07,
+        4.5678987623088406e-07,
+        3.163245309737796e-07,
+        2.5349491159396317e-07
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      },
+      "resonant_thin": {
+       "width_m": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        7.584314184532752e-05,
+        9.259543089094484e-05,
+        0.0001232590558519645,
+        6.610840994335766e-05,
+        5.89074233687105e-05
+       ],
+       "in_range": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    }
+   ],
+   "band_hz": [
+    100.0,
+    125.0,
+    160.0,
+    200.0,
+    250.0,
+    315.0,
+    400.0,
+    500.0,
+    630.0,
+    800.0,
+    1000.0,
+    1250.0,
+    1600.0,
+    2000.0,
+    2500.0,
+    3150.0,
+    4000.0,
+    5000.0,
+    6300.0,
+    8000.0,
+    10000.0
+   ],
+   "delta_v_m": [
+    0.00021894649256850348,
+    0.00019583169632733053,
+    0.00017309240055540017,
+    0.00015481854961219886,
+    0.00013847392044432014,
+    0.00012336237316810415,
+    0.00010947324628425174,
+    9.791584816366526e-05,
+    8.723037061043186e-05,
+    7.740927480609943e-05,
+    6.923696022216007e-05,
+    6.192741984487954e-05,
+    5.473662314212587e-05,
+    4.895792408183263e-05,
+    4.3789298513700694e-05,
+    3.9010607677485094e-05,
+    3.4618480111080036e-05,
+    3.096370992243977e-05,
+    2.7584665226957702e-05,
+    2.4478962040916316e-05,
+    2.1894649256850347e-05
+   ],
+   "two_delta_v_m": [
+    0.00043789298513700697,
+    0.00039166339265466106,
+    0.00034618480111080034,
+    0.0003096370992243977,
+    0.0002769478408886403,
+    0.0002467247463362083,
+    0.00021894649256850348,
+    0.00019583169632733053,
+    0.00017446074122086372,
+    0.00015481854961219886,
+    0.00013847392044432014,
+    0.0001238548396897591,
+    0.00010947324628425174,
+    9.791584816366526e-05,
+    8.757859702740139e-05,
+    7.802121535497019e-05,
+    6.923696022216007e-05,
+    6.192741984487954e-05,
+    5.5169330453915404e-05,
+    4.895792408183263e-05,
+    4.3789298513700694e-05
+   ],
+   "five_delta_v_m": [
+    0.0010947324628425175,
+    0.0009791584816366526,
+    0.0008654620027770009,
+    0.0007740927480609943,
+    0.0006923696022216007,
+    0.0006168118658405208,
+    0.0005473662314212588,
+    0.0004895792408183263,
+    0.0004361518530521593,
+    0.00038704637403049716,
+    0.00034618480111080034,
+    0.0003096370992243977,
+    0.0002736831157106294,
+    0.00024478962040916315,
+    0.00021894649256850348,
+    0.00019505303838742547,
+    0.00017309240055540017,
+    0.00015481854961219886,
+    0.0001379233261347885,
+    0.00012239481020458157,
+    0.00010947324628425174
+   ]
+  },
+  "F6": {
+   "curves": [
+    {
+     "leaf_Rw_dB": 20,
+     "leaf_surface_mass": 2.6267114732139594,
+     "label": "w = 0 mm",
+     "width_m": 0.0,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      1.3499999999999996,
+      3.349999999999999,
+      5.3500000000000005,
+      7.350000000000002,
+      9.350000000000003,
+      11.350000000000001,
+      13.35,
+      15.35,
+      17.35,
+      19.35,
+      21.349999999999998,
+      23.35,
+      25.35,
+      27.35,
+      29.350000000000005,
+      31.35,
+      33.35,
+      35.349999999999994,
+      37.35,
+      39.35,
+      41.349999999999994
+     ],
+     "Rw": 20,
+     "C": -2,
+     "Ctr": -6,
+     "STC": 19
+    },
+    {
+     "leaf_Rw_dB": 20,
+     "leaf_surface_mass": 2.6267114732139594,
+     "label": "w = 0.1 mm",
+     "width_m": 0.0001,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      1.3499996889083348,
+      3.3499993794525236,
+      5.3499987623372345,
+      7.349997532038311,
+      9.349995080340822,
+      11.349990197860016,
+      13.349980483788679,
+      15.349961182403453,
+      17.349922895148243,
+      19.349847071973322,
+      21.34969699003509,
+      23.349398935206377,
+      25.348799992788802,
+      27.347568136611574,
+      29.344997514392773,
+      31.340116191241698,
+      33.33342495612004,
+      35.32557945458526,
+      37.30867849825896,
+      39.27825019452624,
+      41.24312534347176
+     ],
+     "Rw": 19,
+     "C": -1,
+     "Ctr": -5,
+     "STC": 19
+    },
+    {
+     "leaf_Rw_dB": 20,
+     "leaf_surface_mass": 2.6267114732139594,
+     "label": "w = 0.3 mm",
+     "width_m": 0.0003,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      1.3498043320485762,
+      3.349637949729985,
+      5.349351536459574,
+      7.348884920264198,
+      9.348170203007983,
+      11.347139520402706,
+      13.34572360251382,
+      15.343831175846656,
+      17.341304789865845,
+      19.33784292908166,
+      21.33284415814325,
+      23.325028533889043,
+      25.311332191654735,
+      27.282854049550643,
+      29.20372872498958,
+      30.804962681931944,
+      31.10121604908914,
+      33.30996267080564,
+      35.38319849887579,
+      34.23371306980034,
+      36.052026425191066
+     ],
+     "Rw": 19,
+     "C": -1,
+     "Ctr": -5,
+     "STC": 19
+    },
+    {
+     "leaf_Rw_dB": 20,
+     "leaf_surface_mass": 2.6267114732139594,
+     "label": "w = 1 mm",
+     "width_m": 0.001,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      1.33602401598856,
+      3.331709827244227,
+      5.326106896022754,
+      7.318795725414865,
+      9.309243178121996,
+      11.296756983827297,
+      13.280387126036041,
+      15.258746362506146,
+      17.229688809797672,
+      19.189669260067998,
+      21.13231253159576,
+      23.04488101733892,
+      24.898349101009938,
+      26.613778861047543,
+      27.911284533178655,
+      27.184196229720833,
+      20.038011345957045,
+      23.03038575868221,
+      26.45153346264975,
+      22.155606827652985,
+      24.259007884301894
+     ],
+     "Rw": 19,
+     "C": -1,
+     "Ctr": -5,
+     "STC": 19
+    },
+    {
+     "leaf_Rw_dB": 20,
+     "leaf_surface_mass": 2.6267114732139594,
+     "label": "w = 2 mm",
+     "width_m": 0.002,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      1.2943510497296482,
+      3.2778383470624295,
+      5.256584434747456,
+      7.229229841925386,
+      9.193994386635035,
+      11.148503397044651,
+      13.08949775843951,
+      15.01232190195832,
+      16.90995762513913,
+      18.771081885253807,
+      20.57588937893778,
+      22.286348174206307,
+      23.820983264960084,
+      24.979986651728527,
+      25.174037978751144,
+      21.913380397195947,
+      14.910362008378602,
+      18.23296072954985,
+      20.988321666930116,
+      17.368628720883827,
+      19.48112830822058
+     ],
+     "Rw": 19,
+     "C": -1,
+     "Ctr": -5,
+     "STC": 18
+    },
+    {
+     "leaf_Rw_dB": 20,
+     "leaf_surface_mass": 2.6267114732139594,
+     "label": "w = 3 mm",
+     "width_m": 0.003,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      1.2361642004092814,
+      3.2030116421304404,
+      5.160475426290576,
+      7.105937690408174,
+      9.036014660425948,
+      10.94626631095043,
+      12.83072102516076,
+      14.681042651322866,
+      16.484979651341114,
+      18.223316009077813,
+      19.863539099437325,
+      21.345823432426446,
+      22.549347371282323,
+      23.20150872587834,
+      22.580205279841564,
+      17.995232059439317,
+      12.917835739812794,
+      16.256966277279506,
+      18.264449193330947,
+      15.381153069668802,
+      17.309289751108473
+     ],
+     "Rw": 18,
+     "C": -1,
+     "Ctr": -4,
+     "STC": 17
+    },
+    {
+     "leaf_Rw_dB": 20,
+     "leaf_surface_mass": 2.6267114732139594,
+     "label": "reference clearances",
+     "width_m": null,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      1.2077312691671513,
+      3.164522280160829,
+      5.108426726807858,
+      7.0356259991032175,
+      8.9411182324938,
+      10.818255075825448,
+      12.657984404294584,
+      14.447530106658826,
+      16.16794670199229,
+      17.78934534711436,
+      19.261092047610944,
+      20.490541294700193,
+      21.293865350771753,
+      21.275816492096247,
+      19.611843472103605,
+      16.5568126958373,
+      13.817021883312123,
+      16.574846973883226,
+      17.929941415177346,
+      16.12611856645907,
+      17.711412414008436
+     ],
+     "Rw": 18,
+     "C": -2,
+     "Ctr": -4,
+     "STC": 17
+    },
+    {
+     "leaf_Rw_dB": 30,
+     "leaf_surface_mass": 8.306391011452476,
+     "label": "w = 0 mm",
+     "width_m": 0.0,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      11.349999999999998,
+      13.35,
+      15.35,
+      17.35,
+      19.35,
+      21.35,
+      23.35,
+      25.35,
+      27.35,
+      29.350000000000005,
+      31.349999999999998,
+      33.35,
+      35.35,
+      37.35,
+      39.35,
+      41.349999999999994,
+      43.35,
+      45.349999999999994,
+      47.35,
+      49.35000000000001,
+      51.349999999999994
+     ],
+     "Rw": 30,
+     "C": -2,
+     "Ctr": -6,
+     "STC": 29
+    },
+    {
+     "leaf_Rw_dB": 30,
+     "leaf_surface_mass": 8.306391011452476,
+     "label": "w = 0.1 mm",
+     "width_m": 0.0001,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      11.349996889084357,
+      13.349993794529238,
+      15.349987623388206,
+      17.349975320446205,
+      19.34995080365898,
+      21.349901979595693,
+      23.34980484183326,
+      25.349611839646606,
+      27.34922901307703,
+      29.348470962006473,
+      31.346970851284432,
+      33.34399309222496,
+      35.33801482275874,
+      37.325742427939105,
+      39.300232566120506,
+      41.25215977952578,
+      43.18702924272422,
+      45.11176222844589,
+      46.953478362548616,
+      48.68084618355398,
+      50.3838855494939
+     ],
+     "Rw": 29,
+     "C": -1,
+     "Ctr": -5,
+     "STC": 29
+    },
+    {
+     "leaf_Rw_dB": 30,
+     "leaf_surface_mass": 8.306391011452476,
+     "label": "w = 0.3 mm",
+     "width_m": 0.0003,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      11.348043717077532,
+      13.346380854790148,
+      15.343519717597838,
+      17.338862065413267,
+      19.331736630157565,
+      21.32147963445143,
+      23.307424340794928,
+      25.288702552403706,
+      27.263821512950063,
+      29.229934062024906,
+      31.181417032598695,
+      33.10652052074058,
+      34.977992871651004,
+      36.72113308383446,
+      38.07073395443433,
+      37.66314194109345,
+      34.438339926322676,
+      36.901677194068625,
+      39.070984725875356,
+      35.642843776586155,
+      37.39348509742794
+     ],
+     "Rw": 29,
+     "C": -1,
+     "Ctr": -5,
+     "STC": 29
+    },
+    {
+     "leaf_Rw_dB": 30,
+     "leaf_surface_mass": 8.306391011452476,
+     "label": "w = 1 mm",
+     "width_m": 0.001,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      11.212223750733436,
+      13.170474784932807,
+      15.11678585455645,
+      17.04760960377368,
+      18.958684484457553,
+      20.844844650556684,
+      22.69950465013288,
+      24.513747366978524,
+      26.2748490168738,
+      27.963581081641067,
+      29.548687487102697,
+      30.97498893614059,
+      32.136159117234186,
+      32.80555421102359,
+      32.423779472383046,
+      29.02095670794275,
+      20.224266119336196,
+      23.265772266305085,
+      26.78158221784967,
+      22.23082853039426,
+      24.33605820119871
+     ],
+     "Rw": 28,
+     "C": -1,
+     "Ctr": -4,
+     "STC": 24
+    },
+    {
+     "leaf_Rw_dB": 30,
+     "leaf_surface_mass": 8.306391011452476,
+     "label": "w = 2 mm",
+     "width_m": 0.002,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      10.823210957556906,
+      12.677258309567783,
+      14.495569614958248,
+      16.271166564661044,
+      17.99630073697895,
+      19.66239024582077,
+      21.259722462413183,
+      22.776672456272852,
+      24.197969949208073,
+      25.50120545986558,
+      26.65003188812975,
+      27.58068581305057,
+      28.173238386862643,
+      28.18102404713403,
+      27.00546041019427,
+      22.382872178858424,
+      14.96670986073614,
+      18.309546227660874,
+      21.079610028019346,
+      17.393467545565652,
+      19.506620880343725
+     ],
+     "Rw": 25,
+     "C": -1,
+     "Ctr": -3,
+     "STC": 19
+    },
+    {
+     "leaf_Rw_dB": 30,
+     "leaf_surface_mass": 8.306391011452476,
+     "label": "w = 3 mm",
+     "width_m": 0.003,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      10.327096819939218,
+      12.065212803342561,
+      13.74814110462266,
+      15.368751148583383,
+      16.920229552794023,
+      18.396060833392024,
+      19.78954376292005,
+      21.09254676639714,
+      22.293081176602545,
+      23.37097365567455,
+      24.290159109150842,
+      24.98411272009951,
+      25.325112199165044,
+      25.047410773927346,
+      23.491866102513104,
+      18.17962186132476,
+      12.953364957466482,
+      16.305399442953124,
+      18.312966349806107,
+      15.3968540561809,
+      17.324732610244972
+     ],
+     "Rw": 23,
+     "C": -1,
+     "Ctr": -2,
+     "STC": 17
+    },
+    {
+     "leaf_Rw_dB": 30,
+     "leaf_surface_mass": 8.306391011452476,
+     "label": "reference clearances",
+     "width_m": null,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      10.101664112201528,
+      11.77745995120902,
+      13.385462957845304,
+      14.917842330397814,
+      16.367520814510303,
+      17.728004754514398,
+      18.992519327275307,
+      20.152131535350406,
+      21.192388077900755,
+      22.087588512439243,
+      22.79073260811559,
+      23.214349783601524,
+      23.189490872030966,
+      22.36736597039006,
+      20.04820513032098,
+      16.688417490949618,
+      13.860765466265184,
+      16.62698031726746,
+      17.97484325329758,
+      16.144763919524266,
+      17.7283563766346
+     ],
+     "Rw": 21,
+     "C": -1,
+     "Ctr": -1,
+     "STC": 18
+    },
+    {
+     "leaf_Rw_dB": 40,
+     "leaf_surface_mass": 26.267114732139596,
+     "label": "w = 0 mm",
+     "width_m": 0.0,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      21.35,
+      23.35,
+      25.35,
+      27.35,
+      29.350000000000005,
+      31.35000000000001,
+      33.35,
+      35.35,
+      37.35,
+      39.35,
+      41.349999999999994,
+      43.35,
+      45.35,
+      47.35,
+      49.35000000000001,
+      51.349999999999994,
+      53.35,
+      55.35,
+      57.35,
+      59.35000000000001,
+      61.35000000000001
+     ],
+     "Rw": 40,
+     "C": -2,
+     "Ctr": -6,
+     "STC": 39
+    },
+    {
+     "leaf_Rw_dB": 40,
+     "leaf_surface_mass": 26.267114732139596,
+     "label": "w = 0.1 mm",
+     "width_m": 0.0001,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      21.34996889094387,
+      23.349937945691373,
+      25.349876235469225,
+      27.3497532107729,
+      29.34950806166606,
+      31.349019895497232,
+      33.34804881286087,
+      35.346119956754144,
+      37.3422962830245,
+      39.33473379123677,
+      41.319803170599215,
+      43.29030155721589,
+      45.231611105302264,
+      47.11331391613264,
+      48.87626657094151,
+      50.45857418150896,
+      51.94371390139209,
+      53.4079442669797,
+      54.43630364463022,
+      55.09168694439058,
+      55.91999213627864
+     ],
+     "Rw": 39,
+     "C": -1,
+     "Ctr": -5,
+     "STC": 39
+    },
+    {
+     "leaf_Rw_dB": 40,
+     "leaf_surface_mass": 26.267114732139596,
+     "label": "w = 0.3 mm",
+     "width_m": 0.0003,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      21.330476712421973,
+      23.313943554690194,
+      25.285628234154096,
+      27.23988554767171,
+      29.17073305261862,
+      31.072889680199104,
+      32.94193539467966,
+      34.772793832317596,
+      36.55668522865271,
+      38.27681787833259,
+      39.90173968198916,
+      41.372659465312566,
+      42.57543290366157,
+      43.27081379940339,
+      42.89049378193356,
+      39.77499170439949,
+      34.972007722248016,
+      37.49975148587531,
+      39.6946251182108,
+      35.812578339535634,
+      37.55357173208781
+     ],
+     "Rw": 39,
+     "C": -2,
+     "Ctr": -5,
+     "STC": 38
+    },
+    {
+     "leaf_Rw_dB": 40,
+     "leaf_surface_mass": 26.267114732139596,
+     "label": "w = 1 mm",
+     "width_m": 0.001,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      20.13661040621092,
+      21.820897568912198,
+      23.441991797680327,
+      24.991958093108035,
+      26.465545022312615,
+      27.860118035273324,
+      29.17393647380141,
+      30.403691771889054,
+      31.541894555574387,
+      32.57325239564393,
+      33.46818372538914,
+      34.17058638585325,
+      34.57281421022743,
+      34.45550539382567,
+      33.2997005461123,
+      29.255818661673683,
+      20.24333857906956,
+      23.290028103824085,
+      26.81600970140851,
+      22.238422858121286,
+      24.343838954047563
+     ],
+     "Rw": 32,
+     "C": 0,
+     "Ctr": -2,
+     "STC": 24
+    },
+    {
+     "leaf_Rw_dB": 40,
+     "leaf_surface_mass": 26.267114732139596,
+     "label": "w = 2 mm",
+     "width_m": 0.002,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      17.75238660440716,
+      19.07600801223191,
+      20.333557164518467,
+      21.52952348999579,
+      22.66850898330864,
+      23.754117966737788,
+      24.78764610118704,
+      25.76646719508772,
+      26.68172664419724,
+      27.514634985950586,
+      28.22994626592739,
+      28.76343160880377,
+      28.995094160680033,
+      28.682147212202807,
+      27.239462885916616,
+      22.4327382273896,
+      14.972385065506135,
+      18.317279584566744,
+      21.088845296067884,
+      17.39595925935158,
+      19.509178387030236
+     ],
+     "Rw": 27,
+     "C": -1,
+     "Ctr": -1,
+     "STC": 19
+    },
+    {
+     "leaf_Rw_dB": 40,
+     "leaf_surface_mass": 26.267114732139596,
+     "label": "w = 3 mm",
+     "width_m": 0.003,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      15.720150963930555,
+      16.87376574297194,
+      17.977607569217927,
+      19.03728678168575,
+      20.057066800269844,
+      21.039097628518448,
+      21.982466815165992,
+      22.881826503198212,
+      23.72518394490452,
+      24.490101295980857,
+      25.13677427338825,
+      25.594491837534072,
+      25.732244577703277,
+      25.283747462420337,
+      23.594510570049646,
+      18.19849884125093,
+      12.956933918056317,
+      16.310272599916026,
+      18.31784800966727,
+      15.398427281347926,
+      17.326279920646392
+     ],
+     "Rw": 24,
+     "C": -1,
+     "Ctr": -1,
+     "STC": 17
+    },
+    {
+     "leaf_Rw_dB": 40,
+     "leaf_surface_mass": 26.267114732139596,
+     "label": "reference clearances",
+     "width_m": null,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      14.985015155701245,
+      16.055685166668756,
+      17.076280075031466,
+      18.0521526295508,
+      18.986789679052826,
+      19.880973177527807,
+      20.731675269982336,
+      21.530394719513634,
+      22.260389751240687,
+      22.89181148704238,
+      23.37266402218349,
+      23.610747307157606,
+      23.43391252398602,
+      22.493271112136014,
+      20.094353109662805,
+      16.701799999311866,
+      13.865164155529296,
+      16.632228237461756,
+      17.979359076364815,
+      16.146632865107943,
+      17.730054414449018
+     ],
+     "Rw": 22,
+     "C": -1,
+     "Ctr": -1,
+     "STC": 18
+    },
+    {
+     "leaf_Rw_dB": 50,
+     "leaf_surface_mass": 83.06391011452477,
+     "label": "w = 0 mm",
+     "width_m": 0.0,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      31.35,
+      33.35,
+      35.35,
+      37.35,
+      39.35,
+      41.349999999999994,
+      43.35,
+      45.35,
+      47.35,
+      49.35000000000001,
+      51.349999999999994,
+      53.35,
+      55.35000000000001,
+      57.349999999999994,
+      59.35000000000001,
+      61.35000000000001,
+      63.35,
+      65.35,
+      67.35000000000001,
+      69.35000000000001,
+      71.35000000000001
+     ],
+     "Rw": 50,
+     "C": -2,
+     "Ctr": -6,
+     "STC": 49
+    },
+    {
+     "leaf_Rw_dB": 50,
+     "leaf_surface_mass": 83.06391011452477,
+     "label": "w = 0.1 mm",
+     "width_m": 0.0001,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      31.349688919465937,
+      33.349379496810094,
+      35.34876251337956,
+      37.347532738576405,
+      39.34508312241273,
+      41.34020889420344,
+      43.33052746481635,
+      45.311354682116125,
+      47.27357094239659,
+      49.19970031379664,
+      51.05708344381451,
+      52.78701350962287,
+      54.2903020053281,
+      55.418436536632505,
+      56.020510836493635,
+      56.19335046537074,
+      56.51607359724683,
+      57.12905355469245,
+      57.1133462761106,
+      56.88052838387612,
+      57.21463957375907
+     ],
+     "Rw": 49,
+     "C": -1,
+     "Ctr": -5,
+     "STC": 49
+    },
+    {
+     "leaf_Rw_dB": 50,
+     "leaf_surface_mass": 83.06391011452477,
+     "label": "w = 0.3 mm",
+     "width_m": 0.0003,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      31.158607587272282,
+      33.00223743814171,
+      34.745569967985894,
+      36.35737434716993,
+      37.822790758434344,
+      39.15188504134176,
+      40.372040764608805,
+      41.50927447411892,
+      42.57278132487977,
+      43.54851904566067,
+      44.396854884730615,
+      45.04638807055259,
+      45.374674139897806,
+      45.15387579994909,
+      43.87793997068184,
+      40.05585399039957,
+      35.02916642896392,
+      37.56435080365676,
+      39.76221229548022,
+      35.82992243162167,
+      37.56990979790041
+     ],
+     "Rw": 43,
+     "C": 0,
+     "Ctr": -2,
+     "STC": 39
+    },
+    {
+     "leaf_Rw_dB": 50,
+     "leaf_surface_mass": 83.06391011452477,
+     "label": "w = 1 mm",
+     "width_m": 0.001,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      25.09350859244531,
+      26.173004944903937,
+      27.209688031129666,
+      28.206079596147756,
+      29.167665552740495,
+      30.100032287310242,
+      31.005305661568357,
+      31.879778796990852,
+      32.712568394556136,
+      33.48329079046013,
+      34.15653179888231,
+      34.67043465449227,
+      34.91258499093935,
+      34.661005402801024,
+      33.397851649903025,
+      29.280018815845075,
+      20.245250439867284,
+      23.29246115519155,
+      26.81946750777613,
+      22.23918302179893,
+      24.344617796575434
+     ],
+     "Rw": 33,
+     "C": -1,
+     "Ctr": -1,
+     "STC": 24
+    },
+    {
+     "leaf_Rw_dB": 50,
+     "leaf_surface_mass": 83.06391011452477,
+     "label": "w = 2 mm",
+     "width_m": 0.002,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      19.92107355395386,
+      20.85687997908705,
+      21.78157392680026,
+      22.696377032898546,
+      23.60105673698723,
+      24.493526831775192,
+      25.369135130927866,
+      26.219498503568257,
+      27.03048173250188,
+      27.778647224852552,
+      28.4248087075248,
+      28.901551967266613,
+      29.08652650038466,
+      28.735592703794154,
+      27.263571819378583,
+      22.437756468585974,
+      14.972952994084928,
+      18.318053678178263,
+      21.089769903925557,
+      17.39620850937576,
+      19.509434220553032
+     ],
+     "Rw": 27,
+     "C": -1,
+     "Ctr": -1,
+     "STC": 19
+    },
+    {
+     "leaf_Rw_dB": 50,
+     "leaf_surface_mass": 83.06391011452477,
+     "label": "w = 3 mm",
+     "width_m": 0.003,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      16.947490207751482,
+      17.856951708297657,
+      18.75979360110773,
+      19.65574674684393,
+      20.543268902305574,
+      21.419110848235707,
+      22.27754976290392,
+      23.10908645972296,
+      23.898232880339844,
+      24.619669746878973,
+      25.231271825457053,
+      25.660526743874822,
+      25.7751383460242,
+      25.308104184119998,
+      23.604909717385357,
+      18.200391059873564,
+      12.95729097547856,
+      16.31076021649288,
+      18.31833647758508,
+      15.398584635213586,
+      17.32643468201114
+     ],
+     "Rw": 24,
+     "C": -1,
+     "Ctr": -1,
+     "STC": 17
+    },
+    {
+     "leaf_Rw_dB": 50,
+     "leaf_surface_mass": 83.06391011452477,
+     "label": "reference clearances",
+     "width_m": null,
+     "band_hz": [
+      100.0,
+      125.0,
+      160.0,
+      200.0,
+      250.0,
+      315.0,
+      400.0,
+      500.0,
+      630.0,
+      800.0,
+      1000.0,
+      1250.0,
+      1600.0,
+      2000.0,
+      2500.0,
+      3150.0,
+      4000.0,
+      5000.0,
+      6300.0,
+      8000.0,
+      10000.0
+     ],
+     "R_dB": [
+      15.99692513710976,
+      16.853446503980848,
+      17.70073875376176,
+      18.537772970235498,
+      19.362050959314033,
+      20.16900888472541,
+      20.951013898432024,
+      21.695707221573816,
+      22.38318773263613,
+      22.981072824978263,
+      23.435386844165897,
+      23.652452018379336,
+      23.459128644366483,
+      22.506064732398414,
+      20.098994992827958,
+      16.703140521000797,
+      13.865604269588223,
+      16.632753378430845,
+      17.979810917036062,
+      16.146819803909505,
+      17.730224254751324
+     ],
+     "Rw": 22,
+     "C": -1,
+     "Ctr": 0,
+     "STC": 18
+    }
+   ],
+   "gap_length_m": 6.0,
+   "area_m2": 1.8900000000000001,
+   "reference_clearances": [
+    {
+     "width_m": 0.002,
+     "length_m": 5.1000000000000005,
+     "mount": "mid"
+    },
+    {
+     "width_m": 0.005,
+     "length_m": 0.9,
+     "mount": "edge"
+    }
+   ],
+   "leaf_model": "MassLawLeaf (field-incidence mass law, no coincidence dip), the lightest leaf with this R_w",
+   "note": "The floor gap uses the mirror rule (mount 'edge'), which work package WP6 still has to confirm with level 2."
+  },
+  "headline": {
+   "breach_40dB_4kHz_lossless_m": 2.413523865416015e-06,
+   "breach_40dB_4kHz_real_air_m": 0.00016117912155306306,
+   "breach_40dB_4kHz_ratio_real_over_lossless": 66.78165642471528,
+   "breach_40dB_4kHz_real_air_over_delta_v": 4.655869380628177,
+   "real_air_breach_over_delta_v_by_leaf_R": {
+    "20": {
+     "min": 4.769575783843799,
+     "max": 57.358153213391546
+    },
+    "30": {
+     "min": 2.0964340810752176,
+     "max": 17.822247487548072
+    },
+    "40": {
+     "min": 1.3107505055792972,
+     "max": 7.826826111616388
+    },
+    "50": {
+     "min": 0.878211605661477,
+     "max": 4.82258046727196
+    }
+   },
+   "door_Rw40_2mm_gap_R_4kHz_dB": 14.972385065506135,
+   "door_Rw40_sealed_R_4kHz_dB": 53.35,
+   "door_Rw40_2mm_gap_Rw_STC": [
+    27,
+    19
+   ],
+   "door_Rw40_sealed_Rw_STC": [
+    40,
+    39
+   ]
+  }
+ }
+}
