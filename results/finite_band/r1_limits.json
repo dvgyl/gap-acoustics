@@ -1,0 +1,183 @@
+{
+  "slit": {
+    "scale": 5.032573661878727,
+    "resistive": [
+      {
+        "rt": 1.7,
+        "rr": 0.85,
+        "mt": 0.9,
+        "mr": 0.6,
+        "coefficient": -0.37448221903975376,
+        "prediction": -15.128169635157025,
+        "cutoffs": [
+          {
+            "cutoff": 0.001,
+            "raw": -287.56149985004265,
+            "regularized": -13.923501640630347
+          },
+          {
+            "cutoff": 1e-05,
+            "raw": -436.57727823433487,
+            "regularized": -15.102773667494871
+          },
+          {
+            "cutoff": 1e-07,
+            "raw": -584.4427259793575,
+            "regularized": -15.127734630341722
+          }
+        ]
+      },
+      {
+        "rt": 1.0,
+        "rr": 1.0,
+        "mt": 0.9,
+        "mr": 0.6,
+        "coefficient": 0.0,
+        "prediction": 25.71788837976694,
+        "cutoffs": [
+          {
+            "cutoff": 0.001,
+            "raw": 25.606423546010788,
+            "regularized": 25.60644567429102
+          },
+          {
+            "cutoff": 1e-05,
+            "raw": 25.716271305119776,
+            "regularized": 25.716293433400008
+          },
+          {
+            "cutoff": 1e-07,
+            "raw": 25.717846028755382,
+            "regularized": 25.717868157035614
+          }
+        ]
+      }
+    ],
+    "matched_ideal": 1.1241393535708852e-05,
+    "ideal_unequal_mass_leading_term": [
+      [
+        1e-07,
+        3.8120489917936218,
+        4.093129061525523
+      ],
+      [
+        5.817091329374358e-07,
+        3.7804986369161164,
+        4.093129061525523
+      ],
+      [
+        3.3838551534282333e-06,
+        3.741122461050662,
+        4.093129061525523
+      ]
+    ]
+  },
+  "networks": {
+    "weak_peak": [
+      {
+        "storage_s": 0.01,
+        "minimum_db": -5.820569140165752,
+        "trough_hz": 241.48380128536223,
+        "min_band_db": 5.870774953449903,
+        "area_db_m": 6.871769757475756
+      },
+      {
+        "storage_s": 0.1,
+        "minimum_db": -1.3622221179517835,
+        "trough_hz": 59.42177188495825,
+        "min_band_db": 10.49062996792717,
+        "area_db_m": 7.9628144551748585
+      },
+      {
+        "storage_s": 1.0,
+        "minimum_db": -0.19812115665079555,
+        "trough_hz": 11.989924837478311,
+        "min_band_db": 10.71590103504075,
+        "area_db_m": 8.014021229314979
+      },
+      {
+        "storage_s": 10.0,
+        "minimum_db": -0.022886505451550465,
+        "trough_hz": 2.2210622535051443,
+        "min_band_db": 10.735213798789136,
+        "area_db_m": 8.018432905369078
+      },
+      {
+        "storage_s": 100.0,
+        "minimum_db": -0.0024054498870397342,
+        "trough_hz": 0.40028697139264385,
+        "min_band_db": 10.73711282465126,
+        "area_db_m": 8.018866967663863
+      }
+    ],
+    "branches": [
+      {
+        "family": "damped",
+        "low_frequency_curvature_ratio": 1.0000000059648502,
+        "trough_db": -18.370073956635764,
+        "full_grid_area": 5.005456700861715e-07
+      },
+      {
+        "family": "two",
+        "low_frequency_curvature_ratio": 1.0000000078367124,
+        "trough_db": -30.086417478735015,
+        "full_grid_area": 1.2797268643464757e-06
+      },
+      {
+        "family": "broadband",
+        "low_frequency_curvature_ratio": 1.000000012362924,
+        "trough_db": -22.100390018183703,
+        "full_grid_area": 9.962703622694492e-07
+      }
+    ],
+    "hydraulic": [
+      {
+        "branches": 1,
+        "through_resistance": 0.12,
+        "min_band_db": -3.801839465695487,
+        "area_db_m": 2.104668051020248
+      },
+      {
+        "branches": 10,
+        "through_resistance": 0.12,
+        "min_band_db": 12.51510548744828,
+        "area_db_m": 11.947488582093136
+      },
+      {
+        "branches": 100,
+        "through_resistance": 0.12,
+        "min_band_db": 33.81249381943391,
+        "area_db_m": 22.37140554791311
+      },
+      {
+        "branches": 1000,
+        "through_resistance": 0.12,
+        "min_band_db": 53.93887552690854,
+        "area_db_m": 32.680947890649826
+      },
+      {
+        "branches": 10000,
+        "through_resistance": 0.12,
+        "min_band_db": 73.95146953558755,
+        "area_db_m": 42.979163412454426
+      }
+    ],
+    "above_stop": {
+      "stop_min_db": 6.801411011024953,
+      "gain_above_db": -34.8818278166522,
+      "resonance_hz": 600.0,
+      "stop_hz": [
+        500,
+        575
+      ]
+    }
+  },
+  "global_power": {
+    "vector_power_integral": -22.30144056245115,
+    "analytic_integral": -22.301442722304554,
+    "curvature_moment": 0.8172760638773766,
+    "curvature_budget": -22.301442722304532,
+    "active_integral": 57.1508565542952,
+    "active_exact": 57.15086306614876
+  }
+}

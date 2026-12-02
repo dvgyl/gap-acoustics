@@ -1,0 +1,12 @@
+{
+  "band_hz": [
+    600,
+    950
+  ],
+  "num_intervals": 350,
+  "inverse_gain_upper_rounded_up": 0.7418056,
+  "worst_bin_start_hz": 600,
+  "sufficient_branch_resistance_normalized": 12,
+  "certified_inverse_gain_less_than": "371/500",
+  "arithmetic": "exact rational with upper square roots"
+}

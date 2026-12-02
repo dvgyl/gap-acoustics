@@ -1,0 +1,75 @@
+{
+  "r": 40000.0,
+  "allocated_volume_m3": 0.00013,
+  "branch_compliance": 1.2830002467308165e-09,
+  "branch_resistance": 20000.0,
+  "branch_inertance": 10.0,
+  "rows": [
+    {
+      "node_inertance": 0.0,
+      "full_identity": 0.3775100648849319,
+      "full_quadrature": 0.37751006488493244,
+      "band_area": 0.0347622561534413,
+      "host_bound": 0.37751010194451434,
+      "comparison_resistance": 10000.000981684621
+    },
+    {
+      "node_inertance": 1.0,
+      "full_identity": 0.3775100648849319,
+      "full_quadrature": 0.3775100630995924,
+      "band_area": -0.03811602752906441,
+      "host_bound": 0.6927324980782543,
+      "comparison_resistance": 13569.724760145287
+    },
+    {
+      "node_inertance": 10.0,
+      "full_identity": 0.3775100648849319,
+      "full_quadrature": 0.3775100519009902,
+      "band_area": -0.8480020810984371,
+      "host_bound": 2.2753824991657945,
+      "comparison_resistance": 32900.86363002147
+    },
+    {
+      "node_inertance": 100.0,
+      "full_identity": 0.3775100648849319,
+      "full_quadrature": 0.37751001996803346,
+      "band_area": 1.8957077603162156,
+      "host_bound": 5.983888517425634,
+      "comparison_resistance": 47966.94497124427
+    },
+    {
+      "node_inertance": 1000.0,
+      "full_identity": 0.3775100648849319,
+      "full_quadrature": 0.3775099784374891,
+      "band_area": 6.647376372982365,
+      "host_bound": 10.188620154828108,
+      "comparison_resistance": 48486.194987378345
+    },
+    {
+      "node_inertance": 10000.0,
+      "full_identity": 0.3775100648849319,
+      "full_quadrature": 0.37750993549477485,
+      "band_area": 10.907909025136272,
+      "host_bound": 14.403643936347077,
+      "comparison_resistance": 48491.56892191668
+    },
+    {
+      "node_inertance": 100000.0,
+      "full_identity": 0.3775100648849319,
+      "full_quadrature": 0.37750989259639667,
+      "band_area": 15.127513533913683,
+      "host_bound": 18.61877242889168,
+      "comparison_resistance": 48491.62267979838
+    }
+  ],
+  "viscous_bore": {
+    "critical_normalized": 6.758320738807908,
+    "frequency_hz": 600.0,
+    "critical_pa_s_m3": 3951512.075230133,
+    "original_normalized": 0.017472216058213537,
+    "increased_normalized": 6.893487153584066,
+    "grid_min_il_db": 0.00018686566967772788,
+    "grid_max_il_db": 0.021049407676138672,
+    "steady_branch_flow": 0
+  }
+}

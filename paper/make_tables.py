@@ -3,6 +3,7 @@
 Run from the project root: python paper/make_tables.py
 numbers.tex belongs to make_figures.py. This script adds the values that main.tex
 needs and numbers.tex does not hold. No value is typed by hand.
+The finite-band values come from results/finite_band/*.json.
 """
 import json
 import math
@@ -10,6 +11,9 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parent
 RESULTS = OUT.parent / "results"
+
+# The hexagonal array that the text quotes as the meter-scale example.
+METER_SCALE_N = 127
 
 SHORT_NAMES = {
     "Qu 2026 Helmholtz": r"Helmholtz \cite{Qu2026}",
@@ -32,6 +36,94 @@ def sci(value, digits=1):
     exponent = math.floor(math.log10(abs(value)))
     mantissa = value / 10 ** exponent
     return f"{mantissa:.{digits}f}\\times10^{{{exponent}}}"
+
+
+def sci_up(value, digits=1):
+    """LaTeX form of |value| as m x 10^e, with the mantissa rounded up."""
+    exponent = math.floor(math.log10(abs(value)))
+    mantissa = math.ceil(abs(value) / 10 ** exponent * 10 ** digits) / 10 ** digits
+    return f"{mantissa:.{digits}f}\\times10^{{{exponent}}}"
+
+
+def floor_to(value, digits):
+    """Round value down, so that an 'at least' statement stays true."""
+    return f"{math.floor(value * 10 ** digits) / 10 ** digits:.{digits}f}"
+
+
+def finite_band_macros():
+    """Macros for the finite-band, nested-domain, array-size, and limit results."""
+    def fb(name):
+        return load(f"finite_band/{name}.json")
+
+    domain = max((r for r in fb("r1_domain") if r["n"] == 1), key=lambda r: r["refine"])
+
+    field = fb("r1_field")
+    three = field["3"]["bands"][0]
+    f1, f2 = three["band_hz"]
+    c0 = fb("r2_arrays")["air"]["c0"]
+    band_width_m = c0 * (1 / f1 - 1 / f2)
+    zeros = {n: field[n]["zeros_hz"][0][0] for n in ("2", "3")}
+
+    strict = fb("r2_strict_band")
+    num, den = map(int, strict["certified_inverse_gain_less_than"].split("/"))
+    assert strict["inverse_gain_upper_rounded_up"] < num / den
+    assert strict["band_hz"] == [f1, f2]
+
+    window = fb("r2_window")
+    assert window["band_hz"] == [f1, f2]
+
+    cross = fb("r2_array_crossover")
+    rows = cross["rows"]
+    mid = next(r for r in rows if r["n"] == METER_SCALE_N)
+    mid_band = next(g for g in fb("r2_arrays")["geometry"] if g["n"] == mid["n"])["subband"][1]
+    half = {c["observable"]: c["first_at_or_above"] for c in cross["first_crossings"]
+            if c["denominator"] == "periodic_audio"}
+    below, above = [r for r in rows if r["D"] <= 1.0][-1], [r for r in rows if r["D"] > 1.0][0]
+    arch_share = below["audio_percent"][1] + (above["audio_percent"][1] - below["audio_percent"][1]) * (
+        1.0 - below["D"]) / (above["D"] - below["D"])
+    solver_err = max(max(r["direct_vs_fft_max_db"]) for r in fb("r2_solver_check"))
+
+    limits = fb("r1_limits")
+    peaks = [r for r in limits["networks"]["weak_peak"] if r["storage_s"] >= 0.1]
+    slit = limits["slit"]["resistive"][0]
+
+    return {
+        "DomStaticGain": f"{domain['static_gain_db']:.5f}",
+        "DomCertGain": f"{domain['certified_gain_db']:.5f}",
+        "DomCertPct": f"{domain['certified_gain_db'] / domain['static_gain_db'] * 100:.0f}",
+        "BandLoHz": f"{f1}",
+        "BandHiHz": f"{f2}",
+        "BandThreeUpper": f"{three['power_upper']:.4f}",
+        "BandThreeDirect": f"{three['power_direct']:.4f}",
+        "BandThreePeak": floor_to(-three["power_upper"] / band_width_m, 2),
+        "BandThreeErr": sci_up(three["power_error"], 0),
+        "ZeroTwoHz": f"{zeros['2']:.0f}",
+        "ZeroThreeHz": f"{zeros['3']:.0f}",
+        "BandStrictGain": f"{num / den:.3f}",
+        "BandStrictDb": floor_to(-20 * math.log10(num / den), 2),
+        "BandStrictIntervals": f"{strict['num_intervals']}",
+        "BandBranchRes": f"{strict['sufficient_branch_resistance_normalized']}",
+        "BandFemArea": f"{window['quadrature'][-1]['area'][1]:.4f}",
+        "ArrNmax": f"{rows[-1]['n']}",
+        "ArrDmax": f"{rows[-1]['D']:.2f}",
+        "ArrMidN": f"{mid['n']}",
+        "ArrMidD": f"{mid['D']:.2f}",
+        "ArrMidFluxPct": f"{mid['audio_percent'][0]:.1f}",
+        "ArrMidPowerPct": f"{mid['audio_percent'][1]:.1f}",
+        "ArrMidBand": f"{mid_band:.3f}",
+        "ArrHalfPowerN": f"{half['power']['n']}",
+        "ArrHalfPowerD": f"{half['power']['D']:.2f}",
+        "ArrHalfFluxN": f"{half['flux']['n']}",
+        "ArrHalfFluxD": f"{half['flux']['D']:.2f}",
+        "ArrArchMaxPct": f"{math.ceil(arch_share)}",
+        "ArrSolverErr": sci_up(solver_err, 0),
+        "ExtSignedMax": sci_up(max(abs(row[1]) for row in fb("r1_exterior")["shells"])),
+        "LimStopFloor": floor_to(min(r["min_band_db"] for r in peaks), 1),
+        "LimPeakHi": f"{max(-r['minimum_db'] for r in peaks):.2f}",
+        "LimPeakLo": f"{min(-r['minimum_db'] for r in peaks):.4f}",
+        "SlitFpPred": f"{slit['prediction']:.4f}",
+        "SlitFpQuad": f"{slit['cutoffs'][-1]['regularized']:.4f}",
+    }
 
 
 def device_rows(table):
@@ -118,6 +210,7 @@ def main():
         "DiscNineteenRedPct": f"{discs[19]['audio_reduction_vs_periodic_audio_pct']:.1f}",
         "DiscFullAxisMax": sci(max(abs(d["on_axis"]["integral_db_m"]) for d in data["discs"]), 0),
         "DiscPeriodicDC": f"{data['periodic']['full_axis_from_dc_db_m']:.3f}",
+        "DiscNmax": f"{max(discs)}",
         "DiscOneMinIL": f"{discs[1]['on_axis']['min_il_db']:.1f}",
         "DiscOneFpay": f"{discs[1]['on_axis']['f_pay_hz']:.0f}",
         "DiscThirtySevenMinIL": f"{discs[37]['on_axis']['min_il_db']:.1f}",
@@ -158,6 +251,7 @@ def main():
         "ENineteenWangMax": f"{max(wang_shares):.1f}",
         "ENineteenTolPct": f"{(dev['inputs']['T45_tolerance'] - 1) * 100:.0f}",
     }
+    macros.update(finite_band_macros())
     lines = ["% Auto-generated from results/*.json by paper/make_tables.py. DO NOT HAND-EDIT."]
     lines += [f"\\newcommand{{\\{k}}}{{{v}}}" for k, v in macros.items()]
     (OUT / "numbers_extra.tex").write_text("\n".join(lines) + "\n")

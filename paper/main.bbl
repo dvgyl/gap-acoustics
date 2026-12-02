@@ -6,7 +6,7 @@
 %Control: page (0) single
 %Control: year (1) truncated
 %Control: production of eprint (0) enabled
-\begin{thebibliography}{36}%
+\begin{thebibliography}{38}%
 \makeatletter
 \providecommand \@ifxundefined [1]{%
  \@ifx{#1\undefined}
@@ -252,6 +252,32 @@
    {journal} {\bibinfo  {journal} {J. Phys. A: Math. Theor.}\ }\textbf
   {\bibinfo {volume} {44}},\ \bibinfo {pages} {145205} (\bibinfo {year}
   {2011})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Han}\ \emph {et~al.}(2026)\citenamefont {Han},
+  \citenamefont {Zhao}, \citenamefont {Yang}, \citenamefont {Li}, \citenamefont
+  {Chen},\ and\ \citenamefont {Yang}}]{Han2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Han}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Zhao}}, \bibinfo
+  {author} {\bibfnamefont {S.}~\bibnamefont {Yang}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Li}}, \bibinfo {author} {\bibfnamefont
+  {H.}~\bibnamefont {Chen}},\ and\ \bibinfo {author} {\bibfnamefont
+  {Y.}~\bibnamefont {Yang}},\ }\href@noop {} {\bibinfo {title} {Causality sum
+  rules in conventional scattering matrices}} (\bibinfo {year} {2026}),\
+  \Eprint {https://arxiv.org/abs/2608.10427} {arXiv:2608.10427
+  [physics.optics]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Gustafsson}\ \emph {et~al.}(2009)\citenamefont
+  {Gustafsson}, \citenamefont {Sohl}, \citenamefont {Larsson},\ and\
+  \citenamefont {Sj{\"o}berg}}]{Gustafsson2009}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Gustafsson}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Sohl}},
+  \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Larsson}},\ and\ \bibinfo
+  {author} {\bibfnamefont {D.}~\bibnamefont {Sj{\"o}berg}},\ }\bibfield
+  {title} {\bibinfo {title} {Physical bounds on the all-spectrum transmission
+  through periodic arrays},\ }\href
+  {https://doi.org/10.1209/0295-5075/87/34002} {\bibfield  {journal} {\bibinfo
+  {journal} {EPL}\ }\textbf {\bibinfo {volume} {87}},\ \bibinfo {pages} {34002}
+  (\bibinfo {year} {2009})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Norris}(2018)}]{Norris2018}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~N.}\ \bibnamefont
@@ -322,32 +348,6 @@
   protection}} (\bibinfo {year} {2026}),\ \Eprint
   {https://arxiv.org/abs/2609.22395} {arXiv:2609.22395 [cs.SD]} \BibitemShut
   {NoStop}%
-\bibitem [{\citenamefont {Han}\ \emph {et~al.}(2026)\citenamefont {Han},
-  \citenamefont {Zhao}, \citenamefont {Yang}, \citenamefont {Li}, \citenamefont
-  {Chen},\ and\ \citenamefont {Yang}}]{Han2026}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
-  {Han}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Zhao}}, \bibinfo
-  {author} {\bibfnamefont {S.}~\bibnamefont {Yang}}, \bibinfo {author}
-  {\bibfnamefont {M.}~\bibnamefont {Li}}, \bibinfo {author} {\bibfnamefont
-  {H.}~\bibnamefont {Chen}},\ and\ \bibinfo {author} {\bibfnamefont
-  {Y.}~\bibnamefont {Yang}},\ }\href@noop {} {\bibinfo {title} {Causality sum
-  rules in conventional scattering matrices}} (\bibinfo {year} {2026}),\
-  \Eprint {https://arxiv.org/abs/2608.10427} {arXiv:2608.10427
-  [physics.optics]} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Gustafsson}\ \emph {et~al.}(2009)\citenamefont
-  {Gustafsson}, \citenamefont {Sohl}, \citenamefont {Larsson},\ and\
-  \citenamefont {Sj{\"o}berg}}]{Gustafsson2009}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
-  {Gustafsson}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Sohl}},
-  \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Larsson}},\ and\ \bibinfo
-  {author} {\bibfnamefont {D.}~\bibnamefont {Sj{\"o}berg}},\ }\bibfield
-  {title} {\bibinfo {title} {Physical bounds on the all-spectrum transmission
-  through periodic arrays},\ }\href
-  {https://doi.org/10.1209/0295-5075/87/34002} {\bibfield  {journal} {\bibinfo
-  {journal} {EPL}\ }\textbf {\bibinfo {volume} {87}},\ \bibinfo {pages} {34002}
-  (\bibinfo {year} {2009})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Tonon}\ \emph {et~al.}(2011)\citenamefont {Tonon},
   \citenamefont {Hirschberg}, \citenamefont {Golliard},\ and\ \citenamefont
   {Ziada}}]{Tonon2011}%
@@ -382,6 +382,23 @@
   Introduction to Its Physical Principles and Applications}}},\ \bibinfo
   {edition} {3rd}\ ed.\ (\bibinfo  {publisher} {Springer},\ \bibinfo {address}
   {Cham},\ \bibinfo {year} {2019})\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Stinson}(1991)}]{Stinson1991}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~R.}\ \bibnamefont
+  {Stinson}},\ }\bibfield  {title} {\bibinfo {title} {The propagation of plane
+  sound waves in narrow and wide circular tubes, and generalization to uniform
+  tubes of arbitrary cross-sectional shape},\ }\href
+  {https://doi.org/10.1121/1.400379} {\bibfield  {journal} {\bibinfo  {journal}
+  {J. Acoust. Soc. Am.}\ }\textbf {\bibinfo {volume} {89}},\ \bibinfo {pages}
+  {550} (\bibinfo {year} {1991})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Santal{\'o}}(2004)}]{Santalo2004}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~A.}\ \bibnamefont
+  {Santal{\'o}}},\ }\href {https://doi.org/10.1017/CBO9780511617331} {\emph
+  {\bibinfo {title} {Integral Geometry and Geometric Probability}}},\ \bibinfo
+  {edition} {2nd}\ ed.\ (\bibinfo  {publisher} {Cambridge University Press},\
+  \bibinfo {address} {Cambridge},\ \bibinfo {year} {2004})\BibitemShut
+  {NoStop}%
 \bibitem [{\citenamefont {Ringger}\ and\ \citenamefont
   {Hartmann}(1989)}]{Ringger1989}%
   \BibitemOpen

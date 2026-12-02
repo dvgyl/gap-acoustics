@@ -1,0 +1,101 @@
+[
+  {
+    "f_hz": 600,
+    "velocity_m_s": 1.0,
+    "relative_temperature": 0.0,
+    "boundary_power": 206.59769941291742,
+    "dissipated_power": 206.59769941291742,
+    "acoustic_decay_length_m": 151189.19864880812,
+    "thermal_decay_length_m": 0.00010630474218690008,
+    "relative_difference": 0.0
+  },
+  {
+    "f_hz": 600,
+    "velocity_m_s": 1.0,
+    "relative_temperature": {
+      "re": 0.0,
+      "im": 0.02
+    },
+    "boundary_power": 219.15652780599785,
+    "dissipated_power": 219.15652780599788,
+    "acoustic_decay_length_m": 151189.19864880812,
+    "thermal_decay_length_m": 0.00010630474218690008,
+    "relative_difference": 2.220446049250313e-16
+  },
+  {
+    "f_hz": 600,
+    "velocity_m_s": 0.0,
+    "relative_temperature": 0.02,
+    "boundary_power": 14.212428465703931,
+    "dissipated_power": 14.21242846570393,
+    "acoustic_decay_length_m": 151189.19864880812,
+    "thermal_decay_length_m": 0.00010630474218690008,
+    "relative_difference": 1.1102230246251565e-16
+  },
+  {
+    "f_hz": 775,
+    "velocity_m_s": 1.0,
+    "relative_temperature": 0.0,
+    "boundary_power": 206.59111173705705,
+    "dissipated_power": 206.591111737057,
+    "acoustic_decay_length_m": 90619.1242682351,
+    "thermal_decay_length_m": 9.35357011643161e-05,
+    "relative_difference": 2.220446049250313e-16
+  },
+  {
+    "f_hz": 775,
+    "velocity_m_s": 1.0,
+    "relative_temperature": {
+      "re": 0.0,
+      "im": 0.02
+    },
+    "boundary_power": 220.8648284965604,
+    "dissipated_power": 220.8648284965604,
+    "acoustic_decay_length_m": 90619.1242682351,
+    "thermal_decay_length_m": 9.35357011643161e-05,
+    "relative_difference": 0.0
+  },
+  {
+    "f_hz": 775,
+    "velocity_m_s": 0.0,
+    "relative_temperature": 0.02,
+    "boundary_power": 16.15263858616644,
+    "dissipated_power": 16.152638586166436,
+    "acoustic_decay_length_m": 90619.1242682351,
+    "thermal_decay_length_m": 9.35357011643161e-05,
+    "relative_difference": 2.220446049250313e-16
+  },
+  {
+    "f_hz": 950,
+    "velocity_m_s": 1.0,
+    "relative_temperature": 0.0,
+    "boundary_power": 206.58523461424477,
+    "dissipated_power": 206.58523461424483,
+    "acoustic_decay_length_m": 60308.15680183503,
+    "thermal_decay_length_m": 8.448243997679716e-05,
+    "relative_difference": 2.220446049250313e-16
+  },
+  {
+    "f_hz": 950,
+    "velocity_m_s": 1.0,
+    "relative_temperature": {
+      "re": 0.0,
+      "im": 0.02
+    },
+    "boundary_power": 222.38895617512463,
+    "dissipated_power": 222.38895617512463,
+    "acoustic_decay_length_m": 60308.15680183503,
+    "thermal_decay_length_m": 8.448243997679716e-05,
+    "relative_difference": 0.0
+  },
+  {
+    "f_hz": 950,
+    "velocity_m_s": 0.0,
+    "relative_temperature": 0.02,
+    "boundary_power": 17.883576849290183,
+    "dissipated_power": 17.883576849290183,
+    "acoustic_decay_length_m": 60308.15680183503,
+    "thermal_decay_length_m": 8.448243997679716e-05,
+    "relative_difference": 0.0
+  }
+]

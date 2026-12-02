@@ -1,0 +1,71 @@
+[
+  {
+    "ring": 6,
+    "frequencies": [
+      20.0,
+      120.0,
+      600.0,
+      800.0,
+      950.0,
+      1700.0,
+      3500.0,
+      6900.0,
+      11237.0,
+      16419.0,
+      20000.0
+    ],
+    "kernel_max_abs_error": 6.955255137645413e-15,
+    "independent_angular_kernel_max_abs_error": 4.1127904299703817e-10,
+    "spline_kernel_abs_error": 6.216306088027059e-08,
+    "direct_vs_fft_max_db": [
+      4.234847850170809e-08,
+      3.4875192511663045e-08
+    ]
+  },
+  {
+    "ring": 22,
+    "frequencies": [
+      20.0,
+      120.0,
+      600.0,
+      800.0,
+      950.0,
+      1700.0,
+      3500.0,
+      6900.0,
+      11237.0,
+      16419.0,
+      20000.0
+    ],
+    "kernel_max_abs_error": 6.955255137645413e-15,
+    "independent_angular_kernel_max_abs_error": 4.1127904299703817e-10,
+    "spline_kernel_abs_error": 6.216306088027059e-08,
+    "direct_vs_fft_max_db": [
+      4.084566640472076e-08,
+      3.810950133242841e-08
+    ]
+  },
+  {
+    "ring": 30,
+    "frequencies": [
+      20.0,
+      120.0,
+      600.0,
+      800.0,
+      950.0,
+      1700.0,
+      3500.0,
+      6900.0,
+      11237.0,
+      16419.0,
+      20000.0
+    ],
+    "kernel_max_abs_error": 6.955255137645413e-15,
+    "independent_angular_kernel_max_abs_error": 4.1127904299703817e-10,
+    "spline_kernel_abs_error": 6.216306088027059e-08,
+    "direct_vs_fft_max_db": [
+      4.125270081090093e-08,
+      3.905727652409041e-08
+    ]
+  }
+]

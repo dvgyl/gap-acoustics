@@ -157,37 +157,40 @@ def fig1_collapse(fwc):
 
 
 def fig2_arrays_resistance(fwc, dev):
-    """Fig. 2: Finite coupled tiled-window arrays (3D discs & 2D slits) + steady flow-resistance currency."""
+    """Fig. 2: Finite coupled tiled-window crossover to 6.8 m + steady flow-resistance currency."""
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.0, 2.75))
 
-    # Panel (a): 3D coupled hexagonal disc arrays (N=1,7,19,37 vs periodic)
-    discs = fwc["discs"]
-    ns = [r["n"] for r in discs]
-    q_full = [r["on_axis"]["integral_db_m"] for r in discs]
-    p_full = [r["power"]["integral_db_m"] for r in discs]
-    q_aud = [r["on_axis"]["audio_db_m"] for r in discs]
-    p_aud = [r["power"]["audio_db_m"] for r in discs]
-    per_aud = fwc["periodic"]["audio_db_m"]
-    per_dc = fwc["periodic"]["full_axis_from_dc_db_m"]
+    # Panel (a): 3D coupled hexagonal disc arrays from N=1 (0.03 m) to N=3,571 (6.83 m)
+    cx = json.loads((RESULTS / "finite_band" / "r2_array_crossover.json").read_text())
+    rows = cx["rows"]
+    Ds = np.array([r["D"] for r in rows])
+    pct_q = np.array([r["audio_percent"][0] for r in rows])
+    pct_p = np.array([r["audio_percent"][1] for r in rows])
 
-    xpos = np.arange(len(ns) + 1)
-    w = 0.28
-    ax1.bar(xpos[:-1] - w / 2, q_aud, width=w, color=C_BLUE, label="Finite array $\\mathrm{IL}_Q$ (audio)")
-    ax1.bar(xpos[:-1] + w / 2, p_aud, width=w, color=C_TEAL, alpha=0.85, label="Finite array $\\mathrm{IL}_P$ (audio)")
-    ax1.bar([xpos[-1]], [per_aud], width=0.42, color=C_GREY, alpha=0.85, label="Infinite periodic lattice (audio)")
-    ax1.axhline(per_dc, color=C_DARK, lw=0.85, ls=":", label=f"Periodic DC bound ({per_dc:.3f} dB$\\cdot$m)")
-    # Overlay full-axis IL_Q = 0.0000 markers
-    ax1.plot(xpos[:-1], q_full, "o-", color=C_VERM, ms=4.5, lw=1.0, label="Full-axis $\\int \\mathrm{IL}_Q\\,d\\lambda = 0$")
-    for i, (qa, red) in enumerate(zip(q_aud, [r["audio_reduction_vs_periodic_audio_pct"] for r in discs])):
-        ax1.text(xpos[i], max(qa, p_aud[i]) + 0.025, f"$-${red:.0f}%", ha="center", va="bottom",
-                 fontsize=6.8, color=C_VERM, fontweight="bold")
-    ax1.set_xticks(xpos)
-    ax1.set_xticklabels([f"$N={n}$" for n in ns] + ["$\\infty$"])
-    ax1.set_ylim(-0.04, 0.82)
-    ax1.set_ylabel("Wavelength integral (dB$\\cdot$m)")
-    ax1.set_xlabel("Coupled 3D hexagonal window array size $N$")
-    ax1.set_title("(a) Finite tiled-window collapse vs. periodic lattice", loc="left", pad=4)
-    ax1.legend(loc="upper left", frameon=True, framealpha=0.92, fontsize=6.4)
+    ax1.axvspan(0.30, 1.00, color=C_GOLD, alpha=0.18, label="Architectural windows (0.3–1.0 m)")
+    ax1.axhline(50.0, color=C_GREY, lw=0.85, ls="--")
+    ax1.plot(Ds, pct_p, "o-", color=C_TEAL, ms=2.6, lw=1.4, label="Total radiated power $\\mathrm{IL}_P$")
+    ax1.plot(Ds, pct_q, "s-", color=C_BLUE, ms=2.4, lw=1.35, label="Volume flux $\\mathrm{IL}_Q$")
+
+    # Highlight 50% crossing points from verified JSON
+    p50 = [c for c in cx["first_crossings"] if c["denominator"] == "periodic_audio" and c["observable"] == "power"][0]["first_at_or_above"]
+    q50 = [c for c in cx["first_crossings"] if c["denominator"] == "periodic_audio" and c["observable"] == "flux"][0]["first_at_or_above"]
+    ax1.scatter([p50["D"]], [p50["audio_percent"][1]], color=C_TEAL, s=38, edgecolor=C_DARK, linewidth=0.6, zorder=6)
+    ax1.scatter([q50["D"]], [q50["audio_percent"][0]], color=C_BLUE, s=38, edgecolor=C_DARK, linewidth=0.6, zorder=6)
+    ax1.annotate(f"50%: {p50['D']:.2f} m\n($N={p50['n']:,}$)", xy=(p50["D"], p50["audio_percent"][1]),
+                 xytext=(4.05, 60.5), fontsize=6.3, color=C_TEAL, fontweight="bold",
+                 arrowprops=dict(arrowstyle="->", color=C_TEAL, lw=0.75))
+    ax1.annotate(f"50%: {q50['D']:.2f} m\n($N={q50['n']:,}$)", xy=(q50["D"], q50["audio_percent"][0]),
+                 xytext=(4.75, 29.0), fontsize=6.4, color=C_BLUE, fontweight="bold",
+                 arrowprops=dict(arrowstyle="->", color=C_BLUE, lw=0.75))
+    ax1.text(0.65, 33.0, "<21%\nrecovered", ha="center", va="center", fontsize=6.1, color="#8A5A00",
+             bbox=dict(boxstyle="round,pad=0.18", facecolor="white", edgecolor="none", alpha=0.82))
+    ax1.set_xlim(0.0, 6.95)
+    ax1.set_ylim(0.0, 72.0)
+    ax1.set_xlabel("Coupled hexagonal window diameter $D$ (m)")
+    ax1.set_ylabel("Share of periodic audio-band budget (%)")
+    ax1.set_title("(a) Meter-scale finite-array recovery", loc="left", pad=4)
+    ax1.legend(loc="upper left", frameon=True, framealpha=0.92, fontsize=5.8)
 
     # Panel (b): Universal steady flow-resistance tradeoff (wall compliance survival vs DC airflow penalty)
     r_grid = np.geomspace(1e-6, 1e1, 300)
@@ -262,7 +265,7 @@ def fig3_payback_scales(fwc):
         ax1.loglog(a_vals, f_num[:, j], "o", color=col, ms=3.8,
                    label=f"$f_\\mathrm{{HR}}={fr_vals[j]:.0f}\\,$Hz (exact)")
         ax1.loglog(a_vals, f0[:, j], "-", color=col, lw=1.2)
-    ax1.plot([], [], "-", color=C_DARK, lw=1.2, label="Closed-form Eq. (7)")
+    ax1.plot([], [], "-", color=C_DARK, lw=1.2, label="Closed-form Eq. (8)")
     ax1.axvspan(0.10, 0.60, color=C_GREY, alpha=0.10)
     ax1.text(0.24, 1550.0, "Architectural\nwindows", ha="center", va="top", fontsize=6.8, color=C_GREY)
     ax1.set_xlim(0.013, 5.5)

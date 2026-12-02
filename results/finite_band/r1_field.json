@@ -1,0 +1,288 @@
+{
+  "1": {
+    "zeros_hz": [],
+    "public_solver_error": 5.326490938299823e-14,
+    "angular_bem_relative_error": 4.440892098500626e-16,
+    "bands": [
+      {
+        "band_hz": [
+          600,
+          950
+        ],
+        "order": 16,
+        "axis_direct": -0.5787935077687004,
+        "axis_arc": -0.578793482513299,
+        "zero_penalty": 0.0,
+        "axis_error": 2.5255401436830027e-08,
+        "power_direct": -0.5787489927987468,
+        "power_arc": -0.5787489463557421,
+        "bare_curvature": 8.820591328776298e-07,
+        "loaded_curvature": 9.032197267862269e-07,
+        "power_upper": -0.5787480642966093,
+        "power_error": 2.5282410720528503e-08
+      },
+      {
+        "band_hz": [
+          1050,
+          1320
+        ],
+        "order": 22,
+        "axis_direct": -0.618771318015801,
+        "axis_arc": -0.6187713180428922,
+        "zero_penalty": 0.0,
+        "axis_error": -2.709121815769322e-11,
+        "power_direct": -0.618612146133495,
+        "power_arc": -0.6186120795350706,
+        "bare_curvature": 4.1219164479327015e-07,
+        "loaded_curvature": 4.788115459325693e-07,
+        "power_upper": -0.6186116673434258,
+        "power_error": -2.147670929986134e-11
+      },
+      {
+        "band_hz": [
+          1050,
+          1320
+        ],
+        "order": 44,
+        "axis_direct": -0.618771318015801,
+        "axis_arc": -0.6187713180447264,
+        "zero_penalty": 0.0,
+        "axis_error": -2.892541761667644e-11,
+        "power_direct": -0.618612146133495,
+        "power_arc": -0.6186120795429988,
+        "bare_curvature": 4.121916447032707e-07,
+        "loaded_curvature": 4.788115458405387e-07,
+        "power_upper": -0.6186116673513541,
+        "power_error": -2.9404922941012046e-11
+      },
+      {
+        "band_hz": [
+          1620,
+          1850
+        ],
+        "order": 40,
+        "axis_direct": 0.3391790282662196,
+        "axis_arc": 0.3391790282690272,
+        "zero_penalty": 0.0,
+        "axis_error": 2.807587495823327e-12,
+        "power_direct": 0.33889669735674804,
+        "power_arc": 0.3388967489836377,
+        "bare_curvature": 2.635776279028877e-07,
+        "loaded_curvature": 3.152037998491944e-07,
+        "power_upper": 0.3388970125612656,
+        "power_error": 7.177036742689324e-13
+      },
+      {
+        "band_hz": [
+          1620,
+          1850
+        ],
+        "order": 80,
+        "axis_direct": 0.3391790282662196,
+        "axis_arc": 0.33917902826532265,
+        "zero_penalty": 0.0,
+        "axis_error": -8.96949181594664e-13,
+        "power_direct": 0.33889669735674804,
+        "power_arc": 0.33889674898302724,
+        "bare_curvature": 2.6357762790627475e-07,
+        "loaded_curvature": 3.1520379985565593e-07,
+        "power_upper": 0.33889701256065513,
+        "power_error": 1.0724754417879012e-13
+      }
+    ]
+  },
+  "2": {
+    "zeros_hz": [
+      [
+        1708.6525737845943,
+        -8.385850415034524
+      ]
+    ],
+    "public_solver_error": 7.70483744027683e-13,
+    "angular_bem_relative_error": 7.66053886991358e-14,
+    "bands": [
+      {
+        "band_hz": [
+          600,
+          950
+        ],
+        "order": 16,
+        "axis_direct": -0.24910201590693812,
+        "axis_arc": -0.24910200098882823,
+        "zero_penalty": 0.0,
+        "axis_error": 1.491810988629716e-08,
+        "power_direct": -0.25582562106834295,
+        "power_arc": -0.25587848710114364,
+        "bare_curvature": 0.0008324182013042574,
+        "loaded_curvature": 0.0007795314894995843,
+        "power_upper": -0.2550460688998394,
+        "power_error": 2.067900395363864e-08
+      },
+      {
+        "band_hz": [
+          1050,
+          1320
+        ],
+        "order": 22,
+        "axis_direct": -0.04189041151833363,
+        "axis_arc": -0.04189041148600467,
+        "zero_penalty": 0.0,
+        "axis_error": 3.2328958954330744e-11,
+        "power_direct": -0.016976017814240022,
+        "power_arc": -0.006720796194442659,
+        "bare_curvature": 0.0005183666394138999,
+        "loaded_curvature": 0.010779405031191626,
+        "power_upper": -0.00620242955502876,
+        "power_error": -5.816771980363816e-06
+      },
+      {
+        "band_hz": [
+          1050,
+          1320
+        ],
+        "order": 44,
+        "axis_direct": -0.04189041151833363,
+        "axis_arc": -0.04189041148557034,
+        "zero_penalty": 0.0,
+        "axis_error": 3.276328514045801e-11,
+        "power_direct": -0.016976017814240022,
+        "power_arc": -0.0067207961891853655,
+        "bare_curvature": 0.0005183666394144437,
+        "loaded_curvature": 0.01077362259353554,
+        "power_upper": -0.006202429549770922,
+        "power_error": -3.432906644021405e-08
+      },
+      {
+        "band_hz": [
+          1620,
+          1850
+        ],
+        "order": 40,
+        "axis_direct": 0.40318182035399386,
+        "axis_arc": 0.4569853835908652,
+        "zero_penalty": 0.05380356320427016,
+        "axis_error": 3.260119951775664e-11,
+        "power_direct": 0.40147186325506495,
+        "power_arc": 0.4424749646968509,
+        "bare_curvature": 0.0005366508130997876,
+        "loaded_curvature": 0.041538592145373775,
+        "power_upper": 0.44301161550995066,
+        "power_error": 1.1601095119551097e-06
+      },
+      {
+        "band_hz": [
+          1620,
+          1850
+        ],
+        "order": 80,
+        "axis_direct": 0.40318182035399386,
+        "axis_arc": 0.45698538359480134,
+        "zero_penalty": 0.05380356320427016,
+        "axis_error": 3.653732871811144e-11,
+        "power_direct": 0.40147186325506495,
+        "power_arc": 0.4424749646979373,
+        "bare_curvature": 0.0005366508130988322,
+        "loaded_curvature": 0.041539752218458965,
+        "power_upper": 0.4430116155110361,
+        "power_error": 3.751221555603479e-11
+      }
+    ]
+  },
+  "3": {
+    "zeros_hz": [
+      [
+        1736.0013767766839,
+        -6.345639008124014
+      ]
+    ],
+    "public_solver_error": 6.74507787926809e-13,
+    "angular_bem_relative_error": 3.419486915845482e-14,
+    "bands": [
+      {
+        "band_hz": [
+          600,
+          950
+        ],
+        "order": 16,
+        "axis_direct": -0.1524111270844097,
+        "axis_arc": -0.15241112945270696,
+        "zero_penalty": 0.0,
+        "axis_error": -2.3682972527527824e-09,
+        "power_direct": -0.1598643831648682,
+        "power_arc": -0.15941775417525286,
+        "bare_curvature": 0.009872812789489866,
+        "loaded_curvature": 0.010319440743304823,
+        "power_upper": -0.149544941385763,
+        "power_error": 1.035800389903585e-09
+      },
+      {
+        "band_hz": [
+          1050,
+          1320
+        ],
+        "order": 22,
+        "axis_direct": -0.06689367346874082,
+        "axis_arc": -0.06689367345993753,
+        "zero_penalty": 0.0,
+        "axis_error": 8.803291429160254e-12,
+        "power_direct": -0.028428058327299555,
+        "power_arc": -0.015805154702562517,
+        "bare_curvature": 0.00639853318754436,
+        "loaded_curvature": 0.019021432945371612,
+        "power_upper": -0.009406621515018157,
+        "power_error": 3.866909785432693e-09
+      },
+      {
+        "band_hz": [
+          1050,
+          1320
+        ],
+        "order": 44,
+        "axis_direct": -0.06689367346874082,
+        "axis_arc": -0.06689367346833516,
+        "zero_penalty": 0.0,
+        "axis_error": 4.056616154102244e-13,
+        "power_direct": -0.028428058327299555,
+        "power_arc": -0.015805154712992507,
+        "bare_curvature": 0.006398533187521203,
+        "loaded_curvature": 0.019021436832838582,
+        "power_upper": -0.009406621525471304,
+        "power_error": -3.101033319019564e-11
+      },
+      {
+        "band_hz": [
+          1620,
+          1850
+        ],
+        "order": 40,
+        "axis_direct": 0.3544143671592525,
+        "axis_arc": 0.3938556786357499,
+        "zero_penalty": 0.03944131144220957,
+        "axis_error": 3.428779482561595e-11,
+        "power_direct": 0.2929308051359401,
+        "power_arc": 0.3491571886708534,
+        "bare_curvature": 0.002856197622806562,
+        "loaded_curvature": 0.05908258113911384,
+        "power_upper": 0.35201338629365997,
+        "power_error": 1.8606005625088073e-11
+      },
+      {
+        "band_hz": [
+          1620,
+          1850
+        ],
+        "order": 80,
+        "axis_direct": 0.3544143671592525,
+        "axis_arc": 0.39385567863858423,
+        "zero_penalty": 0.03944131144220957,
+        "axis_error": 3.712213869633274e-11,
+        "power_direct": 0.2929308051359401,
+        "power_arc": 0.34915718867212464,
+        "bare_curvature": 0.0028561976228154377,
+        "loaded_curvature": 0.05908258113897422,
+        "power_upper": 0.35201338629494006,
+        "power_error": 2.0025703317827492e-11
+      }
+    ]
+  }
+}

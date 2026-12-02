@@ -1,0 +1,62 @@
+[
+  {
+    "n": 1,
+    "refine": 0.62,
+    "K_bare": 0.014916747324923296,
+    "K_treated": 0.014946197748891332,
+    "old_domain_energy": 1.1275150276302791e-05,
+    "cavity_energy": 1.8175273662397208e-05,
+    "static_gain_db": 0.01713181433891218,
+    "certificate_K": 2.690904788428641e-05,
+    "certified_gain_db": 0.01565478389536613,
+    "resistance_bare": 38.61747514572426,
+    "resistance_treated": 38.551016164835914,
+    "unit_flux_difference_dissipation": 0.06645898088867554,
+    "viscous_static_gain_db": 0.014960912319715507
+  },
+  {
+    "n": 1,
+    "refine": 1.0,
+    "K_bare": 0.014910426619592292,
+    "K_treated": 0.014938962850210132,
+    "old_domain_energy": 1.1368680295239141e-05,
+    "cavity_energy": 1.7167550359209005e-05,
+    "static_gain_db": 0.01660755075711155,
+    "certificate_K": 2.6356844858645852e-05,
+    "certified_gain_db": 0.015340308491942645,
+    "resistance_bare": 38.59914494448357,
+    "resistance_treated": 38.53173911575217,
+    "unit_flux_difference_dissipation": 0.06740582873227208,
+    "viscous_static_gain_db": 0.015181460591455084
+  },
+  {
+    "n": 2,
+    "refine": 0.72,
+    "K_bare": 0.10105138807319566,
+    "K_treated": 0.10110927815910821,
+    "old_domain_energy": 2.2019536774550695e-05,
+    "cavity_energy": 3.587054919072512e-05,
+    "static_gain_db": 0.004974527641698921,
+    "certificate_K": 8.191275035905714e-06,
+    "certified_gain_db": 0.0007040539353563718,
+    "resistance_bare": 2.7719673602517347,
+    "resistance_treated": 2.768943567785894,
+    "unit_flux_difference_dissipation": 0.0030237924658211733,
+    "viscous_static_gain_db": 0.009480148876272325
+  },
+  {
+    "n": 3,
+    "refine": 0.72,
+    "K_bare": 0.2033050893605774,
+    "K_treated": 0.20338223952287288,
+    "old_domain_energy": 2.9206660150726636e-05,
+    "cavity_energy": 4.794350073612205e-05,
+    "static_gain_db": 0.0032954938878275867,
+    "certificate_K": 3.709374708933054e-06,
+    "certified_gain_db": 0.00015847574464214985,
+    "resistance_bare": 0.9936842577197383,
+    "resistance_treated": 0.9926433464407232,
+    "unit_flux_difference_dissipation": 0.0010409112790295426,
+    "viscous_static_gain_db": 0.009103474473424253
+  }
+]

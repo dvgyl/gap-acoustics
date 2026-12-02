@@ -1,0 +1,152 @@
+{
+  "band_hz": [
+    600,
+    950
+  ],
+  "air": {
+    "T_celsius": 20.0,
+    "p_atm": 101325.0,
+    "c0": 343.23197767690584,
+    "rho0": 1.2041183163746156,
+    "mu": 1.8134058821488238e-05,
+    "nu": 1.5060030708682049e-05,
+    "Pr": 0.707,
+    "gamma": 1.4,
+    "thermal": true
+  },
+  "coupled": [
+    {
+      "n": 1,
+      "band_db_range": [
+        -15.927624856560211,
+        -3.4121473722336573
+      ],
+      "angular_relative_error": 1.887379141862766e-15,
+      "certificates": [
+        {
+          "band_hz": [
+            600,
+            950
+          ],
+          "order": 12,
+          "axis_direct": -1.6599878557297543,
+          "axis_arc": -1.6599907200855977,
+          "zero_penalty": 0.0,
+          "axis_error": -2.8643558434016114e-06,
+          "power_direct": -1.659987855729755,
+          "power_arc": -1.6599907200871709,
+          "bare_curvature": 6.771685505900805e-07,
+          "loaded_curvature": 6.771685512658251e-07,
+          "power_upper": -1.6599900429186203,
+          "power_error": -2.8643574165876373e-06
+        },
+        {
+          "band_hz": [
+            600,
+            950
+          ],
+          "order": 24,
+          "axis_direct": -1.6599878557297543,
+          "axis_arc": -1.6599878555037568,
+          "zero_penalty": 0.0,
+          "axis_error": 2.2599744298190672e-10,
+          "power_direct": -1.659987855729755,
+          "power_arc": -1.6599878555009946,
+          "bare_curvature": 6.771685502103347e-07,
+          "loaded_curvature": 6.771685506605254e-07,
+          "power_upper": -1.6599871783324445,
+          "power_error": 2.2875989991177903e-10
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "band_db_range": [
+        -9.238104957313855,
+        -3.4914379268291595
+      ],
+      "angular_relative_error": 5.463693941720749e-10,
+      "certificates": [
+        {
+          "band_hz": [
+            600,
+            950
+          ],
+          "order": 16,
+          "axis_direct": -1.3028882864673041,
+          "axis_arc": -1.3028889043906349,
+          "zero_penalty": 0.0,
+          "axis_error": -6.179233307257448e-07,
+          "power_direct": -1.2903535470818728,
+          "power_arc": -1.2882861948003863,
+          "bare_curvature": 0.00710390961779193,
+          "loaded_curvature": 0.009172955493288597,
+          "power_upper": -1.2811822851825945,
+          "power_error": -1.6935940103657288e-06
+        },
+        {
+          "band_hz": [
+            600,
+            950
+          ],
+          "order": 28,
+          "axis_direct": -1.3028882864673041,
+          "axis_arc": -1.3028882862632662,
+          "zero_penalty": 0.0,
+          "axis_error": 2.040378976886359e-10,
+          "power_direct": -1.2903535470818728,
+          "power_arc": -1.2882853837105126,
+          "bare_curvature": 0.007103909617811316,
+          "loaded_curvature": 0.009172073301099344,
+          "power_upper": -1.2811814740927012,
+          "power_error": -3.1192781690947413e-10
+        }
+      ]
+    },
+    {
+      "n": 127,
+      "band_db_range": [
+        -9.90111065569187,
+        -2.553967234426021
+      ],
+      "angular_relative_error": 4.6889596350130347e-07,
+      "certificates": [
+        {
+          "band_hz": [
+            600,
+            950
+          ],
+          "order": 18,
+          "axis_direct": -1.1181691650579844,
+          "axis_arc": -1.1181691729697592,
+          "zero_penalty": 0.0,
+          "axis_error": -7.911774790869686e-09,
+          "power_direct": -1.0935187487492743,
+          "power_arc": -1.0998549324377493,
+          "bare_curvature": 0.6013143689153502,
+          "loaded_curvature": 0.5949782836021281,
+          "power_upper": -0.49854056352239917,
+          "power_error": -9.837525305478323e-08
+        },
+        {
+          "band_hz": [
+            600,
+            950
+          ],
+          "order": 32,
+          "axis_direct": -1.1181691650579844,
+          "axis_arc": -1.118169165014651,
+          "zero_penalty": 0.0,
+          "axis_error": 4.333333691874941e-11,
+          "power_direct": -1.0935187487492743,
+          "power_arc": -1.0998549267582953,
+          "bare_curvature": 0.6013143699650091,
+          "loaded_curvature": 0.5949781919394045,
+          "power_upper": -0.49854055679328624,
+          "power_error": 1.6583623363430888e-11
+        }
+      ]
+    }
+  ],
+  "bore_nu_over_radius2_hz": 0.010652792579566613
+}
